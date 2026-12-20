@@ -1,0 +1,9 @@
+<map id="_bcp_convert_out" name="_bcp_convert_out">
+<area shape="rect" id="Node000001" title="Convert column for output (usually to a file) Conversion is slightly different from input as:" alt="" coords="5,57,141,85"/>
+<area shape="rect" id="Node000002" href="$a00587.html#gad83c146aa5ba3f1515557d6b5248494a" title="tds_convert convert a type to another." alt="" coords="196,5,294,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="121,54,182,35,183,40,122,59"/>
+<area shape="rect" id="Node000003" href="$a00587.html#ga883855e6e3793de6684b21db39c756c4" title="Convert from db date format to a structured date format." alt="" coords="189,57,301,85"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="141,68,173,68,173,74,141,74"/>
+<area shape="rect" id="Node000004" href="$a00587.html#ga8c9652e8b1f3e56a3289fd71b12cee1d" title="format a date string according to an &quot;extended&quot; strftime(3) formatting definition." alt="" coords="195,109,295,137"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="122,83,183,102,182,107,121,88"/>
+</map>

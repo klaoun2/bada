@@ -1,0 +1,9 @@
+<map id="dbsetnull" name="dbsetnull">
+<area shape="rect" id="Node000001" title="Define substitution values to be used when binding null values." alt="" coords="5,32,87,60"/>
+<area shape="rect" id="Node000002" href="$a00581.html#ga302a4ce6559b81808e3be51615cd1b67" title="Call client&#45;installed error handler." alt="" coords="135,32,211,60"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="87,43,119,43,119,48,87,48"/>
+<area shape="rect" id="Node000003" href="$a00593.html#gac536f0e4d77d3cff5702719362ec1766" title="Returns a C version (NUL terminated string) of dstr." alt="" coords="274,5,378,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="211,37,257,28,258,34,212,42"/>
+<area shape="rect" id="Node000004" href="$a00593.html#ga197c6af67f2e7469d06c2aa055917b1e" title="test if string is empty" alt="" coords="259,57,392,85"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="212,49,244,55,243,60,211,55"/>
+</map>

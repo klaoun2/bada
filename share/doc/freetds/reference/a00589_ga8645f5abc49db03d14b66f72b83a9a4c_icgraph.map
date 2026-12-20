@@ -1,0 +1,9 @@
+<map id="tds_realloc" name="tds_realloc">
+<area shape="rect" id="Node000001" title="Reallocate a pointer and update it if success." alt="" coords="604,14,697,42"/>
+<area shape="rect" id="Node000002" href="$a01479.html#abaf688c85ea04a2392103d519a55d04e" title="Writes data to a dynamic allocated buffer." alt="" coords="399,5,556,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="589,30,557,30,557,25,589,25"/>
+<area shape="rect" id="Node000003" href="$a01479.html#a4f9e40da6941cb9407d0da5bc3030517" title="Initialize a dynamic output stream." alt="" coords="166,14,351,42"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="383,30,352,30,352,25,383,25"/>
+<area shape="rect" id="Node000004" href="$a00254.html#a86ac92bd8a3c61a413d27150ec9bc202" title="Read a data file, passing the data through iconv()." alt="" coords="5,14,118,42"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="150,30,118,30,118,25,150,25"/>
+</map>

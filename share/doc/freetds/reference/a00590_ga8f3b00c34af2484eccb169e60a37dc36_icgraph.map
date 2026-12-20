@@ -1,0 +1,20 @@
+<map id="tds_next_placeholder" name="tds_next_placeholder">
+<area shape="rect" id="Node000001" title="Get position of next placeholder." alt="" coords="900,81,1060,109"/>
+<area shape="rect" id="Node000002" href="$a00590.html#ga8853354723094c8efcd87fabf675c64f" title="Substitute ?" alt="" coords="692,5,837,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="923,78,805,36,807,31,925,73"/>
+<area shape="rect" id="Node000003" href="$a00590.html#ga95e0fccedc459a4404f496eec74a369a" title="Sends a language string to the database server for processing." alt="" coords="429,43,622,70"/>
+<area shape="poly" id="edge10_Node000001_Node000003" title=" " alt="" coords="884,90,623,67,623,62,885,84"/>
+<area shape="rect" id="Node000025" href="$a00590.html#gaaa7b4d37bf796019e72f25c6e7fe7bea" title="Count the number of placeholders (&#39;?" alt="" coords="677,107,852,134"/>
+<area shape="poly" id="edge5_Node000001_Node000025" title=" " alt="" coords="885,109,853,113,852,108,884,104"/>
+<area shape="rect" id="Node000026" href="$a00590.html#ga02c6ce3ff96369603a6ee4efee64caae" title="Emulate prepared execute traslating to a normal language." alt="" coords="422,120,629,148"/>
+<area shape="poly" id="edge9_Node000001_Node000026" title=" " alt="" coords="939,119,898,136,852,148,792,156,731,158,620,151,620,146,731,153,792,151,851,143,896,131,936,114"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="677,35,619,45,618,39,676,30"/>
+<area shape="rect" id="Node000004" href="$a00590.html#ga5a29ae7f99d089dc3cea85ec6ee5f3ab" title="Sends a language string to the database server for processing." alt="" coords="229,43,366,70"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="414,59,367,59,367,54,414,54"/>
+<area shape="rect" id="Node000017" href="$a00590.html#gae603aed795a4c5bb26ab159a11256996" title="Submit a prepared query with parameters." alt="" coords="5,68,174,96"/>
+<area shape="poly" id="edge4_Node000004_Node000017" title=" " alt="" coords="214,69,174,74,174,69,213,64"/>
+<area shape="poly" id="edge6_Node000025_Node000026" title=" " alt="" coords="662,129,630,131,630,125,661,124"/>
+<area shape="poly" id="edge7_Node000026_Node000017" title=" " alt="" coords="406,122,174,94,175,89,407,117"/>
+<area shape="rect" id="Node000027" href="$a00590.html#ga3e7b4793c6f799fbc6c174f673bb5b32" title="Sends a previously prepared dynamic statement to the server." alt="" coords="222,144,374,172"/>
+<area shape="poly" id="edge8_Node000026_Node000027" title=" " alt="" coords="407,149,374,152,374,147,406,144"/>
+</map>

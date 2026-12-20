@@ -1,0 +1,15 @@
+prefix=/spksrc/spk/php85/work-armv7-7.1/install/var/packages/php85/target
+exec_prefix=${prefix}
+libdir=${exec_prefix}/lib
+includedir=${prefix}/include/ImageMagick-7
+includearchdir=/spksrc/spk/php85/work-armv7-7.1/install/var/packages/php85/target/include/ImageMagick-7
+libname=MagickWand-7.Q8
+ 
+Name: MagickWand
+Description: MagickWand - C API for ImageMagick (ABI Q8)
+URL: https://github.com/ImageMagick
+Version: 7.1.2
+Requires: MagickCore-7.Q8
+Cflags: -I${includearchdir} -I${includedir} -DMAGICKCORE_HDRI_ENABLE=0 -DMAGICKCORE_QUANTUM_DEPTH=8 -DMAGICKCORE_CHANNEL_MASK_DEPTH=32
+Libs: -L${libdir} -l${libname}
+Libs.private: -L${libdir} -l${libname}   -L/spksrc/spk/php85/work-armv7-7.1/install/var/packages/php85/target/lib -llcms2   -L/spksrc/spk/php85/work-armv7-7.1/install/var/packages/php85/target/lib -ltiff  -L/spksrc/spk/php85/work-armv7-7.1/install/var/packages/php85/target/lib -lfreetype   -L/spksrc/spk/php85/work-armv7-7.1/install/var/packages/php85/target/lib -ljpeg     -L/spksrc/spk/php85/work-armv7-7.1/install/var/packages/php85/target/lib -lpng16        -L/spksrc/spk/php85/work-armv7-7.1/install/var/packages/php85/target/lib -lheif  -L/spksrc/spk/php85/work-armv7-7.1/install/var/packages/php85/target/lib -lwebpmux -lwebpdemux  -L/spksrc/spk/php85/work-armv7-7.1/install/var/packages/php85/target/lib -lwebp        -L/spksrc/spk/php85/work-armv7-7.1/install/var/packages/php85/target/lib -llzma  -lbz2      -L/spksrc/spk/php85/work-armv7-7.1/install/var/packages/php85/target/lib -lxml2   -L/spksrc/spk/php85/work-armv7-7.1/install/var/packages/php85/target/lib -lz      -lm    -lpthread     -lm

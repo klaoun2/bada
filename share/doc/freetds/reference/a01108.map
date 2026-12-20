@@ -1,0 +1,16 @@
+<map id="SQLTVP" name="SQLTVP">
+<area shape="rect" id="Node000001" title=" " alt="" coords="6,620,76,648"/>
+<area shape="rect" id="Node000002" href="$a01374.html" title="Structure to hold a string." alt="" coords="5,5,79,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="41,49,41,57,29,265,32,473,42,620,37,620,26,473,24,265,35,57,36,49"/>
+<area shape="rect" id="Node000007" href="$a01066.html" title="Descriptor record." alt="" coords="63,396,141,424"/>
+<area shape="poly" id="edge7_Node000007_Node000002" title=" " alt="" coords="43,49,41,216,47,308,53,344,62,371,71,384,82,394,79,398,67,387,57,374,48,346,42,308,36,217,38,49"/>
+<area shape="rect" id="Node000003" href="$a01070.html" title=" " alt="" coords="141,497,207,525"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="150,537,57,621,53,617,147,533"/>
+<area shape="rect" id="Node000004" href="$a01058.html" title=" " alt="" coords="172,396,264,424"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="209,439,182,497,177,495,204,437"/>
+<area shape="rect" id="Node000005" href="$a01054.html" title=" " alt="" coords="209,5,294,33"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="252,49,225,373,222,396,217,396,219,372,247,48"/>
+<area shape="rect" id="Node000006" href="$a01062.html" title="Descriptor header." alt="" coords="288,396,369,424"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="300,435,241,475,200,499,197,494,238,471,297,431"/>
+<area shape="poly" id="edge6_Node000003_Node000007" title=" " alt="" coords="113,437,132,471,157,495,153,498,128,475,109,440"/>
+</map>

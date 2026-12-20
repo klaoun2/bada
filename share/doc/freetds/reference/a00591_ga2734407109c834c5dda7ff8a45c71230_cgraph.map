@@ -1,0 +1,9 @@
+<map id="tds_goodwrite" name="tds_goodwrite">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,57,119,85"/>
+<area shape="rect" id="Node000002" href="$a00591.html#ga3e3f76009fce5ceedb2f42bb2c9aed2e" title="Close current socket." alt="" coords="167,5,298,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="109,54,170,35,171,40,111,59"/>
+<area shape="rect" id="Node000003" href="$a00591.html#gad7aae89e32444ab30852fee056231403" title="Select on a socket until it&#39;s available or the timeout expires." alt="" coords="189,57,276,85"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="119,68,173,68,173,74,119,74"/>
+<area shape="rect" id="Node000004" href="$a00591.html#gad6f81b48fbcfc18ce0b213dbbea47e30" title="Write to an OS socket." alt="" coords="167,109,298,137"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="111,83,171,102,170,107,109,88"/>
+</map>

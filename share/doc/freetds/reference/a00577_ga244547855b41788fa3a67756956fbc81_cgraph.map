@@ -1,0 +1,9 @@
+<map id="bcp_control" name="bcp_control">
+<area shape="rect" id="Node000001" title="Set BCP options for uploading a datafile." alt="" coords="5,32,102,60"/>
+<area shape="rect" id="Node000002" href="$a00581.html#ga302a4ce6559b81808e3be51615cd1b67" title="Call client&#45;installed error handler." alt="" coords="150,32,226,60"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="102,43,134,43,134,48,102,48"/>
+<area shape="rect" id="Node000003" href="$a00593.html#gac536f0e4d77d3cff5702719362ec1766" title="Returns a C version (NUL terminated string) of dstr." alt="" coords="288,5,393,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="226,37,272,28,273,34,227,42"/>
+<area shape="rect" id="Node000004" href="$a00593.html#ga197c6af67f2e7469d06c2aa055917b1e" title="test if string is empty" alt="" coords="274,57,407,85"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="227,49,259,55,258,60,226,55"/>
+</map>

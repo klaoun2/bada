@@ -1,0 +1,5 @@
+<map id="tds7_send_execute" name="tds7_send_execute">
+<area shape="rect" id="Node000001" title="Send dynamic request on TDS 7+ to be executed." alt="" coords="206,5,352,33"/>
+<area shape="rect" id="Node000002" href="$a00590.html#ga3e7b4793c6f799fbc6c174f673bb5b32" title="Sends a previously prepared dynamic statement to the server." alt="" coords="5,5,158,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="190,22,158,22,158,16,190,16"/>
+</map>

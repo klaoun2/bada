@@ -1,0 +1,7 @@
+<map id="dbprtype" name="dbprtype">
+<area shape="rect" id="Node000001" title="Print a token value&#39;s name to a buffer." alt="" coords="133,32,212,60"/>
+<area shape="rect" id="Node000002" href="$a00577.html#ga6cf03708baaf02eb016b9ee77160d879" title="Bind a program host variable to a database column." alt="" coords="5,5,85,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="117,37,85,30,86,25,118,32"/>
+<area shape="rect" id="Node000003" href="$a00575.html#gaa30be3414a97aac6139af2e928db91ca" title="Print a result set to stdout." alt="" coords="8,57,82,85"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="118,59,83,66,82,61,117,54"/>
+</map>

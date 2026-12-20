@@ -1,0 +1,9 @@
+<map id="tds_count_placeholders_ucs2le" name="tds_count_placeholders_ucs2le">
+<area shape="rect" id="Node000001" title="Count the number of placeholders (&#39;?" alt="" coords="5,24,180,68"/>
+<area shape="rect" id="Node000002" href="$a00590.html#gaaa97f8535a2babe642024a0744d271d5" title="Found the next placeholder (?" alt="" coords="228,24,388,68"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="180,43,212,43,212,48,180,48"/>
+<area shape="rect" id="Node000003" href="$a00590.html#gac3124fe439d9c96236fc33af7793ffcf" title="Skip a comment in a query." alt="" coords="436,5,629,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="388,34,420,30,421,35,388,39"/>
+<area shape="rect" id="Node000004" href="$a00590.html#gab42efeaf6c795435a03de1835b3de1c6" title="Return pointer to end of a quoted string." alt="" coords="444,57,621,85"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="388,52,429,57,429,62,388,57"/>
+</map>

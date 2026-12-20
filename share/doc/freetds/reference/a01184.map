@@ -1,0 +1,5 @@
+<map id="tds_dynamic_stream" name="tds_dynamic_stream">
+<area shape="rect" id="Node000001" title="output stream to write data to a dynamic buffer" alt="" coords="5,106,163,134"/>
+<area shape="rect" id="Node000002" href="$a01166.html" title="define a stream of data used for output" alt="" coords="12,5,156,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="87,49,87,105,81,105,81,49"/>
+</map>

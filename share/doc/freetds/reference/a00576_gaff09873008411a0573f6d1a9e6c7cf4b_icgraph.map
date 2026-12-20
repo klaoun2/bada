@@ -1,0 +1,9 @@
+<map id="dbnumrets" name="dbnumrets">
+<area shape="rect" id="Node000001" title="Get count of output parameters filled by a stored procedure." alt="" coords="146,57,237,85"/>
+<area shape="rect" id="Node000002" href="$a00576.html#ga61a32bcbc7b9d2522f6c85e91919f2c4" title="Get value of an output parameter filled by a stored procedure." alt="" coords="9,5,94,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="137,54,90,36,92,31,139,49"/>
+<area shape="rect" id="Node000003" href="$a00576.html#gab705bf94be535e9d8fc4edc0f48c98b0" title="Get size of an output parameter filled by a stored procedure." alt="" coords="14,57,89,85"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="130,74,90,74,90,68,130,68"/>
+<area shape="rect" id="Node000004" href="$a00576.html#ga63dc384b5c0ee3086a171337e8c78317" title="Get name of an output parameter filled by a stored procedure." alt="" coords="5,109,98,137"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="139,93,92,111,90,106,137,88"/>
+</map>

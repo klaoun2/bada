@@ -1,0 +1,11 @@
+<map id="dbcoltypeinfo" name="dbcoltypeinfo">
+<area shape="rect" id="Node000001" title="Get precision and scale information for a regular result column." alt="" coords="5,32,116,60"/>
+<area shape="rect" id="Node000002" href="$a00581.html#ga45d1c0fba44eafde5e156a70af5d6126" title="Sanity checks for column&#45;oriented functions." alt="" coords="164,32,238,60"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="116,43,148,43,148,48,116,48"/>
+<area shape="rect" id="Node000003" href="$a00581.html#ga302a4ce6559b81808e3be51615cd1b67" title="Call client&#45;installed error handler." alt="" coords="286,32,362,60"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="238,43,270,43,270,48,238,48"/>
+<area shape="rect" id="Node000004" href="$a00593.html#gac536f0e4d77d3cff5702719362ec1766" title="Returns a C version (NUL terminated string) of dstr." alt="" coords="425,5,529,33"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="362,37,409,28,410,34,363,42"/>
+<area shape="rect" id="Node000005" href="$a00593.html#ga197c6af67f2e7469d06c2aa055917b1e" title="test if string is empty" alt="" coords="410,57,544,85"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="363,49,395,55,394,60,362,55"/>
+</map>

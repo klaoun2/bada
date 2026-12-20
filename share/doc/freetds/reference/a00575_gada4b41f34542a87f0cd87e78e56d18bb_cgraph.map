@@ -1,0 +1,5 @@
+<map id="dbsettime" name="dbsettime">
+<area shape="rect" id="Node000001" title="Set maximum seconds db&#45;lib waits for a server response to query." alt="" coords="5,5,93,33"/>
+<area shape="rect" id="Node000002" href="$a00575.html#gac3eb8cb53f50998403ea9aebc6263df9" title="Get value of an option." alt="" coords="141,5,210,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="93,16,125,16,125,22,93,22"/>
+</map>

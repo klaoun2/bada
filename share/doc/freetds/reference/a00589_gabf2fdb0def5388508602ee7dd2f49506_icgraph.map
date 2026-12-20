@@ -1,0 +1,18 @@
+<map id="tds_release_dynamic" name="tds_release_dynamic">
+<area shape="rect" id="Node000001" title="Frees dynamic statement." alt="" coords="803,96,962,124"/>
+<area shape="rect" id="Node000002" href="$a00590.html#ga08877c101704bebe4fa57e0849dc272d" title="Creates a temporary stored procedure in the server and execute it." alt="" coords="578,5,755,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="842,90,754,47,722,36,724,31,756,42,845,86"/>
+<area shape="rect" id="Node000003" href="$a00592.html#ga69902dffb299d62a799888e0fa3ccd68" title="Attempt to close all deferred closes (dynamics and cursors)." alt="" coords="588,57,745,102"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="787,99,745,93,746,88,788,94"/>
+<area shape="rect" id="Node000036" href="$a00590.html#gae603aed795a4c5bb26ab159a11256996" title="Submit a prepared query with parameters." alt="" coords="582,125,751,153"/>
+<area shape="poly" id="edge7_Node000001_Node000036" title=" " alt="" coords="788,125,752,130,751,125,787,120"/>
+<area shape="rect" id="Node000037" href="$a00590.html#ga74eb08c3a1c85be8ac9db428842c8b9d" title="Creates a temporary stored procedure in the server." alt="" coords="591,177,742,205"/>
+<area shape="poly" id="edge8_Node000001_Node000037" title=" " alt="" coords="838,133,756,167,719,179,717,174,754,162,836,128"/>
+<area shape="rect" id="Node000004" href="$a00592.html#ga6ee2e7af38af768611b8bf4b79c36f46" title="tds_process_end() processes any of the DONE, DONEPROC, or DONEINPROC tokens." alt="" coords="401,65,530,93"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="572,82,530,82,530,76,572,76"/>
+<area shape="rect" id="Node000005" href="$a00592.html#ga39453d084f3f780ac4602d4abf2839f7" title="tds_process_default_tokens() is a catch all function that is called to process tokens not known to ot..." alt="" coords="202,26,353,71"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="385,69,353,63,354,58,386,64"/>
+<area shape="rect" id="Node000007" href="$a00592.html#gabfc9de1d1fe718818caf63a4be4035a6" title="process all streams." alt="" coords="5,65,154,93"/>
+<area shape="poly" id="edge6_Node000004_Node000007" title=" " alt="" coords="386,85,353,86,202,86,154,85,154,79,202,81,353,81,385,80"/>
+<area shape="poly" id="edge5_Node000005_Node000007" title=" " alt="" coords="186,65,154,70,154,65,186,60"/>
+</map>

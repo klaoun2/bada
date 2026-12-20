@@ -1,0 +1,38 @@
+<map id="dbopen" name="dbopen">
+<area shape="rect" id="Node000001" title="Normally not used." alt="" coords="5,161,75,189"/>
+<area shape="rect" id="Node000002" href="$a00581.html#gae6da75d7b9e7b567890fc83c9459d824" title="Form a connection with the server." alt="" coords="123,161,212,189"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="75,172,107,172,107,178,75,178"/>
+<area shape="rect" id="Node000003" href="$a00575.html#gaef740b394b44eb33925c2718f7b30d69" title="Close a connection to the server and free associated resources." alt="" coords="302,57,374,85"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="183,159,217,131,259,102,287,88,289,93,261,107,220,135,186,163"/>
+<area shape="rect" id="Node000006" href="$a00581.html#ga302a4ce6559b81808e3be51615cd1b67" title="Call client&#45;installed error handler." alt="" coords="530,109,606,137"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="212,163,260,154,397,136,514,125,515,130,398,141,260,159,213,168"/>
+<area shape="rect" id="Node000007" href="$a00593.html#gac536f0e4d77d3cff5702719362ec1766" title="Returns a C version (NUL terminated string) of dstr." alt="" coords="734,420,838,448"/>
+<area shape="poly" id="edge8_Node000002_Node000007" title=" " alt="" coords="176,188,208,260,233,309,266,363,306,417,352,468,405,510,465,542,522,561,568,567,615,561,671,542,700,526,726,504,765,459,769,462,729,508,703,530,673,547,616,566,568,573,520,566,463,547,403,515,349,471,302,420,262,366,229,312,203,262,171,191"/>
+<area shape="rect" id="Node000009" href="$a00586.html#gacee4f06ba749b10ee9f2e5bb1c4a8910" title="Fix configuration after reading it." alt="" coords="516,161,620,189"/>
+<area shape="poly" id="edge9_Node000002_Node000009" title=" " alt="" coords="212,172,500,172,500,178,212,178"/>
+<area shape="rect" id="Node000010" href="$a00586.html#ga9ff2436ea56ddcdecf984acf46ce4b90" title="tds_read_config_info() will fill the tds connection structure based on configuration information gath..." alt="" coords="260,317,416,345"/>
+<area shape="poly" id="edge10_Node000002_Node000010" title=" " alt="" coords="186,188,312,305,309,309,182,192"/>
+<area shape="rect" id="Node000004" href="$a00575.html#ga0fcfcf6846442dac9dd5584d270ec72a" title="Erase the command buffer, in case DBNOAUTOFREE was set with dbsetopt()." alt="" coords="526,5,610,33"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="374,61,510,29,511,35,375,66"/>
+<area shape="rect" id="Node000005" href="$a00591.html#ga3e3f76009fce5ceedb2f42bb2c9aed2e" title="Close current socket." alt="" coords="502,57,634,85"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="374,68,487,68,487,74,374,74"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="607,122,642,130,673,148,700,176,723,209,741,244,755,280,775,349,785,404,779,405,770,350,750,282,736,246,718,212,696,180,670,152,640,135,606,127"/>
+<area shape="rect" id="Node000008" href="$a00593.html#ga197c6af67f2e7469d06c2aa055917b1e" title="test if string is empty" alt="" coords="720,161,853,189"/>
+<area shape="poly" id="edge7_Node000006_Node000008" title=" " alt="" coords="607,130,711,155,710,160,606,135"/>
+<area shape="poly" id="edge13_Node000010_Node000007" title=" " alt="" coords="347,345,361,381,385,427,420,474,441,494,466,510,519,532,565,536,613,528,671,510,696,500,719,486,758,456,762,460,722,491,698,505,673,515,614,533,566,542,518,537,463,515,438,498,416,478,381,430,356,383,342,347"/>
+<area shape="poly" id="edge15_Node000010_Node000009" title=" " alt="" coords="347,315,392,259,425,227,463,200,500,184,502,189,466,204,429,231,396,263,351,319"/>
+<area shape="rect" id="Node000011" href="$a00586.html#ga0f9a22fb6744c5224a97ec3f83af4e15" title="Check the server name to find port info first Warning: connection&#45;&gt; &amp; login&#45;&gt; are all modified when n..." alt="" coords="464,317,672,345"/>
+<area shape="poly" id="edge11_Node000010_Node000011" title=" " alt="" coords="416,328,449,328,449,334,416,334"/>
+<area shape="rect" id="Node000014" href="$a00593.html#ga4e6d9fa6f9b9551a5a3390e10a5322e6" title="Duplicate a string from another dynamic string." alt="" coords="516,265,620,293"/>
+<area shape="poly" id="edge14_Node000010_Node000014" title=" " alt="" coords="402,314,500,292,501,297,403,319"/>
+<area shape="rect" id="Node000015" href="$a00589.html#ga4f7b22f681e7160ac03dfe8d2ae8bd39" title="Initialize login structure with locale information and other stuff for connection." alt="" coords="514,213,622,241"/>
+<area shape="poly" id="edge16_Node000010_Node000015" title=" " alt="" coords="357,315,404,283,463,251,498,239,500,244,465,256,407,288,360,319"/>
+<area shape="rect" id="Node000018" href="$a00586.html#ga4799b423b5d982dbc8f31b7738255eef" title="Read configuration info for given server return 0 on error." alt="" coords="498,369,638,397"/>
+<area shape="poly" id="edge18_Node000010_Node000018" title=" " alt="" coords="403,343,489,363,488,368,402,348"/>
+<area shape="rect" id="Node000019" href="$a00586.html#ga66de78d379cad2ee3d6c26948ad6445f" title="Try to find the IP number and port for a (possibly) logical server name." alt="" coords="493,421,643,449"/>
+<area shape="poly" id="edge19_Node000010_Node000019" title=" " alt="" coords="360,343,407,375,465,406,486,414,484,419,463,411,404,379,357,348"/>
+<area shape="rect" id="Node000023" href="$a00275.html#a2f00fc0907d3bb04ce0eeb9738e08d0c" title="Close the TDS dump log file." alt="" coords="508,473,628,501"/>
+<area shape="poly" id="edge20_Node000010_Node000023" title=" " alt="" coords="351,344,396,400,429,431,466,458,495,471,493,476,463,463,425,435,392,403,347,347"/>
+<area shape="poly" id="edge12_Node000011_Node000007" title=" " alt="" coords="639,343,673,355,718,381,757,408,754,412,716,385,671,360,637,348"/>
+<area shape="poly" id="edge17_Node000015_Node000008" title=" " alt="" coords="622,212,710,191,711,196,623,217"/>
+</map>

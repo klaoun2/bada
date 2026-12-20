@@ -1,0 +1,9 @@
+<map id="dbsetversion" name="dbsetversion">
+<area shape="rect" id="Node000001" title="Specify a db&#45;lib version level." alt="" coords="5,32,111,60"/>
+<area shape="rect" id="Node000002" href="$a00581.html#ga302a4ce6559b81808e3be51615cd1b67" title="Call client&#45;installed error handler." alt="" coords="159,32,235,60"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="111,43,143,43,143,48,111,48"/>
+<area shape="rect" id="Node000003" href="$a00593.html#gac536f0e4d77d3cff5702719362ec1766" title="Returns a C version (NUL terminated string) of dstr." alt="" coords="298,5,402,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="235,37,281,28,282,34,236,42"/>
+<area shape="rect" id="Node000004" href="$a00593.html#ga197c6af67f2e7469d06c2aa055917b1e" title="test if string is empty" alt="" coords="283,57,416,85"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="236,49,268,55,267,60,235,55"/>
+</map>

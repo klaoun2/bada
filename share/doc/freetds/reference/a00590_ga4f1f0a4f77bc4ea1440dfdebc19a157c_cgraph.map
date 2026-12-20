@@ -1,0 +1,30 @@
+<map id="tds5_put_params" name="tds5_put_params">
+<area shape="rect" id="Node000001" title="Send parameters to server." alt="" coords="5,135,139,162"/>
+<area shape="rect" id="Node000002" href="$a00591.html#ga6b2b012b999bd0a4f159fabc8d11a5bf" title="Stop writing to server and cache every packet not sending them to server." alt="" coords="211,5,300,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="84,132,127,89,185,44,196,38,199,42,188,48,130,93,88,136"/>
+<area shape="rect" id="Node000003" href="$a00591.html#ga7274d9c5dc75c58bb7d1f1c29e03a73e" title="Discard all data written after the freeze." alt="" coords="190,57,320,85"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="103,132,186,95,202,89,204,94,188,100,106,137"/>
+<area shape="rect" id="Node000004" href="$a00591.html#ga633f62fb8e5310abfa42c02fba9c6500" title="Stop keeping data for this specific freeze." alt="" coords="190,109,320,137"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="139,137,175,132,175,137,139,142"/>
+<area shape="rect" id="Node000006" href="$a00591.html#ga528cc96da09c11bc2930daae64e33e83" title="Compute how many bytes has been written from freeze." alt="" coords="380,159,522,186"/>
+<area shape="poly" id="edge6_Node000001_Node000006" title=" " alt="" coords="139,150,364,164,364,170,139,155"/>
+<area shape="rect" id="Node000007" href="$a00590.html#ga9fcc0a3932dcad530511395ef8a767fb" title="Write data to wire." alt="" coords="203,211,308,238"/>
+<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="109,161,207,202,205,207,107,165"/>
+<area shape="rect" id="Node000008" href="$a00590.html#gafd74652c4722ddce4d642cc4209449d4" title="Put data information to wire." alt="" coords="187,263,324,290"/>
+<area shape="poly" id="edge8_Node000001_Node000008" title=" " alt="" coords="88,161,130,203,188,248,199,253,196,258,185,252,127,207,84,165"/>
+<area shape="rect" id="Node000005" href="$a00591.html#ga2660b893ae2bf36fe1b63b354e748bad" title="Stop keeping data for this specific freeze." alt="" coords="372,107,529,134"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="321,120,356,119,356,124,321,125"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="314,135,379,152,378,157,312,140"/>
+<area shape="rect" id="Node000009" href="$a00593.html#gac536f0e4d77d3cff5702719362ec1766" title="Returns a C version (NUL terminated string) of dstr." alt="" coords="398,211,503,238"/>
+<area shape="poly" id="edge9_Node000008_Node000009" title=" " alt="" coords="310,259,382,240,384,245,311,265"/>
+<area shape="rect" id="Node000010" href="$a00593.html#ga396f139e4f886ac1b224a735138e73dd" title="Returns the length of the string in bytes." alt="" coords="400,263,501,290"/>
+<area shape="poly" id="edge10_Node000008_Node000010" title=" " alt="" coords="325,274,385,274,385,279,325,279"/>
+<area shape="rect" id="Node000011" href="$a00591.html#ga1fcaf8d488cc1390f106ce3ad0bf37b4" title="Output a string to wire automatic translate string to unicode if needed." alt="" coords="394,315,507,342"/>
+<area shape="poly" id="edge11_Node000008_Node000011" title=" " alt="" coords="311,288,382,307,380,313,310,294"/>
+<area shape="rect" id="Node000012" href="$a01479.html#a9d8eb43a81ff58ab423dce0ce95b9564" title="Reads and writes from a stream converting characters." alt="" coords="592,263,742,290"/>
+<area shape="poly" id="edge12_Node000011_Node000012" title=" " alt="" coords="507,312,591,292,592,297,508,318"/>
+<area shape="rect" id="Node000016" href="$a01479.html#aa038a9125979f8f0915dbd53cbf27e5a" title="Initialize a data output stream." alt="" coords="577,315,757,342"/>
+<area shape="poly" id="edge13_Node000011_Node000016" title=" " alt="" coords="508,326,562,326,562,331,508,331"/>
+<area shape="rect" id="Node000018" href="$a01479.html#aa9e1e45f0305622dd6aed9f8fe158581" title="Initialize an input stream for read from a static allocated buffer." alt="" coords="578,367,756,394"/>
+<area shape="poly" id="edge14_Node000011_Node000018" title=" " alt="" coords="508,339,592,360,591,365,507,345"/>
+</map>

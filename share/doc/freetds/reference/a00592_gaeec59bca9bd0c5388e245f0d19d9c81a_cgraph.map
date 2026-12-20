@@ -1,0 +1,55 @@
+<map id="tds_process_tabname" name="tds_process_tabname">
+<area shape="rect" id="Node000001" title="Process list of table from network." alt="" coords="5,163,169,190"/>
+<area shape="rect" id="Node000002" href="$a00592.html#ga7482b5730d880fcedbe9fcd609a550ce" title="Reads table names for TDS 7.1+." alt="" coords="217,60,401,88"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="107,160,156,129,216,98,235,90,237,95,218,103,158,134,110,164"/>
+<area shape="rect" id="Node000017" href="$a00592.html#ga21e9de33de9c8c492aa2f96c823596bb" title="Frees list of names." alt="" coords="456,5,594,33"/>
+<area shape="poly" id="edge13_Node000001_Node000017" title=" " alt="" coords="95,161,141,103,176,71,215,46,271,26,330,15,388,10,440,10,440,15,388,15,331,20,273,31,218,51,179,75,145,107,100,164"/>
+<area shape="rect" id="Node000018" href="$a00591.html#ga0cb72d3f6943795c39db1fa692be0a58" title="Return a single byte from the input buffer." alt="" coords="472,161,577,189"/>
+<area shape="poly" id="edge14_Node000001_Node000018" title=" " alt="" coords="169,174,456,173,456,178,169,179"/>
+<area shape="rect" id="Node000019" href="$a00591.html#gad38aa5b9547817854ccba1fcc7855861" title="Get an uint16 from the server." alt="" coords="456,213,593,241"/>
+<area shape="poly" id="edge15_Node000001_Node000019" title=" " alt="" coords="169,183,441,215,440,220,169,189"/>
+<area shape="rect" id="Node000022" href="$a00592.html#ga22c7f413d43fc0d511e122a3de389166" title="Reads column information." alt="" coords="234,264,384,292"/>
+<area shape="poly" id="edge16_Node000001_Node000022" title=" " alt="" coords="114,189,161,215,218,243,249,256,247,261,216,248,159,220,111,193"/>
+<area shape="rect" id="Node000029" href="$a00592.html#gaeaaed2ea1d8c827da1a0f5b419524ae1" title="Reads list of names (usually table names)." alt="" coords="238,112,380,140"/>
+<area shape="poly" id="edge28_Node000001_Node000029" title=" " alt="" coords="150,160,230,141,231,146,151,165"/>
+<area shape="rect" id="Node000030" href="$a00591.html#gad70d59fb317d098b0c9fd29dd77131a8" title="Unget will always work as long as you don&#39;t call it twice in a row." alt="" coords="248,316,370,344"/>
+<area shape="poly" id="edge33_Node000001_Node000030" title=" " alt="" coords="101,189,148,244,181,274,218,301,235,309,232,314,215,305,178,279,144,247,97,193"/>
+<area shape="rect" id="Node000003" href="$a00592.html#gafb26aba5d935e40b87b95e21a5185848" title="Reads a string from wire in a new allocated buffer." alt="" coords="449,109,600,137"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="373,86,447,103,446,108,372,91"/>
+<area shape="poly" id="edge6_Node000002_Node000017" title=" " alt="" coords="366,57,452,35,453,40,367,62"/>
+<area shape="poly" id="edge7_Node000002_Node000018" title=" " alt="" coords="376,86,402,98,418,110,427,123,436,135,451,146,461,152,458,157,447,151,432,138,423,126,414,114,400,103,373,91"/>
+<area shape="poly" id="edge9_Node000002_Node000019" title=" " alt="" coords="383,86,403,98,415,111,422,124,428,149,434,175,440,187,451,199,457,203,453,207,447,202,436,190,429,176,423,151,417,126,410,114,399,103,380,90"/>
+<area shape="rect" id="Node000020" href="$a00590.html#ga8d8f2f1c91635ee95f30722208ae3043" title="Quote an id." alt="" coords="472,57,577,85"/>
+<area shape="poly" id="edge11_Node000002_Node000020" title=" " alt="" coords="401,70,457,69,457,75,401,75"/>
+<area shape="rect" id="Node000004" href="$a00591.html#ga90f080e6e9448feac15dee1370d66802" title="Fetch a string from the wire." alt="" coords="652,112,765,140"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="601,122,636,122,636,127,601,127"/>
+<area shape="rect" id="Node000012" href="$a00591.html#gae777dd57e8d1bb40349d7d7d8434fddf" title="Get N bytes from the buffer and return them in the already allocated space &#160;&#160;given to us." alt="" coords="817,163,901,190"/>
+<area shape="poly" id="edge4_Node000004_Node000012" title=" " alt="" coords="753,138,803,155,801,160,751,143"/>
+<area shape="rect" id="Node000014" href="$a00591.html#ga410619783bdf2bb60b0f27a5578e0e07" title="Read in one &#39;packet&#39; from the server." alt="" coords="949,112,1076,140"/>
+<area shape="poly" id="edge5_Node000012_Node000014" title=" " alt="" coords="901,160,953,142,955,148,902,165"/>
+<area shape="poly" id="edge8_Node000018_Node000014" title=" " alt="" coords="575,158,599,146,613,134,621,121,631,109,647,98,687,85,729,78,771,76,813,77,892,88,957,105,955,110,891,94,813,83,771,81,729,83,688,90,649,103,634,113,626,124,617,138,602,151,577,163"/>
+<area shape="poly" id="edge10_Node000019_Node000012" title=" " alt="" coords="590,210,648,199,801,179,802,185,649,204,591,215"/>
+<area shape="rect" id="Node000021" href="$a00590.html#gaa4cb9266a930adc1f1e0f607f7d6edb5" title="Quote a string properly." alt="" coords="666,11,751,38"/>
+<area shape="poly" id="edge12_Node000020_Node000021" title=" " alt="" coords="577,55,650,36,651,42,578,61"/>
+<area shape="poly" id="edge26_Node000022_Node000012" title=" " alt="" coords="383,290,403,302,415,315,422,329,427,356,433,381,440,393,451,405,491,437,531,463,569,483,607,496,646,501,685,496,725,481,767,456,794,431,815,401,830,367,841,331,853,262,856,206,861,206,859,262,847,333,835,369,819,403,798,434,770,460,727,486,686,501,646,506,606,501,567,488,528,468,488,441,447,409,435,396,428,383,422,357,417,331,410,319,399,307,380,295"/>
+<area shape="poly" id="edge25_Node000022_Node000018" title=" " alt="" coords="332,261,385,231,448,199,465,192,467,197,450,204,387,236,335,266"/>
+<area shape="poly" id="edge27_Node000022_Node000019" title=" " alt="" coords="370,261,447,242,449,248,371,266"/>
+<area shape="rect" id="Node000023" href="$a00593.html#gad96366d9fa93bfc283cef1299fbe97ab" title="copy a string from another" alt="" coords="469,368,580,396"/>
+<area shape="poly" id="edge17_Node000022_Node000023" title=" " alt="" coords="369,290,402,302,451,329,494,357,491,361,449,333,400,307,367,295"/>
+<area shape="rect" id="Node000025" href="$a00591.html#ga017c427e9599c031be5c555cb32abe2c" title="Reads a string from wire and put in a DSTR." alt="" coords="474,265,575,293"/>
+<area shape="poly" id="edge19_Node000022_Node000025" title=" " alt="" coords="384,276,458,276,458,281,384,281"/>
+<area shape="rect" id="Node000024" href="$a00593.html#ga656718f240d7403f986ae887d84a6ca1" title="Set string to a given buffer of characters." alt="" coords="649,419,768,446"/>
+<area shape="poly" id="edge18_Node000023_Node000024" title=" " alt="" coords="578,394,642,412,641,417,577,399"/>
+<area shape="poly" id="edge24_Node000025_Node000004" title=" " alt="" coords="575,263,599,250,635,211,684,150,689,154,639,214,602,255,577,268"/>
+<area shape="poly" id="edge23_Node000025_Node000012" title=" " alt="" coords="560,291,603,306,657,317,714,318,741,312,767,302,794,282,816,257,845,203,850,206,820,260,798,286,770,307,743,318,714,323,656,322,602,311,558,296"/>
+<area shape="rect" id="Node000026" href="$a00593.html#ga6aa14b8b717b51afcfb65bd55143689d" title="allocate space for length char" alt="" coords="653,265,764,293"/>
+<area shape="poly" id="edge20_Node000025_Node000026" title=" " alt="" coords="576,276,637,276,637,282,576,282"/>
+<area shape="rect" id="Node000027" href="$a00593.html#gae092e53680d954bcf4f19334987d43c7" title="Returns a buffer to edit the string." alt="" coords="658,367,759,394"/>
+<area shape="poly" id="edge21_Node000025_Node000027" title=" " alt="" coords="553,291,650,346,669,357,666,361,647,351,550,296"/>
+<area shape="rect" id="Node000028" href="$a00593.html#ga0cd7863ba7c2d2da4a193234472a3d14" title="limit length of string, MUST be &lt;= current length" alt="" coords="648,213,769,241"/>
+<area shape="poly" id="edge22_Node000025_Node000028" title=" " alt="" coords="575,262,641,243,643,248,577,267"/>
+<area shape="poly" id="edge29_Node000029_Node000003" title=" " alt="" coords="380,122,434,122,434,127,380,128"/>
+<area shape="poly" id="edge30_Node000029_Node000017" title=" " alt="" coords="374,109,400,97,414,84,423,71,432,58,447,44,458,38,460,42,451,48,436,61,427,74,418,88,402,101,377,114"/>
+<area shape="poly" id="edge31_Node000029_Node000018" title=" " alt="" coords="373,138,457,157,456,162,372,143"/>
+<area shape="poly" id="edge32_Node000029_Node000019" title=" " alt="" coords="335,138,387,167,450,198,467,205,465,210,448,203,385,172,333,143"/>
+</map>

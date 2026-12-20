@@ -1,0 +1,25 @@
+<map id="tds71_read_table_names" name="tds71_read_table_names">
+<area shape="rect" id="Node000001" title="Reads table names for TDS 7.1+." alt="" coords="5,108,190,136"/>
+<area shape="rect" id="Node000002" href="$a00592.html#gafb26aba5d935e40b87b95e21a5185848" title="Reads a string from wire in a new allocated buffer." alt="" coords="238,5,389,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="121,105,173,75,237,43,253,36,255,41,239,48,176,80,124,110"/>
+<area shape="rect" id="Node000016" href="$a00592.html#ga21e9de33de9c8c492aa2f96c823596bb" title="Frees list of names." alt="" coords="244,57,382,85"/>
+<area shape="poly" id="edge6_Node000001_Node000016" title=" " alt="" coords="159,105,236,86,237,92,160,110"/>
+<area shape="rect" id="Node000017" href="$a00591.html#ga0cb72d3f6943795c39db1fa692be0a58" title="Return a single byte from the input buffer." alt="" coords="453,157,558,185"/>
+<area shape="poly" id="edge7_Node000001_Node000017" title=" " alt="" coords="190,130,438,160,437,166,190,136"/>
+<area shape="rect" id="Node000018" href="$a00591.html#gad38aa5b9547817854ccba1fcc7855861" title="Get an uint16 from the server." alt="" coords="437,105,574,133"/>
+<area shape="poly" id="edge9_Node000001_Node000018" title=" " alt="" coords="190,119,421,117,421,122,190,124"/>
+<area shape="rect" id="Node000019" href="$a00590.html#ga8d8f2f1c91635ee95f30722208ae3043" title="Quote an id." alt="" coords="261,209,366,237"/>
+<area shape="poly" id="edge11_Node000001_Node000019" title=" " alt="" coords="127,134,239,189,264,200,262,205,237,194,125,139"/>
+<area shape="rect" id="Node000003" href="$a00591.html#ga90f080e6e9448feac15dee1370d66802" title="Fetch a string from the wire." alt="" coords="449,29,562,57"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="390,26,434,32,433,37,389,31"/>
+<area shape="rect" id="Node000004" href="$a00591.html#ga676c4dee6522815b16fdc8e448e43590" title="For UTF&#45;8 and similar, tds_iconv() may encounter a partial sequence when the chunk boundary is not al..." alt="" coords="622,29,760,57"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="563,40,607,40,607,46,563,46"/>
+<area shape="rect" id="Node000011" href="$a00591.html#gae777dd57e8d1bb40349d7d7d8434fddf" title="Get N bytes from the buffer and return them in the already allocated space &#160;&#160;given to us." alt="" coords="649,105,733,133"/>
+<area shape="poly" id="edge4_Node000003_Node000011" title=" " alt="" coords="543,55,642,96,640,101,541,60"/>
+<area shape="rect" id="Node000013" href="$a00591.html#ga410619783bdf2bb60b0f27a5578e0e07" title="Read in one &#39;packet&#39; from the server." alt="" coords="808,131,935,158"/>
+<area shape="poly" id="edge5_Node000011_Node000013" title=" " alt="" coords="734,122,792,131,792,136,733,128"/>
+<area shape="poly" id="edge8_Node000017_Node000013" title=" " alt="" coords="558,165,792,148,793,153,559,170"/>
+<area shape="poly" id="edge10_Node000018_Node000011" title=" " alt="" coords="574,116,633,116,633,122,574,122"/>
+<area shape="rect" id="Node000020" href="$a00590.html#gaa4cb9266a930adc1f1e0f607f7d6edb5" title="Quote a string properly." alt="" coords="463,209,548,237"/>
+<area shape="poly" id="edge12_Node000019_Node000020" title=" " alt="" coords="366,220,448,220,448,226,366,226"/>
+</map>

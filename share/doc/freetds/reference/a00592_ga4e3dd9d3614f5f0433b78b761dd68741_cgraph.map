@@ -1,0 +1,24 @@
+<map id="tds_process_col_fmt" name="tds_process_col_fmt">
+<area shape="rect" id="Node000001" title="tds_process_col_fmt() is the other half of result set processing under TDS 4.2." alt="" coords="5,108,160,136"/>
+<area shape="rect" id="Node000002" href="$a00592.html#ga91770634ce8c0d6f1fe007b45da186fd" title="Adjust column size according to client&#39;s encoding." alt="" coords="208,29,425,57"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="113,105,207,67,234,59,236,64,209,72,115,110"/>
+<area shape="rect" id="Node000008" href="$a00589.html#ga1224fb9277112dc2ce12531d2b73b145" title="Allocate space for row store return NULL on out of memory." alt="" coords="261,81,372,109"/>
+<area shape="poly" id="edge5_Node000001_Node000008" title=" " alt="" coords="160,110,245,101,246,106,160,116"/>
+<area shape="rect" id="Node000009" href="$a00591.html#gad38aa5b9547817854ccba1fcc7855861" title="Get an uint16 from the server." alt="" coords="248,133,385,161"/>
+<area shape="poly" id="edge6_Node000001_Node000009" title=" " alt="" coords="160,128,232,135,232,141,160,133"/>
+<area shape="rect" id="Node000013" href="$a00592.html#ga307f949194204f71f1a7e574424048b1" title="Returns string representation of the given type." alt="" coords="271,185,362,213"/>
+<area shape="poly" id="edge11_Node000001_Node000013" title=" " alt="" coords="116,134,209,170,257,184,255,189,207,175,114,139"/>
+<area shape="rect" id="Node000003" href="$a00592.html#gaacb26868882440aa08de9fb952628eaf" title="Allow for maximum possible size of converted data, while being careful about integer division truncat..." alt="" coords="473,5,657,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="425,30,457,27,458,32,426,35"/>
+<area shape="rect" id="Node000004" href="$a00588.html#ga1639ccaa7e17c07457bcb37f313bc52f" title="Get a iconv info structure, allocate and initialize if needed." alt="" coords="494,57,637,85"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="426,53,478,59,478,64,425,58"/>
+<area shape="rect" id="Node000005" href="$a00588.html#ga3a7a7b4d6ed344127e164dd0b443d790" title="Open iconv descriptors to convert between character sets (both directions)." alt="" coords="705,57,849,85"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="637,68,690,68,690,74,637,74"/>
+<area shape="rect" id="Node000010" href="$a00591.html#gae777dd57e8d1bb40349d7d7d8434fddf" title="Get N bytes from the buffer and return them in the already allocated space &#160;&#160;given to us." alt="" coords="523,133,607,161"/>
+<area shape="poly" id="edge7_Node000009_Node000010" title=" " alt="" coords="386,144,507,144,507,150,386,150"/>
+<area shape="rect" id="Node000011" href="$a00591.html#ga3e3f76009fce5ceedb2f42bb2c9aed2e" title="Close current socket." alt="" coords="897,145,1028,173"/>
+<area shape="poly" id="edge8_Node000010_Node000011" title=" " alt="" coords="608,146,881,154,881,159,608,151"/>
+<area shape="rect" id="Node000012" href="$a00591.html#ga410619783bdf2bb60b0f27a5578e0e07" title="Read in one &#39;packet&#39; from the server." alt="" coords="713,171,841,198"/>
+<area shape="poly" id="edge9_Node000010_Node000012" title=" " alt="" coords="608,152,699,168,698,173,607,157"/>
+<area shape="poly" id="edge10_Node000012_Node000011" title=" " alt="" coords="841,173,881,168,882,173,842,178"/>
+</map>

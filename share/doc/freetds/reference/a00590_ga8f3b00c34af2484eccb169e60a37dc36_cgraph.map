@@ -1,0 +1,7 @@
+<map id="tds_next_placeholder" name="tds_next_placeholder">
+<area shape="rect" id="Node000001" title="Get position of next placeholder." alt="" coords="5,32,166,60"/>
+<area shape="rect" id="Node000002" href="$a00590.html#gacf0a4f2a1c2166588f4d232eda737cf5" title="Skip a comment in a query." alt="" coords="214,5,358,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="166,32,198,28,199,33,166,38"/>
+<area shape="rect" id="Node000003" href="$a00590.html#ga0856776b63a475de7cd3fb62b1af2411" title="Skip quoting string (like &#39;sfsf&#39;, &quot;dflkdj&quot; or [dfkjd])." alt="" coords="222,57,350,85"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="166,53,207,59,206,64,166,59"/>
+</map>

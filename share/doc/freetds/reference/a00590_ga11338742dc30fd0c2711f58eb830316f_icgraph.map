@@ -1,0 +1,7 @@
+<map id="tds_send_cancel" name="tds_send_cancel">
+<area shape="rect" id="Node000001" title="tds_send_cancel() sends an empty packet (8 byte header only) tds_process_cancel should be called dire..." alt="" coords="133,32,261,60"/>
+<area shape="rect" id="Node000002" href="$a00575.html#ga5ea23272124fff03b8d87538c1ec3ee5" title="Cancel the current command batch." alt="" coords="5,5,85,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="117,35,85,29,86,23,118,29"/>
+<area shape="rect" id="Node000003" href="$a01485.html#abf18b98efef6ce2dc0b97d658a3a1918" title="Call the client library&#39;s error handler (for library&#45;generated errors only)." alt="" coords="9,57,81,85"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="118,62,82,68,81,63,117,57"/>
+</map>

@@ -1,0 +1,44 @@
+<map id="tds_process_end" name="tds_process_end">
+<area shape="rect" id="Node000001" title="tds_process_end() processes any of the DONE, DONEPROC, or DONEINPROC tokens." alt="" coords="5,76,135,104"/>
+<area shape="rect" id="Node000002" href="$a00591.html#gad38aa5b9547817854ccba1fcc7855861" title="Get an uint16 from the server." alt="" coords="193,25,330,53"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="124,73,191,55,192,60,126,78"/>
+<area shape="rect" id="Node000006" href="$a00592.html#ga69902dffb299d62a799888e0fa3ccd68" title="Attempt to close all deferred closes (dynamics and cursors)." alt="" coords="183,187,340,232"/>
+<area shape="poly" id="edge6_Node000001_Node000006" title=" " alt="" coords="96,102,213,176,210,181,93,106"/>
+<area shape="rect" id="Node000003" href="$a00591.html#gae777dd57e8d1bb40349d7d7d8434fddf" title="Get N bytes from the buffer and return them in the already allocated space &#160;&#160;given to us." alt="" coords="429,24,513,52"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="330,36,413,35,413,41,331,41"/>
+<area shape="rect" id="Node000004" href="$a00591.html#ga3e3f76009fce5ceedb2f42bb2c9aed2e" title="Close current socket." alt="" coords="851,24,982,52"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="513,25,602,10,703,3,803,10,848,17,847,23,802,15,703,8,603,15,514,30"/>
+<area shape="rect" id="Node000005" href="$a00591.html#ga410619783bdf2bb60b0f27a5578e0e07" title="Read in one &#39;packet&#39; from the server." alt="" coords="639,24,766,52"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="514,35,623,35,623,40,514,40"/>
+<area shape="poly" id="edge5_Node000005_Node000004" title=" " alt="" coords="767,35,835,35,835,40,767,40"/>
+<area shape="rect" id="Node000007" href="$a00590.html#gab25de0567ac096e8f8e88490eeddf562" title="Send a deallocation request to server." alt="" coords="400,196,542,224"/>
+<area shape="poly" id="edge7_Node000006_Node000007" title=" " alt="" coords="340,207,385,207,385,212,340,212"/>
+<area shape="rect" id="Node000012" href="$a00592.html#gaeeb1562044786ea17bea361ed83e6946" title="Process results for simple query as &quot;SET TEXTSIZE&quot; or &quot;USE dbname&quot; If the statement returns results,..." alt="" coords="396,127,546,172"/>
+<area shape="poly" id="edge11_Node000006_Node000012" title=" " alt="" coords="340,185,381,173,382,178,341,190"/>
+<area shape="rect" id="Node000084" href="$a00589.html#gabf2fdb0def5388508602ee7dd2f49506" title="Frees dynamic statement." alt="" coords="392,437,551,465"/>
+<area shape="poly" id="edge16_Node000006_Node000084" title=" " alt="" coords="284,231,450,424,446,427,280,234"/>
+<area shape="rect" id="Node000087" href="$a00590.html#gaf573d8d4d2660c8c27770573fca05ff5" title="Send a unprepare request for a prepared query." alt="" coords="388,283,554,310"/>
+<area shape="poly" id="edge19_Node000006_Node000087" title=" " alt="" coords="319,230,422,274,420,279,317,235"/>
+<area shape="rect" id="Node000008" href="$a00590.html#ga2a64baaf4aa50ef601a49b801dfdaaf6" title="Check if a cursor is allocated into the server." alt="" coords="602,128,803,156"/>
+<area shape="poly" id="edge8_Node000007_Node000008" title=" " alt="" coords="519,193,554,182,602,166,630,158,632,163,603,171,555,187,521,198"/>
+<area shape="rect" id="Node000009" href="$a00590.html#gada27f4cfce925240ad33b71b63ca692d" title="Flush query packet." alt="" coords="615,232,790,260"/>
+<area shape="poly" id="edge9_Node000007_Node000009" title=" " alt="" coords="543,218,601,227,600,232,543,223"/>
+<area shape="rect" id="Node000011" href="$a00590.html#ga34fb1084682cc31fe02a4a7946955a5a" title="Set current cursor." alt="" coords="631,180,774,208"/>
+<area shape="poly" id="edge10_Node000007_Node000011" title=" " alt="" coords="543,202,616,197,616,202,543,207"/>
+<area shape="rect" id="Node000013" href="$a00592.html#gabfc9de1d1fe718818caf63a4be4035a6" title="process all streams." alt="" coords="628,76,777,104"/>
+<area shape="poly" id="edge12_Node000012_Node000013" title=" " alt="" coords="545,128,631,105,632,111,547,133"/>
+<area shape="poly" id="edge14_Node000013_Node000001" title=" " alt="" coords="628,92,150,92,150,87,628,87"/>
+<area shape="poly" id="edge13_Node000013_Node000004" title=" " alt="" coords="762,73,841,53,842,58,763,78"/>
+<area shape="rect" id="Node000083" href="$a00590.html#gae8b7db85af16701fc0604eb117cbd4e4" title="Set current dynamic." alt="" coords="853,179,980,206"/>
+<area shape="poly" id="edge15_Node000013_Node000083" title=" " alt="" coords="770,102,804,114,849,139,888,167,885,171,846,144,802,119,768,107"/>
+<area shape="rect" id="Node000085" href="$a00589.html#ga1d60bf443e274797b1d1a9e7418ab962" title="Detach result info from it current socket." alt="" coords="631,437,774,465"/>
+<area shape="poly" id="edge17_Node000084_Node000085" title=" " alt="" coords="551,448,615,448,615,454,551,454"/>
+<area shape="rect" id="Node000086" href="$a00589.html#gabdc5fee73b22345c02ab894e49ad7f95" title="Frees all allocated input parameters of a dynamic statement." alt="" coords="617,489,788,517"/>
+<area shape="poly" id="edge18_Node000084_Node000086" title=" " alt="" coords="537,463,623,483,622,488,536,468"/>
+<area shape="poly" id="edge21_Node000087_Node000009" title=" " alt="" coords="537,279,621,261,622,266,538,285"/>
+<area shape="poly" id="edge22_Node000087_Node000083" title=" " alt="" coords="555,299,611,299,674,295,739,286,802,269,849,244,887,215,890,219,851,249,804,274,740,291,674,301,611,305,555,305"/>
+<area shape="rect" id="Node000088" href="$a00591.html#ga1fcaf8d488cc1390f106ce3ad0bf37b4" title="Output a string to wire automatic translate string to unicode if needed." alt="" coords="646,333,759,361"/>
+<area shape="poly" id="edge20_Node000087_Node000088" title=" " alt="" coords="538,308,631,329,630,334,537,313"/>
+<area shape="rect" id="Node000093" href="$a00590.html#ga0da385231bfa3dc49377e1fb2bea2c07" title="Start query packet of a given type." alt="" coords="641,385,764,413"/>
+<area shape="poly" id="edge23_Node000087_Node000093" title=" " alt="" coords="495,309,543,339,603,370,627,379,625,384,601,375,541,344,492,313"/>
+</map>

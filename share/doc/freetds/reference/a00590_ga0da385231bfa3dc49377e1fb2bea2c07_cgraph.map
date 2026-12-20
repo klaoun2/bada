@@ -1,0 +1,19 @@
+<map id="tds_start_query" name="tds_start_query">
+<area shape="rect" id="Node000001" title="Start query packet of a given type." alt="" coords="5,84,128,112"/>
+<area shape="rect" id="Node000002" href="$a00590.html#ga9ad2e6defce530a8778791cce0166ccd" title="Start query packet of a given type." alt="" coords="176,84,337,112"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="128,95,160,95,160,100,128,100"/>
+<area shape="rect" id="Node000003" href="$a00591.html#ga6b2b012b999bd0a4f159fabc8d11a5bf" title="Stop writing to server and cache every packet not sending them to server." alt="" coords="419,5,508,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="291,81,384,43,404,36,406,41,386,48,293,86"/>
+<area shape="rect" id="Node000004" href="$a00591.html#ga2660b893ae2bf36fe1b63b354e748bad" title="Stop keeping data for this specific freeze." alt="" coords="385,57,542,85"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="337,85,369,81,370,86,338,90"/>
+<area shape="rect" id="Node000005" href="$a00591.html#ga528cc96da09c11bc2930daae64e33e83" title="Compute how many bytes has been written from freeze." alt="" coords="392,109,535,137"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="338,105,378,110,377,115,337,110"/>
+<area shape="rect" id="Node000006" href="$a00591.html#ga1fcaf8d488cc1390f106ce3ad0bf37b4" title="Output a string to wire automatic translate string to unicode if needed." alt="" coords="407,161,520,189"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="294,110,386,146,406,153,404,158,384,151,292,115"/>
+<area shape="rect" id="Node000007" href="$a01479.html#a9d8eb43a81ff58ab423dce0ce95b9564" title="Reads and writes from a stream converting characters." alt="" coords="605,109,755,137"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="520,159,604,139,605,144,521,164"/>
+<area shape="rect" id="Node000011" href="$a01479.html#aa038a9125979f8f0915dbd53cbf27e5a" title="Initialize a data output stream." alt="" coords="590,161,770,189"/>
+<area shape="poly" id="edge7_Node000006_Node000011" title=" " alt="" coords="521,172,575,172,575,178,521,178"/>
+<area shape="rect" id="Node000013" href="$a01479.html#aa9e1e45f0305622dd6aed9f8fe158581" title="Initialize an input stream for read from a static allocated buffer." alt="" coords="591,213,769,241"/>
+<area shape="poly" id="edge8_Node000006_Node000013" title=" " alt="" coords="521,186,605,206,604,212,520,191"/>
+</map>

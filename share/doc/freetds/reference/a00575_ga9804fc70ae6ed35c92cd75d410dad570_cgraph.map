@@ -1,0 +1,16 @@
+<map id="dbtablecolinfo" name="dbtablecolinfo">
+<area shape="rect" id="Node000001" title="describe table column attributes with a single call (Freetds&#45;only API function modelled on dbcolinfo)" alt="" coords="5,57,120,85"/>
+<area shape="rect" id="Node000002" href="$a00581.html#ga45d1c0fba44eafde5e156a70af5d6126" title="Sanity checks for column&#45;oriented functions." alt="" coords="233,7,307,34"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="120,55,217,31,218,36,121,60"/>
+<area shape="rect" id="Node000004" href="$a00593.html#gac536f0e4d77d3cff5702719362ec1766" title="Returns a C version (NUL terminated string) of dstr." alt="" coords="636,57,740,85"/>
+<area shape="poly" id="edge5_Node000001_Node000004" title=" " alt="" coords="120,68,620,68,620,74,120,74"/>
+<area shape="rect" id="Node000006" href="$a00590.html#ga50d62edeb2a432e2dc668263f3f958ff" title="Return declaration for column (like &quot;varchar(20)&quot;)." alt="" coords="168,108,372,136"/>
+<area shape="poly" id="edge6_Node000001_Node000006" title=" " alt="" coords="121,83,196,101,195,106,120,88"/>
+<area shape="rect" id="Node000003" href="$a00581.html#ga302a4ce6559b81808e3be51615cd1b67" title="Call client&#45;installed error handler." alt="" coords="458,7,535,34"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="307,18,443,18,443,23,307,23"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="536,28,621,51,620,56,535,33"/>
+<area shape="rect" id="Node000005" href="$a00593.html#ga197c6af67f2e7469d06c2aa055917b1e" title="test if string is empty" alt="" coords="621,5,755,33"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="535,18,606,17,606,22,535,23"/>
+<area shape="rect" id="Node000007" href="$a00590.html#ga79e31bdb1d8e8e214ea2bed964ff0e77" title="Get column size for wire." alt="" coords="420,108,573,136"/>
+<area shape="poly" id="edge7_Node000006_Node000007" title=" " alt="" coords="372,119,405,119,405,124,372,124"/>
+</map>

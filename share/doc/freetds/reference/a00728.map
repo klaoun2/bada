@@ -1,0 +1,10 @@
+<map id="tds_pool" name="tds_pool">
+<area shape="rect" id="Node000001" title=" " alt="" coords="135,226,212,254"/>
+<area shape="rect" id="Node000002" href="$a00714.html" title=" " alt="" coords="5,116,126,144"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="91,152,163,224,159,228,87,156"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="143,119,152,130,144,139,127,143,125,138,142,135,147,130,139,123"/>
+<area shape="rect" id="Node000003" href="$a01290.html" title=" " alt="" coords="234,116,332,144"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="261,156,189,228,185,224,257,152"/>
+<area shape="rect" id="Node000004" href="$a01226.html" title=" " alt="" coords="239,5,326,33"/>
+<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="286,48,286,116,280,116,280,48"/>
+</map>

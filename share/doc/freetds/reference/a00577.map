@@ -1,0 +1,5 @@
+<map id="Bulk copy functions" name="Bulk copy functions">
+<area shape="rect" id="Node000002" href="$a00574.html" title="Functions callable by db&#45;lib client programs." alt="" coords="5,5,117,33"/>
+<area shape="rect" id="Node000001" title="Functions to bulk&#45;copy (a/k/a bcp) data to/from the database." alt="" coords="165,5,314,33"/>
+<area shape="rect" id="Node000003" href="$a00578.html" title="Static functions internal to the bcp library." alt="" coords="362,5,524,33"/>
+</map>

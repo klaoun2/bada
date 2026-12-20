@@ -1,0 +1,10 @@
+<map id="The db&#45;lib API" name="The db&#45;lib API">
+<area shape="rect" id="Node000001" title="Functions callable by db&#45;lib client programs." alt="" coords="5,161,117,189"/>
+<area shape="rect" id="Node000004" href="$a00577.html" title="Functions to bulk&#45;copy (a/k/a bcp) data to/from the database." alt="" coords="193,5,342,33"/>
+<area shape="rect" id="Node000002" href="$a00575.html" title="Core functions needed by most db&#45;lib programs." alt="" coords="199,57,336,85"/>
+<area shape="rect" id="Node000006" href="$a00580.html" title="Functions to manipulate DBDATETIME structures." alt="" coords="194,109,340,137"/>
+<area shape="rect" id="Node000007" href="$a00581.html" title="Functions called within db&#45;lib for self&#45;help." alt="" coords="228,161,306,189"/>
+<area shape="rect" id="Node000005" href="$a00579.html" title="Functions to manipulate the MONEY datatype." alt="" coords="203,213,332,241"/>
+<area shape="rect" id="Node000003" href="$a00576.html" title="Functions used with stored procedures." alt="" coords="165,265,370,293"/>
+<area shape="rect" id="Node000008" href="$a00582.html" title="Functions thus far not implemented in the FreeTDS db&#45;lib implementation." alt="" coords="204,317,330,345"/>
+</map>

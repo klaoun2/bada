@@ -1,0 +1,5 @@
+<map id="parse_int8" name="parse_int8">
+<area shape="rect" id="Node000001" title="convert a number in string to TDS_INT8" alt="" coords="5,5,95,33"/>
+<area shape="rect" id="Node000002" href="$a00587.html#ga53a19b5da172ff364d01e8f04b97015a" title="Parse a string for numbers." alt="" coords="143,5,260,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="95,16,127,16,127,22,95,22"/>
+</map>

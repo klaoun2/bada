@@ -1,0 +1,15 @@
+<map id="tds_read_interfaces" name="tds_read_interfaces">
+<area shape="rect" id="Node000001" title="Try to find the IP number and port for a (possibly) logical server name." alt="" coords="5,57,155,85"/>
+<area shape="rect" id="Node000002" href="$a00586.html#ga56bdc4a30ba2d473f78954a42b00f2f7" title="Open and read the file &#39;file&#39; searching for a logical server by the name of &#39;host&#39;." alt="" coords="203,57,360,85"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="155,68,187,68,187,74,155,74"/>
+<area shape="rect" id="Node000004" href="$a00593.html#gad96366d9fa93bfc283cef1299fbe97ab" title="copy a string from another" alt="" coords="419,5,530,33"/>
+<area shape="poly" id="edge6_Node000001_Node000004" title=" " alt="" coords="144,54,202,43,308,30,403,21,404,27,308,35,203,48,145,59"/>
+<area shape="rect" id="Node000006" href="$a00586.html#ga45281d1cb2ac649db65d80bb3ff06b66" title="Given a portname lookup the port." alt="" coords="412,109,537,137"/>
+<area shape="poly" id="edge7_Node000001_Node000006" title=" " alt="" coords="145,83,203,94,304,107,397,115,396,120,303,112,202,99,144,88"/>
+<area shape="rect" id="Node000003" href="$a00586.html#ga05c73c963f4d8904869c739c556c58a2" title="Set TDS version from given string." alt="" coords="408,57,541,85"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="360,68,392,68,392,74,360,74"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="335,54,405,35,407,40,336,59"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="336,83,407,102,405,107,335,88"/>
+<area shape="rect" id="Node000005" href="$a00593.html#ga656718f240d7403f986ae887d84a6ca1" title="Set string to a given buffer of characters." alt="" coords="589,5,709,33"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="531,16,574,16,574,22,531,22"/>
+</map>

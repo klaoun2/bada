@@ -1,0 +1,9 @@
+<map id="tds_config_verstr" name="tds_config_verstr">
+<area shape="rect" id="Node000001" title="Set TDS version from given string." alt="" coords="612,5,746,33"/>
+<area shape="rect" id="Node000002" href="$a00586.html#ga56bdc4a30ba2d473f78954a42b00f2f7" title="Open and read the file &#39;file&#39; searching for a logical server by the name of &#39;host&#39;." alt="" coords="407,5,564,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="597,22,565,22,565,16,597,16"/>
+<area shape="rect" id="Node000003" href="$a00586.html#ga66de78d379cad2ee3d6c26948ad6445f" title="Try to find the IP number and port for a (possibly) logical server name." alt="" coords="210,5,359,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="391,22,359,22,359,16,391,16"/>
+<area shape="rect" id="Node000004" href="$a00586.html#ga9ff2436ea56ddcdecf984acf46ce4b90" title="tds_read_config_info() will fill the tds connection structure based on configuration information gath..." alt="" coords="5,5,162,33"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="194,22,162,22,162,16,194,16"/>
+</map>

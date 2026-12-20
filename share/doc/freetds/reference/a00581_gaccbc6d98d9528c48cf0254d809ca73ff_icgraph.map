@@ -1,0 +1,7 @@
+<map id="default_err_handler" name="default_err_handler">
+<area shape="rect" id="Node000001" title="default error handler for db&#45;lib (handles library&#45;generated errors)" alt="" coords="153,32,301,60"/>
+<area shape="rect" id="Node000002" href="$a00575.html#gab8209543de865f359bdb32829fa8b757" title="Set an error handler, for messages from db&#45;lib." alt="" coords="5,5,105,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="137,35,105,30,106,24,138,29"/>
+<area shape="rect" id="Node000003" href="$a00575.html#ga564dd3a1bb0425a8957f1714d8b2a7c0" title="Initialize db&#45;lib." alt="" coords="26,57,84,85"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="138,62,85,70,84,64,137,56"/>
+</map>

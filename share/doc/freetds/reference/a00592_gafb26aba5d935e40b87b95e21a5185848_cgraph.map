@@ -1,0 +1,15 @@
+<map id="tds_alloc_get_string" name="tds_alloc_get_string">
+<area shape="rect" id="Node000001" title="Reads a string from wire in a new allocated buffer." alt="" coords="5,84,157,112"/>
+<area shape="rect" id="Node000002" href="$a00591.html#ga90f080e6e9448feac15dee1370d66802" title="Fetch a string from the wire." alt="" coords="205,84,318,112"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="157,95,189,95,189,100,157,100"/>
+<area shape="rect" id="Node000003" href="$a00591.html#ga676c4dee6522815b16fdc8e448e43590" title="For UTF&#45;8 and similar, tds_iconv() may encounter a partial sequence when the chunk boundary is not al..." alt="" coords="366,57,503,85"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="318,86,350,82,351,87,319,92"/>
+<area shape="rect" id="Node000010" href="$a00591.html#gae777dd57e8d1bb40349d7d7d8434fddf" title="Get N bytes from the buffer and return them in the already allocated space &#160;&#160;given to us." alt="" coords="392,109,477,137"/>
+<area shape="poly" id="edge6_Node000002_Node000010" title=" " alt="" coords="319,103,377,112,376,117,318,109"/>
+<area shape="rect" id="Node000004" href="$a01479.html#a9d8eb43a81ff58ab423dce0ce95b9564" title="Reads and writes from a stream converting characters." alt="" coords="569,5,720,33"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="493,54,570,35,571,40,494,59"/>
+<area shape="rect" id="Node000008" href="$a01479.html#abc3a77c8aa28842e7f28583cbabc1415" title="Initialize a data input stream." alt="" coords="559,57,730,85"/>
+<area shape="poly" id="edge4_Node000003_Node000008" title=" " alt="" coords="504,68,544,68,544,74,504,74"/>
+<area shape="rect" id="Node000013" href="$a01479.html#a9fe0d3799d2e3bde49b614c9d0c3785d" title="Initialize an output stream for write into a static allocated buffer." alt="" coords="551,109,738,137"/>
+<area shape="poly" id="edge5_Node000003_Node000013" title=" " alt="" coords="494,83,571,102,570,108,493,88"/>
+</map>

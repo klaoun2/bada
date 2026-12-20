@@ -1,0 +1,9 @@
+<map id="tds_count_placeholders" name="tds_count_placeholders">
+<area shape="rect" id="Node000001" title="Count the number of placeholders (&#39;?" alt="" coords="5,32,180,60"/>
+<area shape="rect" id="Node000002" href="$a00590.html#ga8f3b00c34af2484eccb169e60a37dc36" title="Get position of next placeholder." alt="" coords="228,32,388,60"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="180,43,212,43,212,48,180,48"/>
+<area shape="rect" id="Node000003" href="$a00590.html#gacf0a4f2a1c2166588f4d232eda737cf5" title="Skip a comment in a query." alt="" coords="436,5,580,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="388,32,420,28,421,33,389,38"/>
+<area shape="rect" id="Node000004" href="$a00590.html#ga0856776b63a475de7cd3fb62b1af2411" title="Skip quoting string (like &#39;sfsf&#39;, &quot;dflkdj&quot; or [dfkjd])." alt="" coords="444,57,572,85"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="389,53,429,59,429,64,388,59"/>
+</map>

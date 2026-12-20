@@ -1,0 +1,23 @@
+<map id="tds_count_placeholders_ucs2le" name="tds_count_placeholders_ucs2le">
+<area shape="rect" id="Node000001" title="Count the number of placeholders (&#39;?" alt="" coords="874,72,1048,116"/>
+<area shape="rect" id="Node000002" href="$a00590.html#ga6e42b4a1d1d3898229ea2fe4afc2ecec" title="Output params types and query (required by sp_prepare/sp_executesql/sp_prepexec)." alt="" coords="648,80,826,108"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="858,97,826,97,826,91,858,91"/>
+<area shape="rect" id="Node000006" href="$a00590.html#ga95e0fccedc459a4404f496eec74a369a" title="Sends a language string to the database server for processing." alt="" coords="407,36,600,64"/>
+<area shape="poly" id="edge13_Node000001_Node000006" title=" " alt="" coords="858,76,825,71,709,61,601,55,601,50,709,55,826,66,859,71"/>
+<area shape="rect" id="Node000027" href="$a00590.html#ga24345856c16b15aa3e84459c2f551320" title="Write string with parameters definition, useful for TDS7+." alt="" coords="654,132,820,176"/>
+<area shape="poly" id="edge8_Node000001_Node000027" title=" " alt="" coords="861,123,821,134,820,129,860,118"/>
+<area shape="rect" id="Node000003" href="$a00590.html#ga08877c101704bebe4fa57e0849dc272d" title="Creates a temporary stored procedure in the server and execute it." alt="" coords="416,140,592,168"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="667,115,561,142,560,137,665,110"/>
+<area shape="rect" id="Node000004" href="$a00590.html#gae603aed795a4c5bb26ab159a11256996" title="Submit a prepared query with parameters." alt="" coords="5,36,174,64"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="701,74,655,48,600,27,540,16,478,10,355,11,243,23,154,38,153,33,242,18,355,6,478,5,540,11,601,22,657,43,704,69"/>
+<area shape="rect" id="Node000005" href="$a00590.html#ga74eb08c3a1c85be8ac9db428842c8b9d" title="Creates a temporary stored procedure in the server." alt="" coords="428,88,579,116"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="633,100,580,102,579,97,633,95"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="645,79,580,67,581,62,646,74"/>
+<area shape="rect" id="Node000007" href="$a00590.html#ga5a29ae7f99d089dc3cea85ec6ee5f3ab" title="Sends a language string to the database server for processing." alt="" coords="222,36,359,64"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="392,53,359,53,359,47,392,47"/>
+<area shape="poly" id="edge7_Node000007_Node000004" title=" " alt="" coords="206,53,174,53,174,47,206,47"/>
+<area shape="poly" id="edge9_Node000027_Node000003" title=" " alt="" coords="639,157,592,157,592,151,639,151"/>
+<area shape="poly" id="edge10_Node000027_Node000004" title=" " alt="" coords="639,178,585,185,527,190,466,189,406,182,320,159,237,127,166,94,115,67,117,62,169,89,239,122,322,153,408,177,466,184,527,184,585,180,638,173"/>
+<area shape="poly" id="edge11_Node000027_Node000005" title=" " alt="" coords="638,135,569,119,570,114,639,130"/>
+<area shape="poly" id="edge12_Node000027_Node000006" title=" " alt="" coords="656,127,647,122,632,110,623,99,613,89,599,79,571,67,573,62,602,74,617,85,627,96,636,106,650,117,658,122"/>
+</map>

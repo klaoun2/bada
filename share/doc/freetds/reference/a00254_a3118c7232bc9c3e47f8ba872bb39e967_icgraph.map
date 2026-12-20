@@ -1,0 +1,11 @@
+<map id="tds7_build_bulk_insert_stmt" name="tds7_build_bulk_insert_stmt">
+<area shape="rect" id="Node000001" title="Help to build query to be sent to server." alt="" coords="612,32,817,60"/>
+<area shape="rect" id="Node000002" href="$a00254.html#ab4d7e5309152f54613d52c8469a07fd8" title="Prepare the query to be sent to server to request BCP information." alt="" coords="375,32,564,60"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="597,48,565,48,565,43,597,43"/>
+<area shape="rect" id="Node000003" href="$a00254.html#a5eec23828b0610c58de248c4edb53879" title="Start bulk copy to server." alt="" coords="162,32,327,60"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="359,48,327,48,327,43,359,43"/>
+<area shape="rect" id="Node000004" href="$a00578.html#ga7370f1223f13510d6b33e98f2de09fb5" title=" " alt="" coords="5,5,114,33"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="146,34,114,30,114,24,147,29"/>
+<area shape="rect" id="Node000006" href="$a00577.html#gaf1130ac97f6af55e86ec70b0aa4f5b40" title="Write data in host variables to the table." alt="" coords="6,57,113,85"/>
+<area shape="poly" id="edge4_Node000003_Node000006" title=" " alt="" coords="147,62,113,67,113,61,146,57"/>
+</map>

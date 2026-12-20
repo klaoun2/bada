@@ -1,0 +1,9 @@
+<map id="tds_count_placeholders" name="tds_count_placeholders">
+<area shape="rect" id="Node000001" title="Count the number of placeholders (&#39;?" alt="" coords="477,32,651,60"/>
+<area shape="rect" id="Node000002" href="$a00590.html#ga02c6ce3ff96369603a6ee4efee64caae" title="Emulate prepared execute traslating to a normal language." alt="" coords="222,32,429,60"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="461,48,430,48,430,43,461,43"/>
+<area shape="rect" id="Node000003" href="$a00590.html#gae603aed795a4c5bb26ab159a11256996" title="Submit a prepared query with parameters." alt="" coords="5,5,174,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="206,35,174,31,174,26,206,30"/>
+<area shape="rect" id="Node000004" href="$a00590.html#ga3e7b4793c6f799fbc6c174f673bb5b32" title="Sends a previously prepared dynamic statement to the server." alt="" coords="13,57,166,85"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="206,61,167,66,166,60,206,56"/>
+</map>

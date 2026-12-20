@@ -1,0 +1,60 @@
+#!/bin/sh
+# Keeps the package's own PHP-FPM (127.0.0.1:9085) running. On some systems (seen on DSM 7.4.1)
+# something outside the package sends php-fpm SIGTERM; DSM then reports the package as stopped
+# and Web Station disables the PHP 8.5 backend for every profile (sites return 503).
+# start-stop-status tracks this script's pid, so a php-fpm killed from outside is restarted here
+# and the package stays running. Its name and command line deliberately don't contain "php-fpm".
+# SIGTERM/SIGINT (the package's stop) stops php-fpm and exits.
+PKGDEST=${SYNOPKG_PKGDEST:-/var/packages/php85/target}
+PKGVAR=${SYNOPKG_PKGVAR:-/var/packages/php85/var}
+FPM=$PKGDEST/sbin/php-fpm
+child=""
+sleeper=""
+
+log() { echo "$(date '+%d-%b-%Y %H:%M:%S') $*"; }
+# php-fpm processes owned by the package user. When the master dies abruptly its pool workers
+# live on as orphans holding 127.0.0.1:9085, so a new master couldn't bind. Web Station's own
+# php-fpm instances run as other users and are never touched; skipped entirely as root.
+own_fpm() {
+    [ "$(id -u)" -eq 0 ] && return
+    for p in /proc/[0-9]*; do
+        [ -O "$p" ] && [ "$(cat "$p/comm" 2>/dev/null)" = php-fpm ] && echo "${p#/proc/}"
+    done
+}
+kill_leftovers() {
+    left=$(own_fpm)
+    [ -z "$left" ] && return
+    log "stopping leftover php-fpm processes: $(echo $left)"
+    kill -TERM $left 2>/dev/null
+    for i in 1 2 3 4 5; do [ -z "$(own_fpm)" ] && return; sleep 1; done
+    kill -KILL $(own_fpm) 2>/dev/null
+}
+shutdown() {
+    [ -n "$sleeper" ] && kill "$sleeper" 2>/dev/null
+    [ -n "$child" ] && kill -TERM "$child" 2>/dev/null && wait "$child"
+    kill_leftovers
+    exit 0
+}
+trap shutdown TERM INT
+
+delay=1
+while :; do
+    kill_leftovers
+    started=$(date +%s)
+    "$FPM" --nodaemonize --fpm-config "$PKGVAR/php-fpm.conf" --pid "$PKGVAR/php-fpm.pid" &
+    child=$!
+    wait "$child"
+    rc=$?
+    child=""
+    # Restart after 2 s; back off up to 60 s if php-fpm can't stay up (e.g. a broken php-fpm.conf)
+    if [ $(( $(date +%s) - started )) -lt 30 ]; then
+        delay=$(( delay * 2 > 60 ? 60 : delay * 2 ))
+    else
+        delay=2
+    fi
+    log "php-fpm exited (status $rc) without the package being stopped, restarting in ${delay} s"
+    sleep "$delay" &
+    sleeper=$!
+    wait "$sleeper"
+    sleeper=""
+done

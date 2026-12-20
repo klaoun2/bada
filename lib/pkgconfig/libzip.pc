@@ -1,0 +1,14 @@
+prefix=/spksrc/spk/php85/work-armv7-7.1/install/var/packages/php85/target
+exec_prefix=${prefix}
+bindir=${prefix}/bin
+libdir=${prefix}/lib
+includedir=${prefix}/include
+
+zipcmp=${bindir}/zipcmp
+
+Name: libzip
+Description: library for handling zip archives
+Version: 1.12.1
+Libs:  -L${libdir} -lzip
+Libs.private:  -lz -lbz2 -llzma -lssl -lcrypto
+Cflags: -I${includedir}

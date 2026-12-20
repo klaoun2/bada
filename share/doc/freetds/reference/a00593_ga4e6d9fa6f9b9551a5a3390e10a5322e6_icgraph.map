@@ -1,0 +1,25 @@
+<map id="tds_dstr_dup" name="tds_dstr_dup">
+<area shape="rect" id="Node000001" title="Duplicate a string from another dynamic string." alt="" coords="990,208,1094,236"/>
+<area shape="rect" id="Node000002" href="$a00592.html#gabe2bdd5a41ce067cb31aef18ff81cb1c" title="tds5_process_result2() is the new TDS 5.0 result set processing routine." alt="" coords="784,157,942,185"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="975,206,914,188,915,183,977,201"/>
+<area shape="rect" id="Node000019" href="$a00254.html#ac6610c72bd31bad5378f760fa9b12d66" title="Initialize BCP information." alt="" coords="5,183,105,210"/>
+<area shape="poly" id="edge10_Node000001_Node000019" title=" " alt="" coords="975,224,661,224,441,224,255,217,105,204,105,199,255,212,441,219,661,219,975,219"/>
+<area shape="rect" id="Node000036" href="$a00586.html#ga9ff2436ea56ddcdecf984acf46ce4b90" title="tds_read_config_info() will fill the tds connection structure based on configuration information gath..." alt="" coords="785,259,941,286"/>
+<area shape="poly" id="edge11_Node000001_Node000036" title=" " alt="" coords="977,243,915,261,914,256,975,238"/>
+<area shape="rect" id="Node000003" href="$a00592.html#ga39453d084f3f780ac4602d4abf2839f7" title="tds_process_default_tokens() is a catch all function that is called to process tokens not known to ot..." alt="" coords="584,48,736,92"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="819,152,705,95,708,90,821,148"/>
+<area shape="rect" id="Node000005" href="$a00592.html#gabfc9de1d1fe718818caf63a4be4035a6" title="process all streams." alt="" coords="153,107,301,134"/>
+<area shape="poly" id="edge9_Node000002_Node000005" title=" " alt="" coords="768,174,574,168,461,160,349,148,287,137,288,132,349,143,461,155,574,162,768,168"/>
+<area shape="rect" id="Node000004" href="$a00592.html#ga65a2316369529731732f200c190d05d6" title="tds_process_info() is called for INFO, ERR, or EED tokens and is responsible for calling the CLI&#39;s me..." alt="" coords="378,5,508,33"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="569,60,476,36,478,31,570,55"/>
+<area shape="poly" id="edge8_Node000003_Node000005" title=" " alt="" coords="569,77,463,85,349,98,290,109,289,103,349,93,463,79,568,72"/>
+<area shape="rect" id="Node000035" href="$a00592.html#ga93945b42d45ee28ae1296b35a1c1e9bb" title="tds_process_login_tokens() is called after sending the login packet to the server." alt="" coords="349,107,536,134"/>
+<area shape="poly" id="edge7_Node000003_Node000035" title=" " alt="" coords="570,93,506,109,505,103,569,88"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="524,27,597,44,596,50,522,32"/>
+<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="381,41,350,54,296,81,252,108,249,104,294,77,348,49,379,36"/>
+<area shape="poly" id="edge6_Node000005_Node000019" title=" " alt="" coords="180,144,90,185,87,180,178,139"/>
+<area shape="rect" id="Node000037" href="$a00581.html#gae6da75d7b9e7b567890fc83c9459d824" title="Form a connection with the server." alt="" coords="615,259,705,286"/>
+<area shape="poly" id="edge12_Node000036_Node000037" title=" " alt="" coords="769,275,705,275,705,270,769,270"/>
+<area shape="rect" id="Node000038" href="$a00092.html#af2b7a0ebad53fe7e4e0eda3bbdb89de3" title="Normally not used." alt="" coords="408,259,477,286"/>
+<area shape="poly" id="edge13_Node000037_Node000038" title=" " alt="" coords="600,275,478,275,478,270,600,270"/>
+</map>

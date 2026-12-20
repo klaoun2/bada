@@ -1,0 +1,29 @@
+<map id="tds_process_compute_result" name="tds_process_compute_result">
+<area shape="rect" id="Node000001" title="tds_process_compute_result() processes compute result sets." alt="" coords="5,180,168,224"/>
+<area shape="rect" id="Node000002" href="$a00592.html#ga91770634ce8c0d6f1fe007b45da186fd" title="Adjust column size according to client&#39;s encoding." alt="" coords="216,57,433,85"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="108,177,154,135,183,114,214,95,232,88,234,93,217,100,186,118,158,139,111,181"/>
+<area shape="rect" id="Node000008" href="$a00593.html#gad96366d9fa93bfc283cef1299fbe97ab" title="copy a string from another" alt="" coords="269,109,380,137"/>
+<area shape="poly" id="edge5_Node000001_Node000008" title=" " alt="" coords="139,176,215,147,253,136,255,141,217,152,140,181"/>
+<area shape="rect" id="Node000010" href="$a00593.html#ga197c6af67f2e7469d06c2aa055917b1e" title="test if string is empty" alt="" coords="258,161,391,189"/>
+<area shape="poly" id="edge7_Node000001_Node000010" title=" " alt="" coords="168,190,242,182,242,187,168,195"/>
+<area shape="rect" id="Node000011" href="$a00591.html#ga0cb72d3f6943795c39db1fa692be0a58" title="Return a single byte from the input buffer." alt="" coords="272,213,377,241"/>
+<area shape="poly" id="edge8_Node000001_Node000011" title=" " alt="" coords="168,208,256,217,256,223,168,213"/>
+<area shape="rect" id="Node000014" href="$a00591.html#gae777dd57e8d1bb40349d7d7d8434fddf" title="Get N bytes from the buffer and return them in the already allocated space &#160;&#160;given to us." alt="" coords="282,265,366,293"/>
+<area shape="poly" id="edge11_Node000001_Node000014" title=" " alt="" coords="142,222,216,250,268,264,266,269,215,255,140,227"/>
+<area shape="rect" id="Node000015" href="$a00592.html#ga62dc14d21453e88e24880ee0acaca73a" title="Returns string representation for a given operation." alt="" coords="282,317,366,345"/>
+<area shape="poly" id="edge14_Node000001_Node000015" title=" " alt="" coords="111,222,158,263,186,284,217,302,268,320,266,325,215,307,183,289,154,268,108,226"/>
+<area shape="rect" id="Node000003" href="$a00592.html#gaacb26868882440aa08de9fb952628eaf" title="Allow for maximum possible size of converted data, while being careful about integer division truncat..." alt="" coords="481,5,665,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="394,54,488,34,489,39,395,59"/>
+<area shape="rect" id="Node000004" href="$a00588.html#ga1639ccaa7e17c07457bcb37f313bc52f" title="Get a iconv info structure, allocate and initialize if needed." alt="" coords="502,57,645,85"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="434,68,486,68,486,74,434,74"/>
+<area shape="rect" id="Node000005" href="$a00588.html#ga3a7a7b4d6ed344127e164dd0b443d790" title="Open iconv descriptors to convert between character sets (both directions)." alt="" coords="713,57,857,85"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="645,68,698,68,698,74,645,74"/>
+<area shape="rect" id="Node000009" href="$a00593.html#ga656718f240d7403f986ae887d84a6ca1" title="Set string to a given buffer of characters." alt="" coords="514,109,633,137"/>
+<area shape="poly" id="edge6_Node000008_Node000009" title=" " alt="" coords="380,120,498,120,498,126,380,126"/>
+<area shape="rect" id="Node000012" href="$a00591.html#ga410619783bdf2bb60b0f27a5578e0e07" title="Read in one &#39;packet&#39; from the server." alt="" coords="510,215,637,242"/>
+<area shape="poly" id="edge9_Node000011_Node000012" title=" " alt="" coords="377,225,494,225,494,231,377,230"/>
+<area shape="rect" id="Node000013" href="$a00591.html#ga3e3f76009fce5ceedb2f42bb2c9aed2e" title="Close current socket." alt="" coords="719,240,851,268"/>
+<area shape="poly" id="edge10_Node000012_Node000013" title=" " alt="" coords="638,233,704,242,703,247,637,239"/>
+<area shape="poly" id="edge13_Node000014_Node000012" title=" " alt="" coords="366,268,494,242,495,247,367,273"/>
+<area shape="poly" id="edge12_Node000014_Node000013" title=" " alt="" coords="367,274,703,256,704,261,367,280"/>
+</map>

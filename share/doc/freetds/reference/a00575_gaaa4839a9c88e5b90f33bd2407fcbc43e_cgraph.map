@@ -1,0 +1,7 @@
+<map id="dbsprhead" name="dbsprhead">
+<area shape="rect" id="Node000001" title="Print result set headings to a buffer." alt="" coords="5,32,95,60"/>
+<area shape="rect" id="Node000002" href="$a00593.html#gac536f0e4d77d3cff5702719362ec1766" title="Returns a C version (NUL terminated string) of dstr." alt="" coords="143,5,247,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="95,35,127,29,128,34,96,40"/>
+<area shape="rect" id="Node000003" href="$a00593.html#ga396f139e4f886ac1b224a735138e73dd" title="Returns the length of the string in bytes." alt="" coords="145,57,245,85"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="96,51,130,57,129,62,95,56"/>
+</map>

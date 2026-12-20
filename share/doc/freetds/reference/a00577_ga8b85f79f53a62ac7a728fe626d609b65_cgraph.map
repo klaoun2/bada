@@ -1,0 +1,15 @@
+<map id="bcp_done" name="bcp_done">
+<area shape="rect" id="Node000001" title="Conclude the transfer of data from program variables." alt="" coords="5,32,89,60"/>
+<area shape="rect" id="Node000002" href="$a00578.html#gaa134c1c3ccc4326e693adb8357272f1d" title=" " alt="" coords="137,5,277,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="89,36,121,31,122,36,90,42"/>
+<area shape="rect" id="Node000004" href="$a00254.html#ade7df2db455b61edc83819ad60edb339" title="Tell we finished sending BCP data to server." alt="" coords="152,57,262,85"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="90,50,137,57,136,63,89,55"/>
+<area shape="rect" id="Node000003" href="$a00578.html#gacf69ac4cbe8e3c3e6ea665e31e5e85b8" title=" " alt="" coords="326,5,473,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="277,16,311,16,311,22,277,22"/>
+<area shape="rect" id="Node000005" href="$a00591.html#ga5feb53554e8917a81bbbc332163a61fb" title="Flush packet to server." alt="" coords="334,57,465,85"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="263,68,319,68,319,74,263,74"/>
+<area shape="rect" id="Node000006" href="$a00592.html#gaeeb1562044786ea17bea361ed83e6946" title="Process results for simple query as &quot;SET TEXTSIZE&quot; or &quot;USE dbname&quot; If the statement returns results,..." alt="" coords="325,109,474,154"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="255,83,312,101,311,106,253,88"/>
+<area shape="rect" id="Node000007" href="$a00592.html#gabfc9de1d1fe718818caf63a4be4035a6" title="process all streams." alt="" coords="522,117,671,145"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="475,128,507,128,507,134,475,134"/>
+</map>

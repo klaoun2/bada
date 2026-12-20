@@ -1,0 +1,13 @@
+<map id="dbdata" name="dbdata">
+<area shape="rect" id="Node000001" title="Get address of data in a regular result column." alt="" coords="5,32,72,60"/>
+<area shape="rect" id="Node000002" href="$a00581.html#ga3c6f474c0662158f3100fe464bf077d9" title="Return data from a column." alt="" coords="120,5,212,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="71,36,104,29,105,35,72,42"/>
+<area shape="rect" id="Node000003" href="$a00581.html#ga45d1c0fba44eafde5e156a70af5d6126" title="Sanity checks for column&#45;oriented functions." alt="" coords="129,57,203,85"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="72,50,114,58,113,63,71,55"/>
+<area shape="rect" id="Node000004" href="$a00581.html#ga302a4ce6559b81808e3be51615cd1b67" title="Call client&#45;installed error handler." alt="" coords="260,57,336,85"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="204,68,245,68,245,74,204,74"/>
+<area shape="rect" id="Node000005" href="$a00593.html#gac536f0e4d77d3cff5702719362ec1766" title="Returns a C version (NUL terminated string) of dstr." alt="" coords="399,31,503,58"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="336,62,383,54,384,59,337,67"/>
+<area shape="rect" id="Node000006" href="$a00593.html#ga197c6af67f2e7469d06c2aa055917b1e" title="test if string is empty" alt="" coords="384,83,518,110"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="337,75,369,80,368,86,336,80"/>
+</map>

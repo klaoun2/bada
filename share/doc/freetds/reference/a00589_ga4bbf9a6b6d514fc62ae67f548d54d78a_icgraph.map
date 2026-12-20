@@ -1,0 +1,13 @@
+<map id="tds_alloc_param_data" name="tds_alloc_param_data">
+<area shape="rect" id="Node000001" title="Allocate data for a parameter." alt="" coords="880,95,1044,123"/>
+<area shape="rect" id="Node000002" href="$a00592.html#gacb3354443bcefe7a500a500a4904cc05" title="process output parameters of a stored procedure." alt="" coords="640,95,832,123"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="864,112,832,112,832,106,864,106"/>
+<area shape="rect" id="Node000003" href="$a00592.html#ga9fdef8228d29cab7fa9098f07fa73fba" title="Process parameters from networks." alt="" coords="401,56,592,101"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="624,97,593,93,593,88,625,92"/>
+<area shape="rect" id="Node000006" href="$a00592.html#gabfc9de1d1fe718818caf63a4be4035a6" title="process all streams." alt="" coords="5,74,154,102"/>
+<area shape="poly" id="edge6_Node000002_Node000006" title=" " alt="" coords="624,115,592,116,497,117,401,116,270,108,154,98,154,92,270,102,401,110,497,112,592,110,624,110"/>
+<area shape="rect" id="Node000004" href="$a00592.html#ga39453d084f3f780ac4602d4abf2839f7" title="tds_process_default_tokens() is a catch all function that is called to process tokens not known to ot..." alt="" coords="202,5,353,50"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="386,55,353,48,354,43,387,50"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="386,83,154,89,154,83,385,78"/>
+<area shape="poly" id="edge4_Node000004_Node000006" title=" " alt="" coords="188,57,129,76,127,71,187,52"/>
+</map>

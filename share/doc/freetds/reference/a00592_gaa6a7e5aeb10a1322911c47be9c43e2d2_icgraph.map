@@ -1,0 +1,13 @@
+<map id="tds5_process_optioncmd" name="tds5_process_optioncmd">
+<area shape="rect" id="Node000001" title="Process option cmd results." alt="" coords="636,31,819,58"/>
+<area shape="rect" id="Node000002" href="$a00592.html#ga39453d084f3f780ac4602d4abf2839f7" title="tds_process_default_tokens() is a catch all function that is called to process tokens not known to ot..." alt="" coords="437,22,588,67"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="621,47,589,47,589,42,621,42"/>
+<area shape="rect" id="Node000003" href="$a00592.html#ga65a2316369529731732f200c190d05d6" title="tds_process_info() is called for INFO, ERR, or EED tokens and is responsible for calling the CLI&#39;s me..." alt="" coords="230,5,360,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="421,45,351,36,352,31,422,40"/>
+<area shape="rect" id="Node000004" href="$a00592.html#gabfc9de1d1fe718818caf63a4be4035a6" title="process all streams." alt="" coords="5,31,154,58"/>
+<area shape="poly" id="edge6_Node000002_Node000004" title=" " alt="" coords="421,47,154,47,154,42,421,42"/>
+<area shape="rect" id="Node000034" href="$a00592.html#ga93945b42d45ee28ae1296b35a1c1e9bb" title="tds_process_login_tokens() is called after sending the login packet to the server." alt="" coords="202,107,389,134"/>
+<area shape="poly" id="edge5_Node000002_Node000034" title=" " alt="" coords="435,75,390,91,339,109,338,104,388,86,433,70"/>
+<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="376,17,437,24,437,30,376,22"/>
+<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="215,31,154,38,154,33,215,26"/>
+</map>

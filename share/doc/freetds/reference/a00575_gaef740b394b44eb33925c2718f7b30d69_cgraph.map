@@ -1,0 +1,7 @@
+<map id="dbclose" name="dbclose">
+<area shape="rect" id="Node000001" title="Close a connection to the server and free associated resources." alt="" coords="5,32,77,60"/>
+<area shape="rect" id="Node000002" href="$a00575.html#ga0fcfcf6846442dac9dd5584d270ec72a" title="Erase the command buffer, in case DBNOAUTOFREE was set with dbsetopt()." alt="" coords="148,5,232,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="77,37,133,27,134,32,78,42"/>
+<area shape="rect" id="Node000003" href="$a00591.html#ga3e3f76009fce5ceedb2f42bb2c9aed2e" title="Close current socket." alt="" coords="125,57,256,85"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="78,49,110,55,109,60,77,54"/>
+</map>

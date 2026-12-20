@@ -1,0 +1,38 @@
+<map id="tds7_get_data_info" name="tds7_get_data_info">
+<area shape="rect" id="Node000001" title="Reads data information from wire." alt="" coords="5,239,151,266"/>
+<area shape="rect" id="Node000002" href="$a00592.html#ga91770634ce8c0d6f1fe007b45da186fd" title="Adjust column size according to client&#39;s encoding." alt="" coords="199,57,416,85"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="95,236,275,93,278,97,99,240"/>
+<area shape="rect" id="Node000008" href="$a00593.html#gac536f0e4d77d3cff5702719362ec1766" title="Returns a C version (NUL terminated string) of dstr." alt="" coords="255,187,360,214"/>
+<area shape="poly" id="edge5_Node000001_Node000008" title=" " alt="" coords="142,235,239,213,241,218,143,241"/>
+<area shape="rect" id="Node000009" href="$a00591.html#ga017c427e9599c031be5c555cb32abe2c" title="Reads a string from wire and put in a DSTR." alt="" coords="257,239,358,266"/>
+<area shape="poly" id="edge6_Node000001_Node000009" title=" " alt="" coords="151,250,241,250,241,255,151,255"/>
+<area shape="rect" id="Node000025" href="$a00591.html#ga0cb72d3f6943795c39db1fa692be0a58" title="Return a single byte from the input buffer." alt="" coords="715,367,821,394"/>
+<area shape="poly" id="edge17_Node000001_Node000025" title=" " alt="" coords="125,264,274,308,369,332,464,351,589,367,700,375,699,381,589,373,464,356,367,337,273,313,123,269"/>
+<area shape="rect" id="Node000026" href="$a00592.html#ga307f949194204f71f1a7e574424048b1" title="Returns string representation of the given type." alt="" coords="262,416,352,444"/>
+<area shape="poly" id="edge19_Node000001_Node000026" title=" " alt="" coords="89,265,131,328,163,365,200,396,223,408,248,416,246,421,221,413,197,400,159,368,127,332,85,268"/>
+<area shape="rect" id="Node000003" href="$a00592.html#gaacb26868882440aa08de9fb952628eaf" title="Allow for maximum possible size of converted data, while being careful about integer division truncat..." alt="" coords="464,5,648,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="377,54,471,34,472,39,378,59"/>
+<area shape="rect" id="Node000004" href="$a00588.html#ga1639ccaa7e17c07457bcb37f313bc52f" title="Get a iconv info structure, allocate and initialize if needed." alt="" coords="484,57,628,85"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="417,68,469,68,469,74,417,74"/>
+<area shape="rect" id="Node000005" href="$a00588.html#ga3a7a7b4d6ed344127e164dd0b443d790" title="Open iconv descriptors to convert between character sets (both directions)." alt="" coords="696,57,840,85"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="628,68,681,68,681,74,628,74"/>
+<area shape="rect" id="Node000010" href="$a00593.html#ga6aa14b8b717b51afcfb65bd55143689d" title="allocate space for length char" alt="" coords="500,109,612,137"/>
+<area shape="poly" id="edge7_Node000009_Node000010" title=" " alt="" coords="358,246,387,238,414,224,430,206,438,187,445,167,462,148,484,135,487,140,466,152,450,170,443,189,435,209,418,228,389,243,359,251"/>
+<area shape="rect" id="Node000011" href="$a00593.html#gae092e53680d954bcf4f19334987d43c7" title="Returns a buffer to edit the string." alt="" coords="506,161,607,189"/>
+<area shape="poly" id="edge8_Node000009_Node000011" title=" " alt="" coords="358,240,415,223,463,199,490,190,492,195,465,204,417,228,359,245"/>
+<area shape="rect" id="Node000012" href="$a00593.html#ga0cd7863ba7c2d2da4a193234472a3d14" title="limit length of string, MUST be &lt;= current length" alt="" coords="496,213,616,241"/>
+<area shape="poly" id="edge9_Node000009_Node000012" title=" " alt="" coords="358,245,480,232,481,237,359,250"/>
+<area shape="rect" id="Node000013" href="$a00591.html#gae777dd57e8d1bb40349d7d7d8434fddf" title="Get N bytes from the buffer and return them in the already allocated space &#160;&#160;given to us." alt="" coords="726,263,810,290"/>
+<area shape="poly" id="edge10_Node000009_Node000013" title=" " alt="" coords="359,252,710,271,710,276,358,258"/>
+<area shape="rect" id="Node000016" href="$a00591.html#ga90f080e6e9448feac15dee1370d66802" title="Fetch a string from the wire." alt="" coords="500,315,613,342"/>
+<area shape="poly" id="edge14_Node000009_Node000016" title=" " alt="" coords="356,264,494,307,493,312,355,270"/>
+<area shape="rect" id="Node000014" href="$a00591.html#ga3e3f76009fce5ceedb2f42bb2c9aed2e" title="Close current socket." alt="" coords="1063,288,1194,316"/>
+<area shape="poly" id="edge11_Node000013_Node000014" title=" " alt="" coords="811,277,1048,294,1047,299,811,282"/>
+<area shape="rect" id="Node000015" href="$a00591.html#ga410619783bdf2bb60b0f27a5578e0e07" title="Read in one &#39;packet&#39; from the server." alt="" coords="888,313,1015,341"/>
+<area shape="poly" id="edge12_Node000013_Node000015" title=" " alt="" coords="812,286,885,306,883,311,810,291"/>
+<area shape="poly" id="edge13_Node000015_Node000014" title=" " alt="" coords="1015,315,1048,311,1048,316,1016,321"/>
+<area shape="poly" id="edge16_Node000016_Node000013" title=" " alt="" coords="612,312,710,288,711,293,614,317"/>
+<area shape="rect" id="Node000017" href="$a00591.html#ga676c4dee6522815b16fdc8e448e43590" title="For UTF&#45;8 and similar, tds_iconv() may encounter a partial sequence when the chunk boundary is not al..." alt="" coords="699,315,837,342"/>
+<area shape="poly" id="edge15_Node000016_Node000017" title=" " alt="" coords="613,326,684,326,684,331,613,331"/>
+<area shape="poly" id="edge18_Node000025_Node000015" title=" " alt="" coords="817,364,886,343,887,348,819,369"/>
+</map>

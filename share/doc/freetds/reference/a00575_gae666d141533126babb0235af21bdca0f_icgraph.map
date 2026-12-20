@@ -1,0 +1,7 @@
+<map id="dbdatlen" name="dbdatlen">
+<area shape="rect" id="Node000001" title="Get size of current row&#39;s data in a regular result column." alt="" coords="143,32,221,60"/>
+<area shape="rect" id="Node000002" href="$a00575.html#gaa30be3414a97aac6139af2e928db91ca" title="Print a result set to stdout." alt="" coords="13,5,87,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="127,37,87,29,88,24,128,32"/>
+<area shape="rect" id="Node000003" href="$a00575.html#gaf641c8e3d34607ca8b7ac2afed3e6d67" title="Print a regular result row to a buffer." alt="" coords="5,57,95,85"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="128,59,96,65,95,60,127,54"/>
+</map>

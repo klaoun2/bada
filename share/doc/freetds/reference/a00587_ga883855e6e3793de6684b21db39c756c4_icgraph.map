@@ -1,0 +1,13 @@
+<map id="tds_datecrack" name="tds_datecrack">
+<area shape="rect" id="Node000001" title="Convert from db date format to a structured date format." alt="" coords="484,57,597,85"/>
+<area shape="rect" id="Node000002" href="$a01464.html#a230fa5b56ae4e3509a69bd266495732b" title="Convert column for output (usually to a file) Conversion is slightly different from input as:" alt="" coords="301,5,436,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="477,55,416,36,418,31,479,50"/>
+<area shape="rect" id="Node000005" href="$a00575.html#gaa30be3414a97aac6139af2e928db91ca" title="Print a result set to stdout." alt="" coords="332,57,406,85"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="468,74,406,74,406,68,468,68"/>
+<area shape="rect" id="Node000006" href="$a00575.html#gaf641c8e3d34607ca8b7ac2afed3e6d67" title="Print a regular result row to a buffer." alt="" coords="324,109,413,137"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="479,93,415,112,413,107,477,87"/>
+<area shape="rect" id="Node000003" href="$a00578.html#gae67546338cb9542a4902aa914f57f314" title=" " alt="" coords="136,5,253,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="285,22,253,22,253,16,285,16"/>
+<area shape="rect" id="Node000004" href="$a00577.html#ga7a184158b27a50f713e9cfae3b746209" title="Write a datafile to a table." alt="" coords="5,5,88,33"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="120,22,88,22,88,16,120,16"/>
+</map>

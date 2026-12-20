@@ -1,0 +1,7 @@
+<map id="tds_select" name="tds_select">
+<area shape="rect" id="Node000001" title="Select on a socket until it&#39;s available or the timeout expires." alt="" coords="167,32,254,60"/>
+<area shape="rect" id="Node000002" href="$a00591.html#ga6f2ae00407f59fb1ab280fa44a56295e" title="Loops until we have received some characters return &#45;1 on failure." alt="" coords="7,5,117,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="151,38,117,32,118,26,152,33"/>
+<area shape="rect" id="Node000003" href="$a00591.html#ga2734407109c834c5dda7ff8a45c71230" title=" " alt="" coords="5,57,119,85"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="151,59,119,64,118,59,151,53"/>
+</map>

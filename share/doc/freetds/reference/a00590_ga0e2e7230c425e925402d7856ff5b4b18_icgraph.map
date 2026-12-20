@@ -1,0 +1,15 @@
+<map id="tds_put_param_as_string" name="tds_put_param_as_string">
+<area shape="rect" id="Node000001" title="Send a parameter to server." alt="" coords="613,32,798,60"/>
+<area shape="rect" id="Node000002" href="$a00590.html#ga2d0a06c1a30dd2470dc7a788de21b080" title="Send RPC as string query." alt="" coords="370,5,553,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="598,37,554,32,554,27,598,31"/>
+<area shape="rect" id="Node000005" href="$a00590.html#ga02c6ce3ff96369603a6ee4efee64caae" title="Emulate prepared execute traslating to a normal language." alt="" coords="358,57,565,85"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="598,60,566,63,565,58,598,54"/>
+<area shape="rect" id="Node000003" href="$a00590.html#ga5f071b94ad7889690762dc85646c74ab" title="Calls a RPC from server." alt="" coords="166,5,286,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="354,22,286,22,286,16,354,16"/>
+<area shape="rect" id="Node000004" href="$a00576.html#gafa4dfd181be21e49c397f7daaa9cf96c" title="Execute the procedure and free associated memory." alt="" coords="5,5,94,33"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="150,22,94,22,94,16,150,16"/>
+<area shape="rect" id="Node000006" href="$a00590.html#gae603aed795a4c5bb26ab159a11256996" title="Submit a prepared query with parameters." alt="" coords="142,57,310,85"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="342,74,310,74,310,68,342,68"/>
+<area shape="rect" id="Node000007" href="$a00590.html#ga3e7b4793c6f799fbc6c174f673bb5b32" title="Sends a previously prepared dynamic statement to the server." alt="" coords="150,109,302,137"/>
+<area shape="poly" id="edge6_Node000005_Node000007" title=" " alt="" coords="381,92,293,111,292,106,380,86"/>
+</map>

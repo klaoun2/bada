@@ -1,0 +1,13 @@
+prefix=/spksrc/spk/php85/work-armv7-7.1/install/var/packages/php85/target
+exec_prefix=/spksrc/spk/php85/work-armv7-7.1/install/var/packages/php85/target/bin
+libdir=/spksrc/spk/php85/work-armv7-7.1/install/var/packages/php85/target/lib
+includedir=/spksrc/spk/php85/work-armv7-7.1/install/var/packages/php85/target/include
+
+Name: libmemcached
+URL: https://awesomized.github.io/libmemcached/
+Description: libmemcached C/C++ library
+Version: 1.1.4
+Libs: -L/var/packages/php85/target/lib -lmemcached -lmemcachedutil
+Cflags: -I/var/packages/php85/target/include
+Requires: 
+Requires.private: 

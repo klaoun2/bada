@@ -1,0 +1,21 @@
+<map id="tds_start_query" name="tds_start_query">
+<area shape="rect" id="Node000001" title="Start query packet of a given type." alt="" coords="612,161,735,189"/>
+<area shape="rect" id="Node000002" href="$a00590.html#ga08877c101704bebe4fa57e0849dc272d" title="Creates a temporary stored procedure in the server and execute it." alt="" coords="388,5,564,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="654,149,616,98,591,71,563,48,539,36,541,31,566,44,595,67,620,94,658,146"/>
+<area shape="rect" id="Node000003" href="$a00590.html#ga7bf3670d3d6dabed469b9eb117298079" title="Send a rollback request." alt="" coords="392,57,561,85"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="642,153,606,126,563,100,533,88,535,83,566,95,609,121,646,149"/>
+<area shape="rect" id="Node000004" href="$a00590.html#ga7d68588fdd0beeae52197a6d6cef8754" title="Send a commit request." alt="" coords="401,109,551,137"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="603,159,531,140,532,135,604,154"/>
+<area shape="rect" id="Node000005" href="$a00590.html#ga3e7b4793c6f799fbc6c174f673bb5b32" title="Sends a previously prepared dynamic statement to the server." alt="" coords="400,161,552,189"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="597,178,553,178,553,172,597,172"/>
+<area shape="rect" id="Node000006" href="$a00590.html#ga74eb08c3a1c85be8ac9db428842c8b9d" title="Creates a temporary stored procedure in the server." alt="" coords="401,213,551,241"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="604,196,532,215,531,210,603,191"/>
+<area shape="rect" id="Node000007" href="$a00590.html#ga7f20f58e43ba5eb916c97c7396395563" title="Send a rollback request." alt="" coords="400,265,552,293"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="646,201,609,229,566,255,535,267,533,262,563,250,606,225,642,197"/>
+<area shape="rect" id="Node000008" href="$a00590.html#gaf573d8d4d2660c8c27770573fca05ff5" title="Send a unprepare request for a prepared query." alt="" coords="393,317,559,345"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="658,204,620,256,595,283,566,307,541,319,539,314,563,302,591,279,616,253,654,201"/>
+<area shape="rect" id="Node000009" href="$a00592.html#ga69902dffb299d62a799888e0fa3ccd68" title="Attempt to close all deferred closes (dynamics and cursors)." alt="" coords="183,309,340,354"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="378,334,341,334,341,328,378,328"/>
+<area shape="rect" id="Node000010" href="$a00592.html#ga6ee2e7af38af768611b8bf4b79c36f46" title="tds_process_end() processes any of the DONE, DONEPROC, or DONEINPROC tokens." alt="" coords="5,317,135,345"/>
+<area shape="poly" id="edge9_Node000009_Node000010" title=" " alt="" coords="167,334,135,334,135,328,167,328"/>
+</map>

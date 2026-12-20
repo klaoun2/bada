@@ -1,0 +1,9 @@
+<map id="dbclose" name="dbclose">
+<area shape="rect" id="Node000001" title="Close a connection to the server and free associated resources." alt="" coords="260,32,331,60"/>
+<area shape="rect" id="Node000002" href="$a00575.html#gac0ee936a9b1db7217b745a63e25f876b" title="Close server connections and free all related structures." alt="" coords="136,5,198,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="244,38,198,28,200,23,245,33"/>
+<area shape="rect" id="Node000003" href="$a00581.html#gae6da75d7b9e7b567890fc83c9459d824" title="Form a connection with the server." alt="" coords="123,57,212,85"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="245,58,213,65,212,60,244,53"/>
+<area shape="rect" id="Node000004" href="$a00092.html#af2b7a0ebad53fe7e4e0eda3bbdb89de3" title="Normally not used." alt="" coords="5,57,75,85"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="107,74,75,74,75,68,107,68"/>
+</map>

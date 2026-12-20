@@ -1,0 +1,11 @@
+<map id="dbconvert_ps" name="dbconvert_ps">
+<area shape="rect" id="Node000001" title="Convert one datatype to another." alt="" coords="284,57,392,85"/>
+<area shape="rect" id="Node000002" href="$a00575.html#ga32eb72f6fb3edb130e59fb3dd0766e7e" title="cf." alt="" coords="150,57,236,85"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="269,74,237,74,237,68,269,68"/>
+<area shape="rect" id="Node000003" href="$a00575.html#gaa30be3414a97aac6139af2e928db91ca" title="Print a result set to stdout." alt="" coords="16,5,91,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="138,54,90,36,92,31,140,49"/>
+<area shape="rect" id="Node000004" href="$a00575.html#gaf641c8e3d34607ca8b7ac2afed3e6d67" title="Print a regular result row to a buffer." alt="" coords="9,57,98,85"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="134,74,99,74,99,68,134,68"/>
+<area shape="rect" id="Node000005" href="$a00575.html#ga548153eb2eae76c48aa9d4b72258dc1c" title="Send text or image data to the server." alt="" coords="5,109,102,137"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="140,94,94,111,92,106,138,89"/>
+</map>

@@ -1,0 +1,5 @@
+<map id="tds_writetext_end" name="tds_writetext_end">
+<area shape="rect" id="Node000001" title="Finish sending writetext data." alt="" coords="5,5,144,33"/>
+<area shape="rect" id="Node000002" href="$a00591.html#ga5feb53554e8917a81bbbc332163a61fb" title="Flush packet to server." alt="" coords="192,5,322,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="144,16,176,16,176,22,144,22"/>
+</map>

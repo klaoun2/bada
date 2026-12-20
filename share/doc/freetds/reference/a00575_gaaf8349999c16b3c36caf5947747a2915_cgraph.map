@@ -1,0 +1,7 @@
+<map id="dbwillconvert" name="dbwillconvert">
+<area shape="rect" id="Node000001" title="Test whether or not a datatype can be converted to another datatype." alt="" coords="5,32,115,60"/>
+<area shape="rect" id="Node000002" href="$a00089.html#ac7a199aaeb82935f6d1dda2be551a089" title="Returns type in string." alt="" coords="163,5,282,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="115,34,147,29,148,34,116,40"/>
+<area shape="rect" id="Node000003" href="$a00587.html#ga80487b313213f60d8be71a50a002bb2c" title="Test if a conversion is possible." alt="" coords="163,57,283,85"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="116,52,147,57,147,62,115,57"/>
+</map>

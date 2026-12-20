@@ -1,0 +1,16 @@
+<map id="tds71_read_table_names" name="tds71_read_table_names">
+<area shape="rect" id="Node000001" title="Reads table names for TDS 7.1+." alt="" coords="848,107,1032,134"/>
+<area shape="rect" id="Node000002" href="$a00592.html#gaeec59bca9bd0c5388e245f0d19d9c81a" title="Process list of table from network." alt="" coords="636,107,800,134"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="832,123,800,123,800,118,832,118"/>
+<area shape="rect" id="Node000003" href="$a00592.html#ga39453d084f3f780ac4602d4abf2839f7" title="tds_process_default_tokens() is a catch all function that is called to process tokens not known to ot..." alt="" coords="437,47,588,92"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="644,105,588,91,589,86,645,100"/>
+<area shape="rect" id="Node000005" href="$a00592.html#gabfc9de1d1fe718818caf63a4be4035a6" title="process all streams." alt="" coords="5,56,154,84"/>
+<area shape="poly" id="edge8_Node000002_Node000005" title=" " alt="" coords="646,141,556,158,443,170,383,171,321,169,260,162,201,148,170,136,140,120,95,86,99,82,143,115,172,131,202,143,261,156,322,164,383,166,443,164,555,152,645,136"/>
+<area shape="rect" id="Node000004" href="$a00592.html#ga65a2316369529731732f200c190d05d6" title="tds_process_info() is called for INFO, ERR, or EED tokens and is responsible for calling the CLI&#39;s me..." alt="" coords="230,5,360,33"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="421,60,329,36,330,31,423,55"/>
+<area shape="poly" id="edge7_Node000003_Node000005" title=" " alt="" coords="421,72,154,72,154,67,421,67"/>
+<area shape="rect" id="Node000035" href="$a00592.html#ga93945b42d45ee28ae1296b35a1c1e9bb" title="tds_process_login_tokens() is called after sending the login packet to the server." alt="" coords="202,107,389,134"/>
+<area shape="poly" id="edge6_Node000003_Node000035" title=" " alt="" coords="423,93,358,109,357,103,421,88"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="376,27,450,44,449,50,375,32"/>
+<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="219,40,142,58,141,53,218,35"/>
+</map>

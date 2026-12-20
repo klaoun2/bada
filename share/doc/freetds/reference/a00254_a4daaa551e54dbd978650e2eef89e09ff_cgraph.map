@@ -1,0 +1,16 @@
+<map id="tds7_bcp_send_colmetadata" name="tds7_bcp_send_colmetadata">
+<area shape="rect" id="Node000001" title="Send BCP metadata to server." alt="" coords="5,83,212,110"/>
+<area shape="rect" id="Node000002" href="$a00590.html#gad5b76c688898b86984d09628f030d01c" title="Convert a string in an allocated buffer." alt="" coords="260,31,401,58"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="170,79,253,60,254,65,171,85"/>
+<area shape="rect" id="Node000006" href="$a00593.html#gac536f0e4d77d3cff5702719362ec1766" title="Returns a C version (NUL terminated string) of dstr." alt="" coords="278,83,382,110"/>
+<area shape="poly" id="edge6_Node000001_Node000006" title=" " alt="" coords="212,94,263,94,263,99,212,99"/>
+<area shape="rect" id="Node000007" href="$a00593.html#ga396f139e4f886ac1b224a735138e73dd" title="Returns the length of the string in bytes." alt="" coords="280,135,380,162"/>
+<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="171,108,266,131,265,136,170,114"/>
+<area shape="rect" id="Node000003" href="$a00588.html#ga87db49044919f1bc84c0ff5e9ab00304" title="Wrapper around iconv(3)." alt="" coords="449,31,532,58"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="401,42,433,42,433,47,401,47"/>
+<area shape="rect" id="Node000004" href="$a00588.html#ga3380140fc6eb9f2090c430f40e846876" title="Move the input sequence pointer to the next valid position." alt="" coords="580,5,769,33"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="532,36,564,32,565,37,533,41"/>
+<area shape="rect" id="Node000005" href="$a00588.html#ga900b0bce08c6bfc2e7c988f4b5970516" title="Inputs are FreeTDS canonical names, no other." alt="" coords="817,31,968,58"/>
+<area shape="poly" id="edge5_Node000003_Node000005" title=" " alt="" coords="533,42,801,42,801,47,533,47"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="769,27,802,31,801,37,769,33"/>
+</map>

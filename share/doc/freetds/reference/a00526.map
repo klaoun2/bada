@@ -1,0 +1,15 @@
+<map id="include/sybdb.h" name="include/sybdb.h">
+<area shape="rect" id="Node000001" title="Primary include file for db&#45;lib applications." alt="" coords="154,5,277,33"/>
+<area shape="rect" id="Node000002" href="$a00527_source.html" title=" " alt="" coords="5,81,125,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="176,42,93,83,91,78,174,38"/>
+<area shape="rect" id="Node000003" href="$a00542_source.html" title=" " alt="" coords="200,81,338,109"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="236,44,262,79,257,82,232,47"/>
+<area shape="rect" id="Node000005" href="$a01464.html" title="Implementation of db&#45;lib bulk copy functions." alt="" coords="64,157,178,184"/>
+<area shape="poly" id="edge6_Node000001_Node000005" title=" " alt="" coords="202,47,132,158,127,155,197,44"/>
+<area shape="rect" id="Node000006" href="$a00089.html" title="Main implementation file for db&#45;lib." alt="" coords="361,157,484,184"/>
+<area shape="poly" id="edge7_Node000001_Node000006" title=" " alt="" coords="272,36,313,55,352,79,391,118,417,155,412,158,387,121,349,83,310,59,270,41"/>
+<area shape="rect" id="Node000004" href="$a00530_source.html" title=" " alt="" coords="202,157,336,184"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="272,124,272,156,266,156,266,124"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="230,118,148,159,146,154,228,114"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="311,113,396,154,394,159,309,118"/>
+</map>

@@ -1,0 +1,10 @@
+<map id="dbexit" name="dbexit">
+<area shape="rect" id="Node000001" title="Close server connections and free all related structures." alt="" coords="5,32,68,60"/>
+<area shape="rect" id="Node000002" href="$a00575.html#gaef740b394b44eb33925c2718f7b30d69" title="Close a connection to the server and free associated resources." alt="" coords="116,7,187,34"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="67,36,100,29,101,34,68,42"/>
+<area shape="rect" id="Node000004" href="$a00591.html#ga3e3f76009fce5ceedb2f42bb2c9aed2e" title="Close current socket." alt="" coords="235,57,366,85"/>
+<area shape="poly" id="edge4_Node000001_Node000004" title=" " alt="" coords="68,46,220,61,219,66,68,51"/>
+<area shape="rect" id="Node000003" href="$a00575.html#ga0fcfcf6846442dac9dd5584d270ec72a" title="Erase the command buffer, in case DBNOAUTOFREE was set with dbsetopt()." alt="" coords="258,5,343,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="187,18,243,17,243,22,187,23"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="188,30,244,49,243,54,187,35"/>
+</map>

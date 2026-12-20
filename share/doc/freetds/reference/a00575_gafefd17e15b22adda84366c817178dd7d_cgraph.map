@@ -1,0 +1,15 @@
+<map id="dbaltbind" name="dbaltbind">
+<area shape="rect" id="Node000001" title="Bind a compute column to a program variable." alt="" coords="5,84,88,112"/>
+<area shape="rect" id="Node000002" href="$a00581.html#ga302a4ce6559b81808e3be51615cd1b67" title="Call client&#45;installed error handler." alt="" coords="152,57,228,85"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="88,88,137,78,138,84,89,93"/>
+<area shape="rect" id="Node000005" href="$a00575.html#gaaf8349999c16b3c36caf5947747a2915" title="Test whether or not a datatype can be converted to another datatype." alt="" coords="136,109,245,137"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="89,102,121,108,120,113,88,108"/>
+<area shape="rect" id="Node000003" href="$a00593.html#gac536f0e4d77d3cff5702719362ec1766" title="Returns a C version (NUL terminated string) of dstr." alt="" coords="308,5,412,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="228,57,297,36,298,41,230,62"/>
+<area shape="rect" id="Node000004" href="$a00593.html#ga197c6af67f2e7469d06c2aa055917b1e" title="test if string is empty" alt="" coords="293,57,426,85"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="229,68,278,68,278,74,229,74"/>
+<area shape="rect" id="Node000006" href="$a00089.html#ac7a199aaeb82935f6d1dda2be551a089" title="Returns type in string." alt="" coords="300,109,419,137"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="245,120,284,120,284,126,245,126"/>
+<area shape="rect" id="Node000007" href="$a00587.html#ga80487b313213f60d8be71a50a002bb2c" title="Test if a conversion is possible." alt="" coords="300,161,420,189"/>
+<area shape="poly" id="edge6_Node000005_Node000007" title=" " alt="" coords="239,135,298,154,297,159,237,140"/>
+</map>

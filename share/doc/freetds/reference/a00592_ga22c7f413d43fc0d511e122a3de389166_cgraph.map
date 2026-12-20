@@ -1,0 +1,34 @@
+<map id="tds_process_colinfo" name="tds_process_colinfo">
+<area shape="rect" id="Node000001" title="Reads column information." alt="" coords="5,313,155,341"/>
+<area shape="rect" id="Node000002" href="$a00593.html#gad96366d9fa93bfc283cef1299fbe97ab" title="copy a string from another" alt="" coords="216,57,327,85"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="90,311,248,96,253,99,94,314"/>
+<area shape="rect" id="Node000004" href="$a00591.html#ga017c427e9599c031be5c555cb32abe2c" title="Reads a string from wire and put in a DSTR." alt="" coords="221,187,322,214"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="101,311,234,221,237,226,104,315"/>
+<area shape="rect" id="Node000008" href="$a00591.html#gae777dd57e8d1bb40349d7d7d8434fddf" title="Get N bytes from the buffer and return them in the already allocated space &#160;&#160;given to us." alt="" coords="583,313,667,341"/>
+<area shape="poly" id="edge16_Node000001_Node000008" title=" " alt="" coords="155,324,568,324,568,330,155,330"/>
+<area shape="rect" id="Node000021" href="$a00591.html#ga0cb72d3f6943795c39db1fa692be0a58" title="Return a single byte from the input buffer." alt="" coords="572,389,678,417"/>
+<area shape="poly" id="edge14_Node000001_Node000021" title=" " alt="" coords="99,339,144,373,173,389,203,401,250,411,297,419,394,423,483,420,557,412,557,417,483,425,393,429,297,424,249,417,202,406,171,393,141,377,96,344"/>
+<area shape="rect" id="Node000022" href="$a00591.html#gad38aa5b9547817854ccba1fcc7855861" title="Get an uint16 from the server." alt="" coords="203,364,340,392"/>
+<area shape="poly" id="edge17_Node000001_Node000022" title=" " alt="" coords="136,339,202,357,201,362,134,344"/>
+<area shape="rect" id="Node000003" href="$a00593.html#ga656718f240d7403f986ae887d84a6ca1" title="Set string to a given buffer of characters." alt="" coords="388,5,508,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="320,54,383,35,385,40,322,59"/>
+<area shape="rect" id="Node000005" href="$a00593.html#ga6aa14b8b717b51afcfb65bd55143689d" title="allocate space for length char" alt="" coords="392,263,504,290"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="307,213,401,254,399,258,305,217"/>
+<area shape="rect" id="Node000006" href="$a00593.html#gae092e53680d954bcf4f19334987d43c7" title="Returns a buffer to edit the string." alt="" coords="398,57,499,85"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="284,184,328,142,386,96,395,90,398,95,390,100,331,146,288,188"/>
+<area shape="rect" id="Node000007" href="$a00593.html#ga0cd7863ba7c2d2da4a193234472a3d14" title="limit length of string, MUST be &lt;= current length" alt="" coords="388,109,508,137"/>
+<area shape="poly" id="edge6_Node000004_Node000007" title=" " alt="" coords="304,184,400,141,402,146,306,189"/>
+<area shape="poly" id="edge7_Node000004_Node000008" title=" " alt="" coords="323,203,411,219,461,232,509,249,556,274,596,301,593,306,554,278,507,254,460,237,410,224,322,208"/>
+<area shape="rect" id="Node000011" href="$a00591.html#ga90f080e6e9448feac15dee1370d66802" title="Fetch a string from the wire." alt="" coords="392,161,505,189"/>
+<area shape="poly" id="edge11_Node000004_Node000011" title=" " alt="" coords="322,191,376,183,377,188,323,196"/>
+<area shape="rect" id="Node000009" href="$a00591.html#ga3e3f76009fce5ceedb2f42bb2c9aed2e" title="Close current socket." alt="" coords="917,339,1048,366"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="668,327,902,344,902,349,668,333"/>
+<area shape="rect" id="Node000010" href="$a00591.html#ga410619783bdf2bb60b0f27a5578e0e07" title="Read in one &#39;packet&#39; from the server." alt="" coords="742,364,869,392"/>
+<area shape="poly" id="edge9_Node000008_Node000010" title=" " alt="" coords="668,336,740,357,738,362,667,341"/>
+<area shape="poly" id="edge10_Node000010_Node000009" title=" " alt="" coords="869,366,902,361,902,367,870,371"/>
+<area shape="poly" id="edge13_Node000011_Node000008" title=" " alt="" coords="481,187,510,205,563,253,605,299,601,303,559,257,507,209,479,192"/>
+<area shape="rect" id="Node000012" href="$a00591.html#ga676c4dee6522815b16fdc8e448e43590" title="For UTF&#45;8 and similar, tds_iconv() may encounter a partial sequence when the chunk boundary is not al..." alt="" coords="556,161,694,189"/>
+<area shape="poly" id="edge12_Node000011_Node000012" title=" " alt="" coords="505,172,541,172,541,178,505,178"/>
+<area shape="poly" id="edge15_Node000021_Node000010" title=" " alt="" coords="678,393,726,386,727,392,679,398"/>
+<area shape="poly" id="edge18_Node000022_Node000008" title=" " alt="" coords="340,366,508,343,568,334,568,339,509,348,341,372"/>
+</map>

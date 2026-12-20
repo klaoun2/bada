@@ -1,0 +1,7 @@
+<map id="dbsqlsend" name="dbsqlsend">
+<area shape="rect" id="Node000001" title="Transmit the command buffer to the server." alt="" coords="249,5,336,33"/>
+<area shape="rect" id="Node000002" href="$a00575.html#gaae889abeb145ec41f7361aa8f597fe46" title="send the SQL command to the server and wait for an answer." alt="" coords="114,5,201,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="234,22,201,22,201,16,234,16"/>
+<area shape="rect" id="Node000003" href="$a00575.html#ga66ea891910f0a357cc78107d6ab7d962" title="Change current database." alt="" coords="5,5,66,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="98,22,66,22,66,16,98,16"/>
+</map>

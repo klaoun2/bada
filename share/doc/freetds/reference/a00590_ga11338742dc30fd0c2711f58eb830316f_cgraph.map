@@ -1,0 +1,5 @@
+<map id="tds_send_cancel" name="tds_send_cancel">
+<area shape="rect" id="Node000001" title="tds_send_cancel() sends an empty packet (8 byte header only) tds_process_cancel should be called dire..." alt="" coords="5,5,134,33"/>
+<area shape="rect" id="Node000002" href="$a00591.html#ga5feb53554e8917a81bbbc332163a61fb" title="Flush packet to server." alt="" coords="182,5,312,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="134,16,166,16,166,22,134,22"/>
+</map>

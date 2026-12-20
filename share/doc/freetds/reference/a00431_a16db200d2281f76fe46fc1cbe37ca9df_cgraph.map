@@ -1,0 +1,5 @@
+<map id="tds_set_state" name="tds_set_state">
+<area shape="rect" id="Node000001" title="Set state of TDS connection, with logging and checking." alt="" coords="5,5,114,33"/>
+<area shape="rect" id="Node000002" href="$a00591.html#ga7274d9c5dc75c58bb7d1f1c29e03a73e" title="Discard all data written after the freeze." alt="" coords="162,5,292,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="114,16,146,16,146,22,114,22"/>
+</map>

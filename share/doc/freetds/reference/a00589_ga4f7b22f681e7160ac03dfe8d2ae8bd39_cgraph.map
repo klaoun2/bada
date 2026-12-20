@@ -1,0 +1,13 @@
+<map id="tds_init_login" name="tds_init_login">
+<area shape="rect" id="Node000001" title="Initialize login structure with locale information and other stuff for connection." alt="" coords="5,57,114,85"/>
+<area shape="rect" id="Node000002" href="$a00588.html#ga22c61ca41f64c7fe368659ed1eebdb56" title="Determine canonical iconv character set name." alt="" coords="162,5,371,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="113,55,193,35,194,40,115,60"/>
+<area shape="rect" id="Node000004" href="$a00593.html#gad96366d9fa93bfc283cef1299fbe97ab" title="copy a string from another" alt="" coords="211,57,322,85"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="114,68,195,68,195,74,114,74"/>
+<area shape="rect" id="Node000006" href="$a00593.html#ga197c6af67f2e7469d06c2aa055917b1e" title="test if string is empty" alt="" coords="200,109,333,137"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="115,82,194,102,193,108,113,87"/>
+<area shape="rect" id="Node000003" href="$a00588.html#gac01180352db7052e786463e3b07a8a9e" title="Determine canonical iconv character set." alt="" coords="419,5,584,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="371,16,403,16,403,22,371,22"/>
+<area shape="rect" id="Node000005" href="$a00593.html#ga656718f240d7403f986ae887d84a6ca1" title="Set string to a given buffer of characters." alt="" coords="442,57,561,85"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="322,68,427,68,427,74,322,74"/>
+</map>

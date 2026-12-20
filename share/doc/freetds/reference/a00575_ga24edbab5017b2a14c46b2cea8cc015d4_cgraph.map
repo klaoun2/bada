@@ -1,0 +1,11 @@
+<map id="dbtxtimestamp" name="dbtxtimestamp">
+<area shape="rect" id="Node000001" title="Get text timestamp for a column in the current row." alt="" coords="5,32,127,60"/>
+<area shape="rect" id="Node000002" href="$a00581.html#ga45d1c0fba44eafde5e156a70af5d6126" title="Sanity checks for column&#45;oriented functions." alt="" coords="175,32,249,60"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="127,43,159,43,159,48,127,48"/>
+<area shape="rect" id="Node000003" href="$a00581.html#ga302a4ce6559b81808e3be51615cd1b67" title="Call client&#45;installed error handler." alt="" coords="297,32,373,60"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="249,43,281,43,281,48,249,48"/>
+<area shape="rect" id="Node000004" href="$a00593.html#gac536f0e4d77d3cff5702719362ec1766" title="Returns a C version (NUL terminated string) of dstr." alt="" coords="436,5,540,33"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="373,37,420,28,421,34,374,42"/>
+<area shape="rect" id="Node000005" href="$a00593.html#ga197c6af67f2e7469d06c2aa055917b1e" title="test if string is empty" alt="" coords="421,57,555,85"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="374,49,406,55,405,60,373,55"/>
+</map>

@@ -1,0 +1,28 @@
+<map id="tds_skip_quoted_ucs2le" name="tds_skip_quoted_ucs2le">
+<area shape="rect" id="Node000001" title="Return pointer to end of a quoted string." alt="" coords="903,107,1079,134"/>
+<area shape="rect" id="Node000002" href="$a00590.html#gaaa97f8535a2babe642024a0744d271d5" title="Found the next placeholder (?" alt="" coords="694,98,855,143"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="887,123,855,123,855,118,887,118"/>
+<area shape="rect" id="Node000003" href="$a00590.html#ga6e42b4a1d1d3898229ea2fe4afc2ecec" title="Output params types and query (required by sp_prepare/sp_executesql/sp_prepexec)." alt="" coords="247,47,424,74"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="683,96,646,88,531,74,424,66,425,61,531,68,647,83,684,91"/>
+<area shape="rect" id="Node000028" href="$a00590.html#ga6513afd79629f7a928e1d3da9f56dee1" title="Write string with parameters definition, useful for TDS7+." alt="" coords="476,188,642,232"/>
+<area shape="poly" id="edge7_Node000002_Node000028" title=" " alt="" coords="706,152,616,189,614,184,704,147"/>
+<area shape="rect" id="Node000029" href="$a00590.html#ga0cd19215e9169ea299a6c9cbf5b2fb60" title="Count the number of placeholders (&#39;?" alt="" coords="472,98,646,143"/>
+<area shape="poly" id="edge9_Node000002_Node000029" title=" " alt="" coords="679,123,647,123,647,118,679,118"/>
+<area shape="rect" id="Node000004" href="$a00590.html#ga08877c101704bebe4fa57e0849dc272d" title="Creates a temporary stored procedure in the server and execute it." alt="" coords="14,5,190,33"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="238,46,183,36,184,31,239,41"/>
+<area shape="rect" id="Node000005" href="$a00590.html#gae603aed795a4c5bb26ab159a11256996" title="Submit a prepared query with parameters." alt="" coords="18,57,186,85"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="231,68,187,70,187,65,231,63"/>
+<area shape="rect" id="Node000006" href="$a00590.html#ga74eb08c3a1c85be8ac9db428842c8b9d" title="Creates a temporary stored procedure in the server." alt="" coords="27,109,177,137"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="267,81,157,111,156,106,266,76"/>
+<area shape="rect" id="Node000007" href="$a00590.html#ga95e0fccedc459a4404f496eec74a369a" title="Sends a language string to the database server for processing." alt="" coords="5,163,199,190"/>
+<area shape="poly" id="edge6_Node000003_Node000007" title=" " alt="" coords="256,83,248,88,233,103,225,118,216,135,200,151,173,165,171,160,197,146,212,132,220,116,229,100,245,84,253,79"/>
+<area shape="poly" id="edge8_Node000028_Node000007" title=" " alt="" coords="460,212,357,209,246,202,183,194,184,188,247,197,357,204,461,207"/>
+<area shape="poly" id="edge10_Node000029_Node000003" title=" " alt="" coords="458,96,389,78,391,72,460,91"/>
+<area shape="poly" id="edge16_Node000029_Node000007" title=" " alt="" coords="465,150,424,158,308,171,199,177,199,172,307,166,424,153,464,144"/>
+<area shape="rect" id="Node000030" href="$a00590.html#ga24345856c16b15aa3e84459c2f551320" title="Write string with parameters definition, useful for TDS7+." alt="" coords="252,98,418,143"/>
+<area shape="poly" id="edge11_Node000029_Node000030" title=" " alt="" coords="456,123,419,123,419,118,456,118"/>
+<area shape="poly" id="edge12_Node000030_Node000004" title=" " alt="" coords="254,93,245,88,221,67,211,58,197,48,168,36,170,31,200,43,215,53,225,63,248,84,257,89"/>
+<area shape="poly" id="edge13_Node000030_Node000005" title=" " alt="" coords="237,102,170,88,172,83,238,97"/>
+<area shape="poly" id="edge14_Node000030_Node000006" title=" " alt="" coords="237,124,178,125,178,120,237,119"/>
+<area shape="poly" id="edge15_Node000030_Node000007" title=" " alt="" coords="238,147,164,165,162,159,237,141"/>
+</map>

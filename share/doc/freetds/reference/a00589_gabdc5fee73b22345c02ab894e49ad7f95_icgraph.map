@@ -1,0 +1,15 @@
+<map id="tds_free_input_params" name="tds_free_input_params">
+<area shape="rect" id="Node000001" title="Frees all allocated input parameters of a dynamic statement." alt="" coords="614,96,785,124"/>
+<area shape="rect" id="Node000002" href="$a00589.html#gabf2fdb0def5388508602ee7dd2f49506" title="Frees dynamic statement." alt="" coords="407,96,566,124"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="599,112,567,112,567,107,599,107"/>
+<area shape="rect" id="Node000003" href="$a00590.html#ga08877c101704bebe4fa57e0849dc272d" title="Creates a temporary stored procedure in the server and execute it." alt="" coords="183,5,359,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="447,90,358,47,326,36,328,31,360,42,449,86"/>
+<area shape="rect" id="Node000004" href="$a00592.html#ga69902dffb299d62a799888e0fa3ccd68" title="Attempt to close all deferred closes (dynamics and cursors)." alt="" coords="192,57,350,102"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="391,99,350,93,350,88,392,94"/>
+<area shape="rect" id="Node000037" href="$a00590.html#gae603aed795a4c5bb26ab159a11256996" title="Submit a prepared query with parameters." alt="" coords="187,125,355,153"/>
+<area shape="poly" id="edge5_Node000002_Node000037" title=" " alt="" coords="392,125,356,130,355,125,391,120"/>
+<area shape="rect" id="Node000038" href="$a00590.html#ga74eb08c3a1c85be8ac9db428842c8b9d" title="Creates a temporary stored procedure in the server." alt="" coords="196,177,346,205"/>
+<area shape="poly" id="edge6_Node000002_Node000038" title=" " alt="" coords="442,133,360,167,323,179,322,174,358,162,440,128"/>
+<area shape="rect" id="Node000005" href="$a00592.html#ga6ee2e7af38af768611b8bf4b79c36f46" title="tds_process_end() processes any of the DONE, DONEPROC, or DONEINPROC tokens." alt="" coords="5,65,135,93"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="177,82,135,82,135,76,177,76"/>
+</map>

@@ -1,0 +1,14 @@
+<map id="tds_bcp_start" name="tds_bcp_start">
+<area shape="rect" id="Node000001" title="Start sending BCP data to server." alt="" coords="505,31,614,58"/>
+<area shape="rect" id="Node000002" href="$a00578.html#ga7370f1223f13510d6b33e98f2de09fb5" title=" " alt="" coords="136,5,244,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="496,29,457,22,344,15,244,18,244,13,344,10,458,17,497,24"/>
+<area shape="rect" id="Node000004" href="$a00577.html#gaa23f8e5c7f437a94746c90292dd1cb01" title="Commit a set of rows to the table." alt="" coords="331,31,418,58"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="490,47,419,47,419,42,490,42"/>
+<area shape="rect" id="Node000005" href="$a00254.html#a5eec23828b0610c58de248c4edb53879" title="Start bulk copy to server." alt="" coords="292,83,457,110"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="493,66,427,85,426,80,492,61"/>
+<area shape="rect" id="Node000003" href="$a00577.html#ga7a184158b27a50f713e9cfae3b746209" title="Write a datafile to a table." alt="" coords="5,5,88,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="120,22,88,22,88,16,120,16"/>
+<area shape="poly" id="edge5_Node000005_Node000002" title=" " alt="" coords="310,80,291,72,216,36,218,31,293,67,312,75"/>
+<area shape="rect" id="Node000006" href="$a00577.html#gaf1130ac97f6af55e86ec70b0aa4f5b40" title="Write data in host variables to the table." alt="" coords="137,83,243,110"/>
+<area shape="poly" id="edge6_Node000005_Node000006" title=" " alt="" coords="277,99,243,99,243,94,277,94"/>
+</map>

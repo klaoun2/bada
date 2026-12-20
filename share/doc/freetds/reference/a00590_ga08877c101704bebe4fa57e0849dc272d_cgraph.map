@@ -1,0 +1,80 @@
+<map id="tds71_submit_prepexec" name="tds71_submit_prepexec">
+<area shape="rect" id="Node000001" title="Creates a temporary stored procedure in the server and execute it." alt="" coords="5,432,182,460"/>
+<area shape="rect" id="Node000002" href="$a00590.html#ga6e42b4a1d1d3898229ea2fe4afc2ecec" title="Output params types and query (required by sp_prepare/sp_executesql/sp_prepexec)." alt="" coords="452,5,629,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="94,431,104,374,127,291,144,245,167,200,194,157,228,120,275,85,329,59,384,41,436,28,437,34,385,46,331,64,278,90,231,124,199,160,171,202,149,247,132,292,109,375,99,432"/>
+<area shape="rect" id="Node000016" href="$a00590.html#ga24345856c16b15aa3e84459c2f551320" title="Write string with parameters definition, useful for TDS7+." alt="" coords="458,261,624,306"/>
+<area shape="poly" id="edge10_Node000001_Node000016" title=" " alt="" coords="104,430,153,376,188,346,229,322,281,303,337,290,391,282,442,279,442,284,392,288,338,295,283,308,231,327,192,350,157,380,108,433"/>
+<area shape="rect" id="Node000017" href="$a00591.html#ga6b2b012b999bd0a4f159fabc8d11a5bf" title="Stop writing to server and cache every packet not sending them to server." alt="" coords="735,328,824,356"/>
+<area shape="poly" id="edge24_Node000001_Node000017" title=" " alt="" coords="112,429,162,396,195,379,229,366,295,350,364,338,501,327,624,328,720,333,719,339,624,333,501,333,365,344,297,355,230,371,197,384,165,400,115,434"/>
+<area shape="rect" id="Node000018" href="$a00591.html#ga7274d9c5dc75c58bb7d1f1c29e03a73e" title="Discard all data written after the freeze." alt="" coords="714,221,845,249"/>
+<area shape="poly" id="edge25_Node000001_Node000018" title=" " alt="" coords="100,430,118,399,147,358,184,317,228,284,287,256,349,236,413,223,478,215,599,213,699,220,699,226,599,218,478,220,414,228,350,241,289,261,231,288,187,321,151,362,123,402,105,433"/>
+<area shape="rect" id="Node000023" href="$a00589.html#ga69559de43b47f4a9e2eecc7a56527444" title="Allocate a dynamic statement." alt="" coords="246,533,388,561"/>
+<area shape="poly" id="edge19_Node000001_Node000023" title=" " alt="" coords="122,458,231,513,260,525,258,530,229,518,120,463"/>
+<area shape="rect" id="Node000026" href="$a00590.html#gad5b76c688898b86984d09628f030d01c" title="Convert a string in an allocated buffer." alt="" coords="949,403,1090,430"/>
+<area shape="poly" id="edge22_Node000001_Node000026" title=" " alt="" coords="177,458,312,476,488,490,585,493,685,491,784,483,881,469,931,454,977,435,979,440,933,459,882,474,785,488,685,496,585,498,488,495,312,481,176,463"/>
+<area shape="rect" id="Node000027" href="$a00591.html#ga633f62fb8e5310abfa42c02fba9c6500" title="Stop keeping data for this specific freeze." alt="" coords="476,432,606,460"/>
+<area shape="poly" id="edge26_Node000001_Node000027" title=" " alt="" coords="182,443,460,443,460,448,182,448"/>
+<area shape="rect" id="Node000028" href="$a00590.html#ga9fcc0a3932dcad530511395ef8a767fb" title="Write data to wire." alt="" coords="264,585,370,613"/>
+<area shape="poly" id="edge29_Node000001_Node000028" title=" " alt="" coords="108,458,158,513,193,543,231,570,251,580,248,584,228,575,189,548,154,516,104,462"/>
+<area shape="rect" id="Node000029" href="$a00590.html#gafd74652c4722ddce4d642cc4209449d4" title="Put data information to wire." alt="" coords="248,133,386,161"/>
+<area shape="poly" id="edge30_Node000001_Node000029" title=" " alt="" coords="97,431,114,389,142,330,181,264,228,203,249,183,273,167,276,171,253,187,232,206,185,267,147,332,119,391,102,433"/>
+<area shape="rect" id="Node000032" href="$a00590.html#gada27f4cfce925240ad33b71b63ca692d" title="Flush query packet." alt="" coords="230,637,404,665"/>
+<area shape="poly" id="edge34_Node000001_Node000032" title=" " alt="" coords="104,459,122,493,150,537,187,583,231,622,240,628,238,633,228,627,183,586,146,540,118,495,99,462"/>
+<area shape="rect" id="Node000034" href="$a00589.html#gabf2fdb0def5388508602ee7dd2f49506" title="Frees dynamic statement." alt="" coords="237,689,396,717"/>
+<area shape="poly" id="edge36_Node000001_Node000034" title=" " alt="" coords="102,459,117,502,143,560,181,621,205,650,231,674,239,680,235,684,228,679,201,653,177,624,138,562,112,504,97,461"/>
+<area shape="rect" id="Node000037" href="$a00590.html#gae8b7db85af16701fc0604eb117cbd4e4" title="Set current dynamic." alt="" coords="254,741,380,769"/>
+<area shape="poly" id="edge39_Node000001_Node000037" title=" " alt="" coords="100,459,112,510,136,582,154,621,175,659,201,695,231,726,241,734,238,738,228,731,197,699,171,662,149,623,132,584,107,511,95,461"/>
+<area shape="rect" id="Node000038" href="$a00590.html#ga0da385231bfa3dc49377e1fb2bea2c07" title="Start query packet of a given type." alt="" coords="256,380,378,408"/>
+<area shape="poly" id="edge40_Node000001_Node000038" title=" " alt="" coords="156,429,240,409,241,414,157,434"/>
+<area shape="rect" id="Node000003" href="$a00590.html#ga0cd19215e9169ea299a6c9cbf5b2fb60" title="Count the number of placeholders (&#39;?" alt="" coords="692,57,867,102"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="599,31,678,51,677,56,598,36"/>
+<area shape="rect" id="Node000004" href="$a00590.html#gaaa97f8535a2babe642024a0744d271d5" title="Found the next placeholder (?" alt="" coords="939,22,1100,67"/>
+<area shape="poly" id="edge4_Node000002_Node000004" title=" " alt="" coords="630,21,924,37,923,42,630,27"/>
+<area shape="rect" id="Node000007" href="$a00591.html#ga1fcaf8d488cc1390f106ce3ad0bf37b4" title="Output a string to wire automatic translate string to unicode if needed." alt="" coords="723,169,836,197"/>
+<area shape="poly" id="edge5_Node000002_Node000007" title=" " alt="" coords="597,31,631,49,647,65,657,80,665,95,679,112,710,137,741,159,738,163,707,142,675,116,661,98,652,83,643,68,628,53,595,36"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="867,64,924,56,924,61,868,69"/>
+<area shape="rect" id="Node000008" href="$a01479.html#a9d8eb43a81ff58ab423dce0ce95b9564" title="Reads and writes from a stream converting characters." alt="" coords="944,221,1094,249"/>
+<area shape="poly" id="edge6_Node000007_Node000008" title=" " alt="" coords="837,193,938,215,937,220,836,198"/>
+<area shape="rect" id="Node000012" href="$a01479.html#aa038a9125979f8f0915dbd53cbf27e5a" title="Initialize a data output stream." alt="" coords="930,117,1109,145"/>
+<area shape="poly" id="edge8_Node000007_Node000012" title=" " alt="" coords="836,168,937,146,938,151,837,174"/>
+<area shape="rect" id="Node000014" href="$a01479.html#aa9e1e45f0305622dd6aed9f8fe158581" title="Initialize an input stream for read from a static allocated buffer." alt="" coords="931,169,1108,197"/>
+<area shape="poly" id="edge9_Node000007_Node000014" title=" " alt="" coords="836,180,915,180,915,186,836,186"/>
+<area shape="rect" id="Node000009" href="$a00588.html#ga87db49044919f1bc84c0ff5e9ab00304" title="Wrapper around iconv(3)." alt="" coords="1157,351,1240,378"/>
+<area shape="poly" id="edge7_Node000008_Node000009" title=" " alt="" coords="1086,247,1110,260,1133,277,1152,297,1183,336,1179,340,1148,300,1129,281,1108,264,1083,252"/>
+<area shape="poly" id="edge11_Node000016_Node000003" title=" " alt="" coords="564,258,676,156,734,109,737,113,679,160,567,262"/>
+<area shape="poly" id="edge18_Node000016_Node000007" title=" " alt="" coords="577,258,623,232,676,207,707,197,709,202,678,212,626,237,579,263"/>
+<area shape="poly" id="edge12_Node000016_Node000017" title=" " alt="" coords="625,301,720,325,719,330,623,306"/>
+<area shape="poly" id="edge13_Node000016_Node000018" title=" " alt="" coords="623,264,698,249,699,254,624,269"/>
+<area shape="rect" id="Node000019" href="$a00591.html#ga2660b893ae2bf36fe1b63b354e748bad" title="Stop keeping data for this specific freeze." alt="" coords="701,432,858,460"/>
+<area shape="poly" id="edge14_Node000016_Node000019" title=" " alt="" coords="568,304,631,367,654,394,663,406,679,417,691,423,689,428,676,421,660,410,649,398,627,370,564,308"/>
+<area shape="rect" id="Node000020" href="$a00591.html#ga528cc96da09c11bc2930daae64e33e83" title="Compute how many bytes has been written from freeze." alt="" coords="708,380,851,408"/>
+<area shape="poly" id="edge15_Node000016_Node000020" title=" " alt="" coords="574,304,622,335,678,365,699,372,697,377,676,370,619,340,571,308"/>
+<area shape="rect" id="Node000021" href="$a00590.html#ga50d62edeb2a432e2dc668263f3f958ff" title="Return declaration for column (like &quot;varchar(20)&quot;)." alt="" coords="677,273,882,301"/>
+<area shape="poly" id="edge16_Node000016_Node000021" title=" " alt="" coords="624,282,662,283,662,288,624,287"/>
+<area shape="rect" id="Node000022" href="$a00590.html#ga79e31bdb1d8e8e214ea2bed964ff0e77" title="Get column size for wire." alt="" coords="943,273,1096,301"/>
+<area shape="poly" id="edge17_Node000021_Node000022" title=" " alt="" coords="882,284,927,284,927,290,882,290"/>
+<area shape="rect" id="Node000024" href="$a00589.html#ga93503e64091b51add0801abebe22abf4" title="Get an id for dynamic query based on TDS information." alt="" coords="484,585,597,613"/>
+<area shape="poly" id="edge20_Node000023_Node000024" title=" " alt="" coords="380,559,470,580,469,585,379,564"/>
+<area shape="rect" id="Node000025" href="$a00592.html#ga4a45cadd06ae1b886459dcc1f8e482c6" title="Finds a dynamic given string id." alt="" coords="463,533,618,561"/>
+<area shape="poly" id="edge21_Node000023_Node000025" title=" " alt="" coords="388,544,448,544,448,550,388,550"/>
+<area shape="poly" id="edge23_Node000026_Node000009" title=" " alt="" coords="1069,399,1141,378,1143,383,1071,405"/>
+<area shape="poly" id="edge27_Node000027_Node000019" title=" " alt="" coords="606,443,685,443,685,448,606,448"/>
+<area shape="poly" id="edge28_Node000027_Node000020" title=" " alt="" coords="605,429,697,409,698,414,606,434"/>
+<area shape="poly" id="edge33_Node000029_Node000007" title=" " alt="" coords="345,130,394,109,451,93,501,83,541,79,581,82,630,93,664,105,697,122,751,158,748,162,694,126,662,110,629,98,580,87,541,85,502,89,453,98,395,114,347,135"/>
+<area shape="rect" id="Node000030" href="$a00593.html#gac536f0e4d77d3cff5702719362ec1766" title="Returns a C version (NUL terminated string) of dstr." alt="" coords="488,107,593,134"/>
+<area shape="poly" id="edge31_Node000029_Node000030" title=" " alt="" coords="385,136,472,126,473,131,386,142"/>
+<area shape="rect" id="Node000031" href="$a00593.html#ga396f139e4f886ac1b224a735138e73dd" title="Returns the length of the string in bytes." alt="" coords="490,159,591,186"/>
+<area shape="poly" id="edge32_Node000029_Node000031" title=" " alt="" coords="386,152,475,162,475,168,385,158"/>
+<area shape="rect" id="Node000033" href="$a00591.html#ga5feb53554e8917a81bbbc332163a61fb" title="Flush packet to server." alt="" coords="476,637,606,665"/>
+<area shape="poly" id="edge35_Node000032_Node000033" title=" " alt="" coords="404,648,460,648,460,654,404,654"/>
+<area shape="rect" id="Node000035" href="$a00589.html#ga1d60bf443e274797b1d1a9e7418ab962" title="Detach result info from it current socket." alt="" coords="469,741,612,769"/>
+<area shape="poly" id="edge37_Node000034_Node000035" title=" " alt="" coords="380,715,464,735,462,740,379,720"/>
+<area shape="rect" id="Node000036" href="$a00589.html#gabdc5fee73b22345c02ab894e49ad7f95" title="Frees all allocated input parameters of a dynamic statement." alt="" coords="456,689,626,717"/>
+<area shape="poly" id="edge38_Node000034_Node000036" title=" " alt="" coords="397,700,440,700,440,706,397,706"/>
+<area shape="rect" id="Node000039" href="$a00590.html#ga9ad2e6defce530a8778791cce0166ccd" title="Start query packet of a given type." alt="" coords="460,380,621,408"/>
+<area shape="poly" id="edge41_Node000038_Node000039" title=" " alt="" coords="379,391,444,391,444,396,379,396"/>
+<area shape="poly" id="edge45_Node000039_Node000007" title=" " alt="" coords="562,377,595,351,627,316,642,287,647,260,655,234,676,208,707,191,709,195,679,212,660,236,653,261,647,289,632,319,598,355,565,381"/>
+<area shape="poly" id="edge42_Node000039_Node000017" title=" " alt="" coords="607,377,719,352,720,357,608,382"/>
+<area shape="poly" id="edge43_Node000039_Node000019" title=" " alt="" coords="608,406,698,425,697,431,607,411"/>
+<area shape="poly" id="edge44_Node000039_Node000020" title=" " alt="" coords="622,391,693,391,693,396,622,396"/>
+</map>

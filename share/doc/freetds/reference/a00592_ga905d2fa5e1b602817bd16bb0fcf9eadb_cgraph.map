@@ -1,0 +1,30 @@
+<map id="tds_process_col_name" name="tds_process_col_name">
+<area shape="rect" id="Node000001" title="tds_process_col_name() is one half of the result set under TDS 4.2 it contains all the column names,..." alt="" coords="5,83,174,110"/>
+<area shape="rect" id="Node000002" href="$a00593.html#gad96366d9fa93bfc283cef1299fbe97ab" title="copy a string from another" alt="" coords="237,7,348,34"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="128,80,238,38,240,43,130,85"/>
+<area shape="rect" id="Node000004" href="$a00592.html#ga21e9de33de9c8c492aa2f96c823596bb" title="Frees list of names." alt="" coords="418,57,556,85"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="174,88,402,74,402,79,174,94"/>
+<area shape="rect" id="Node000005" href="$a00591.html#gad38aa5b9547817854ccba1fcc7855861" title="Get an uint16 from the server." alt="" coords="418,211,555,238"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="126,108,223,145,418,204,416,209,221,150,125,113"/>
+<area shape="rect" id="Node000009" href="$a00592.html#gaeaaed2ea1d8c827da1a0f5b419524ae1" title="Reads list of names (usually table names)." alt="" coords="222,108,363,136"/>
+<area shape="poly" id="edge9_Node000001_Node000009" title=" " alt="" coords="174,104,207,108,206,114,174,110"/>
+<area shape="rect" id="Node000003" href="$a00593.html#ga656718f240d7403f986ae887d84a6ca1" title="Set string to a given buffer of characters." alt="" coords="427,5,546,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="349,17,411,17,411,22,349,23"/>
+<area shape="rect" id="Node000006" href="$a00591.html#gae777dd57e8d1bb40349d7d7d8434fddf" title="Get N bytes from the buffer and return them in the already allocated space &#160;&#160;given to us." alt="" coords="772,160,856,188"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="555,218,636,210,723,197,756,189,757,194,724,202,637,215,556,223"/>
+<area shape="rect" id="Node000007" href="$a00591.html#ga3e3f76009fce5ceedb2f42bb2c9aed2e" title="Close current socket." alt="" coords="1079,135,1211,162"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="856,168,1063,152,1064,157,856,173"/>
+<area shape="rect" id="Node000008" href="$a00591.html#ga410619783bdf2bb60b0f27a5578e0e07" title="Read in one &#39;packet&#39; from the server." alt="" coords="904,109,1031,137"/>
+<area shape="poly" id="edge7_Node000006_Node000008" title=" " alt="" coords="856,157,908,140,910,145,857,163"/>
+<area shape="poly" id="edge8_Node000008_Node000007" title=" " alt="" coords="1032,130,1065,134,1064,140,1031,135"/>
+<area shape="poly" id="edge13_Node000009_Node000004" title=" " alt="" coords="347,105,416,87,417,92,349,110"/>
+<area shape="poly" id="edge16_Node000009_Node000005" title=" " alt="" coords="314,134,358,164,412,195,427,202,425,207,410,200,355,169,311,138"/>
+<area shape="rect" id="Node000010" href="$a00592.html#gafb26aba5d935e40b87b95e21a5185848" title="Reads a string from wire in a new allocated buffer." alt="" coords="411,159,562,186"/>
+<area shape="poly" id="edge10_Node000009_Node000010" title=" " alt="" coords="349,134,417,152,416,157,347,139"/>
+<area shape="rect" id="Node000021" href="$a00591.html#ga0cb72d3f6943795c39db1fa692be0a58" title="Return a single byte from the input buffer." alt="" coords="614,108,720,136"/>
+<area shape="poly" id="edge14_Node000009_Node000021" title=" " alt="" coords="364,119,599,119,599,124,364,124"/>
+<area shape="rect" id="Node000011" href="$a00591.html#ga90f080e6e9448feac15dee1370d66802" title="Fetch a string from the wire." alt="" coords="610,160,724,188"/>
+<area shape="poly" id="edge11_Node000010_Node000011" title=" " alt="" coords="563,170,595,171,595,176,563,176"/>
+<area shape="poly" id="edge12_Node000011_Node000006" title=" " alt="" coords="724,171,756,171,756,176,724,176"/>
+<area shape="poly" id="edge15_Node000021_Node000008" title=" " alt="" coords="720,119,888,120,888,125,720,125"/>
+</map>

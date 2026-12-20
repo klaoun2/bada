@@ -1,0 +1,100 @@
+<map id="dbretlen" name="dbretlen">
+<area shape="rect" id="Node000001" title="Get size of an output parameter filled by a stored procedure." alt="" coords="5,774,81,802"/>
+<area shape="rect" id="Node000002" href="$a00576.html#gaff09873008411a0573f6d1a9e6c7cf4b" title="Get count of output parameters filled by a stored procedure." alt="" coords="129,774,220,802"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="81,785,113,785,113,791,81,791"/>
+<area shape="rect" id="Node000003" href="$a00592.html#gabfc9de1d1fe718818caf63a4be4035a6" title="process all streams." alt="" coords="268,774,416,802"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="220,785,252,785,252,791,220,791"/>
+<area shape="rect" id="Node000004" href="$a00592.html#gae688b515631141acfbc41bbb91c8b921" title="Process new TDS 5.0 token for describing output parameters." alt="" coords="684,332,873,359"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="341,774,346,711,363,617,378,566,399,515,427,468,463,426,509,393,561,370,615,355,668,346,669,352,616,360,563,375,511,398,466,430,431,471,404,517,383,568,368,618,351,711,346,774"/>
+<area shape="rect" id="Node000029" href="$a00591.html#ga0cb72d3f6943795c39db1fa692be0a58" title="Return a single byte from the input buffer." alt="" coords="965,358,1070,386"/>
+<area shape="poly" id="edge13_Node000003_Node000029" title=" " alt="" coords="341,774,345,643,361,436,376,327,397,228,426,148,443,118,463,95,475,89,494,85,546,82,682,91,811,109,875,123,904,146,928,172,968,233,995,293,1011,342,1006,344,990,295,963,235,924,176,900,150,873,128,810,115,681,96,546,87,495,90,477,94,466,100,447,121,431,150,402,230,381,328,366,436,350,643,346,774"/>
+<area shape="rect" id="Node000032" href="$a00592.html#ga547b2f48659f77a69aa802d861ac827d" title="tds5_process_result() is the TDS 5.0 result set processing routine." alt="" coords="703,384,854,411"/>
+<area shape="poly" id="edge5_Node000003_Node000032" title=" " alt="" coords="342,773,350,719,370,640,385,597,405,555,431,515,463,481,487,462,514,445,573,421,632,406,688,398,688,403,633,411,574,426,517,450,490,466,466,485,435,518,410,557,390,599,375,642,355,720,347,774"/>
+<area shape="rect" id="Node000035" href="$a00592.html#gabe2bdd5a41ce067cb31aef18ff81cb1c" title="tds5_process_result2() is the new TDS 5.0 result set processing routine." alt="" coords="699,436,858,463"/>
+<area shape="poly" id="edge7_Node000003_Node000035" title=" " alt="" coords="344,773,355,728,377,664,412,596,435,564,463,537,514,503,571,479,629,463,683,453,684,459,630,468,573,484,516,508,466,541,439,568,417,599,382,666,360,729,349,774"/>
+<area shape="rect" id="Node000039" href="$a00592.html#ga6728e344caa20aea1def85f58dea138b" title="tds7_process_compute_result() processes compute result sets for TDS 7/8." alt="" coords="464,110,635,154"/>
+<area shape="poly" id="edge9_Node000003_Node000039" title=" " alt="" coords="342,774,352,657,374,475,390,379,410,291,434,217,448,188,462,165,464,163,468,167,466,168,452,190,439,219,415,292,395,380,379,476,357,658,347,774"/>
+<area shape="rect" id="Node000043" href="$a00592.html#gaca56fc22d65a24a96d1bef310ade73aa" title="tds7_process_result() is the TDS 7.0 result set processing routine." alt="" coords="703,488,854,515"/>
+<area shape="poly" id="edge11_Node000003_Node000043" title=" " alt="" coords="346,773,360,736,384,688,419,636,439,612,463,591,516,559,574,535,633,518,687,508,688,513,634,523,576,540,518,563,466,596,443,616,423,639,389,690,365,739,351,775"/>
+<area shape="rect" id="Node000018" href="$a00591.html#ga3e3f76009fce5ceedb2f42bb2c9aed2e" title="Close current socket." alt="" coords="713,864,844,891"/>
+<area shape="poly" id="edge12_Node000003_Node000018" title=" " alt="" coords="414,800,698,859,697,864,413,805"/>
+<area shape="rect" id="Node000044" href="$a00591.html#ga221e98a9c8be96ec6c8547891e1b53af" title="Reads a byte from the TDS stream without removing it." alt="" coords="738,540,818,567"/>
+<area shape="poly" id="edge14_Node000003_Node000044" title=" " alt="" coords="349,773,392,710,425,674,463,643,529,609,599,584,666,567,723,557,723,562,667,572,600,589,531,614,466,648,428,678,396,714,354,776"/>
+<area shape="rect" id="Node000045" href="$a00592.html#ga4e3dd9d3614f5f0433b78b761dd68741" title="tds_process_col_fmt() is the other half of result set processing under TDS 4.2." alt="" coords="701,916,856,943"/>
+<area shape="poly" id="edge16_Node000003_Node000045" title=" " alt="" coords="369,800,413,825,465,848,579,884,687,910,686,915,578,890,463,853,410,829,366,805"/>
+<area shape="rect" id="Node000046" href="$a00592.html#ga905d2fa5e1b602817bd16bb0fcf9eadb" title="tds_process_col_name() is one half of the result set under TDS 4.2 it contains all the column names,..." alt="" coords="694,968,862,995"/>
+<area shape="poly" id="edge17_Node000003_Node000046" title=" " alt="" coords="356,801,400,852,431,880,466,903,518,927,573,946,679,969,678,974,572,951,516,932,463,908,428,884,396,855,352,804"/>
+<area shape="rect" id="Node000050" href="$a00592.html#ga6fcb37d5addebdc1af9f34ebc59fd7a8" title="tds_process_compute() processes compute rows and places them in the row buffer." alt="" coords="468,1396,631,1423"/>
+<area shape="poly" id="edge18_Node000003_Node000050" title=" " alt="" coords="347,802,358,913,380,1085,397,1176,416,1260,440,1329,453,1355,466,1376,477,1385,473,1389,462,1379,448,1358,435,1331,411,1261,391,1177,375,1086,352,914,342,803"/>
+<area shape="rect" id="Node000051" href="$a00592.html#gae5b3e01f3d665f9e377de091f46f1ab9" title="tds_process_compute_names() processes compute result sets." alt="" coords="468,1447,631,1492"/>
+<area shape="poly" id="edge19_Node000003_Node000051" title=" " alt="" coords="347,802,356,923,378,1112,394,1212,414,1304,438,1381,452,1410,466,1433,468,1435,464,1438,462,1436,447,1413,433,1383,409,1306,389,1213,373,1113,351,923,342,803"/>
+<area shape="rect" id="Node000052" href="$a00592.html#gae3368ea80d0d8b13791ceb13ee5f19c9" title="tds_process_compute_result() processes compute result sets." alt="" coords="468,179,631,224"/>
+<area shape="poly" id="edge20_Node000003_Node000052" title=" " alt="" coords="342,774,355,671,379,512,396,429,415,351,437,287,462,241,471,232,475,235,466,244,442,289,420,353,401,430,385,513,360,671,348,774"/>
+<area shape="rect" id="Node000053" href="$a00592.html#ga315d875d90c64d12d61fc9e33b4dee96" title="Reads cursor command results." alt="" coords="706,211,851,256"/>
+<area shape="poly" id="edge22_Node000003_Node000053" title=" " alt="" coords="343,774,356,682,380,545,397,473,416,408,438,354,462,317,487,296,513,279,572,254,633,239,690,232,691,237,634,244,574,259,516,283,490,300,466,321,443,356,421,410,402,475,386,546,361,683,348,774"/>
+<area shape="rect" id="Node000054" href="$a00592.html#ga39453d084f3f780ac4602d4abf2839f7" title="tds_process_default_tokens() is a catch all function that is called to process tokens not known to ot..." alt="" coords="474,735,625,780"/>
+<area shape="poly" id="edge24_Node000003_Node000054" title=" " alt="" coords="416,775,458,768,459,774,417,780"/>
+<area shape="rect" id="Node000058" href="$a00592.html#ga416cf119c1d4a0fca27dc5b50c261358" title="Process results from dynamic." alt="" coords="692,280,865,307"/>
+<area shape="poly" id="edge54_Node000003_Node000058" title=" " alt="" coords="340,774,342,703,347,651,356,594,371,535,392,475,423,420,462,372,485,353,510,337,565,313,622,299,676,292,677,297,623,304,567,318,513,341,488,357,466,375,427,423,397,478,376,536,361,595,352,652,347,703,346,774"/>
+<area shape="rect" id="Node000059" href="$a00592.html#ga6ee2e7af38af768611b8bf4b79c36f46" title="tds_process_end() processes any of the DONE, DONEPROC, or DONEINPROC tokens." alt="" coords="714,1020,843,1047"/>
+<area shape="poly" id="edge57_Node000003_Node000059" title=" " alt="" coords="351,801,366,836,390,880,424,926,444,947,466,965,522,994,583,1013,644,1025,699,1030,698,1035,643,1030,582,1018,520,999,463,969,440,951,420,930,386,883,361,838,346,804"/>
+<area shape="rect" id="Node000083" href="$a00592.html#ga65a2316369529731732f200c190d05d6" title="tds_process_info() is called for INFO, ERR, or EED tokens and is responsible for calling the CLI&#39;s me..." alt="" coords="713,693,844,721"/>
+<area shape="poly" id="edge58_Node000003_Node000083" title=" " alt="" coords="362,772,407,744,464,720,524,707,586,700,697,699,698,704,586,706,525,713,465,725,409,749,365,776"/>
+<area shape="rect" id="Node000084" href="$a00591.html#gad70d59fb317d098b0c9fd29dd77131a8" title="Unget will always work as long as you don&#39;t call it twice in a row." alt="" coords="957,744,1078,771"/>
+<area shape="poly" id="edge67_Node000003_Node000084" title=" " alt="" coords="347,802,358,898,381,1043,397,1118,416,1186,439,1241,452,1261,466,1275,500,1294,549,1308,607,1317,669,1320,732,1319,790,1311,838,1299,872,1281,895,1258,908,1235,914,1211,915,1186,912,1129,913,1097,919,1062,965,905,1004,785,1009,787,970,907,925,1063,918,1098,917,1129,920,1186,919,1212,913,1237,900,1261,876,1285,840,1304,791,1317,732,1324,669,1326,606,1322,548,1313,498,1299,463,1280,448,1264,435,1243,411,1188,391,1120,375,1044,353,899,342,802"/>
+<area shape="rect" id="Node000085" href="$a00592.html#gaf7264c9eb3aa7a73358a4c65f02d3d3c" title="tds_process_nbcrow() processes rows and places them in the row buffer." alt="" coords="702,1072,854,1099"/>
+<area shape="poly" id="edge59_Node000003_Node000085" title=" " alt="" coords="349,802,359,847,381,909,396,942,416,975,439,1004,466,1029,518,1058,575,1076,633,1085,687,1088,687,1093,632,1090,574,1081,515,1063,463,1033,435,1008,411,978,392,945,376,911,354,849,343,803"/>
+<area shape="rect" id="Node000086" href="$a00592.html#ga9fdef8228d29cab7fa9098f07fa73fba" title="Process parameters from networks." alt="" coords="683,795,874,840"/>
+<area shape="poly" id="edge61_Node000003_Node000086" title=" " alt="" coords="417,790,667,807,667,813,416,796"/>
+<area shape="rect" id="Node000087" href="$a00592.html#gacb3354443bcefe7a500a500a4904cc05" title="process output parameters of a stored procedure." alt="" coords="922,1074,1113,1102"/>
+<area shape="poly" id="edge60_Node000003_Node000087" title=" " alt="" coords="347,802,356,908,377,1068,393,1151,413,1226,437,1287,451,1309,466,1325,500,1343,548,1355,604,1362,666,1363,728,1360,786,1352,836,1341,873,1326,901,1306,925,1282,946,1254,964,1224,991,1165,1007,1116,1012,1118,996,1167,969,1227,951,1257,929,1285,904,1310,875,1330,837,1346,787,1358,729,1365,666,1368,604,1367,547,1360,498,1348,463,1329,447,1312,432,1289,408,1228,388,1152,372,1069,351,908,342,803"/>
+<area shape="rect" id="Node000091" href="$a00592.html#ga7b18c0911a9dc69939577b39eb64725d" title="tds_process_params_result_token() processes params on TDS5." alt="" coords="701,1123,856,1168"/>
+<area shape="poly" id="edge62_Node000003_Node000091" title=" " alt="" coords="347,802,354,857,373,936,388,978,408,1020,434,1058,466,1090,490,1107,516,1120,573,1139,631,1148,686,1150,686,1155,631,1153,572,1144,514,1125,487,1111,463,1094,430,1061,404,1023,383,981,368,938,349,858,342,803"/>
+<area shape="rect" id="Node000092" href="$a00592.html#gaad814dd6e35aee8332035d06dc8b5d65" title="tds_process_row() processes rows and places them in the row buffer." alt="" coords="714,1192,843,1219"/>
+<area shape="poly" id="edge63_Node000003_Node000092" title=" " alt="" coords="346,802,349,867,365,963,379,1015,401,1066,429,1113,466,1153,491,1171,519,1185,580,1203,641,1211,698,1211,698,1217,641,1216,579,1209,517,1190,489,1176,463,1157,425,1116,396,1068,374,1017,359,964,344,868,341,803"/>
+<area shape="rect" id="Node000093" href="$a00592.html#gaeec59bca9bd0c5388e245f0d19d9c81a" title="Process list of table from network." alt="" coords="697,592,860,619"/>
+<area shape="poly" id="edge64_Node000003_Node000093" title=" " alt="" coords="356,772,401,732,431,710,463,691,517,667,574,647,680,620,682,625,575,652,519,672,466,696,434,715,405,736,360,776"/>
+<area shape="rect" id="Node000097" href="$a00592.html#ga7f24a7af985cd320788122e98072b7af" title="Returns string representation for a given token type." alt="" coords="714,1244,842,1271"/>
+<area shape="poly" id="edge66_Node000003_Node000097" title=" " alt="" coords="348,802,361,888,386,1014,403,1079,422,1138,443,1186,466,1217,491,1235,519,1248,580,1265,642,1270,698,1267,699,1273,641,1275,579,1270,517,1253,489,1239,462,1221,438,1189,417,1140,397,1081,381,1016,356,889,343,803"/>
+<area shape="rect" id="Node000098" href="$a00592.html#ga5cfc0340d8d717e67f60037e029b2142" title="tds_process_dynamic() finds the element of the dyns array for the id" alt="" coords="469,8,630,35"/>
+<area shape="poly" id="edge55_Node000003_Node000098" title=" " alt="" coords="341,774,348,638,367,422,383,308,403,201,430,113,445,78,462,52,473,42,476,46,466,55,450,81,435,115,408,203,388,308,372,423,353,639,347,774"/>
+<area shape="rect" id="Node000076" href="$a00590.html#gae8b7db85af16701fc0604eb117cbd4e4" title="Set current dynamic." alt="" coords="486,1516,613,1543"/>
+<area shape="poly" id="edge65_Node000003_Node000076" title=" " alt="" coords="347,802,353,935,372,1146,387,1257,408,1360,434,1445,449,1478,466,1502,475,1510,471,1514,462,1506,445,1480,429,1447,402,1362,382,1258,366,1146,348,935,341,802"/>
+<area shape="poly" id="edge4_Node000004_Node000029" title=" " alt="" coords="874,353,950,362,949,367,873,359"/>
+<area shape="poly" id="edge6_Node000032_Node000029" title=" " alt="" coords="854,387,949,377,950,382,854,392"/>
+<area shape="poly" id="edge8_Node000035_Node000029" title=" " alt="" coords="832,432,873,420,963,389,965,394,875,425,834,438"/>
+<area shape="poly" id="edge10_Node000039_Node000029" title=" " alt="" coords="635,120,691,119,754,125,817,139,875,164,901,182,923,204,961,252,989,301,1008,343,1003,345,985,304,957,255,919,207,897,186,873,169,815,144,753,130,691,125,635,125"/>
+<area shape="poly" id="edge15_Node000044_Node000029" title=" " alt="" coords="818,545,846,537,873,525,911,496,946,462,997,397,1001,401,950,465,915,500,875,529,848,542,820,550"/>
+<area shape="poly" id="edge21_Node000052_Node000029" title=" " alt="" coords="631,180,687,172,749,170,814,177,845,185,875,196,920,227,957,266,986,307,1006,343,1001,346,981,310,953,269,917,231,873,201,844,190,813,182,749,175,687,177,631,185"/>
+<area shape="poly" id="edge23_Node000053_Node000029" title=" " alt="" coords="850,254,875,266,938,306,990,346,987,350,935,310,873,270,848,259"/>
+<area shape="poly" id="edge25_Node000054_Node000004" title=" " alt="" coords="549,734,556,664,575,566,592,513,615,461,644,413,681,370,686,366,689,370,685,374,648,416,620,464,597,515,581,567,561,665,554,735"/>
+<area shape="poly" id="edge30_Node000054_Node000029" title=" " alt="" coords="583,732,629,705,682,679,711,669,737,664,783,661,826,654,848,645,872,629,899,604,923,575,962,512,989,450,1006,400,1011,402,994,452,967,515,928,578,903,608,876,633,850,650,827,659,783,667,737,670,712,674,684,684,632,710,586,737"/>
+<area shape="poly" id="edge26_Node000054_Node000032" title=" " alt="" coords="550,734,560,672,582,588,599,543,621,499,648,458,681,422,688,416,691,421,684,426,652,461,625,502,604,545,587,590,565,673,556,735"/>
+<area shape="poly" id="edge27_Node000054_Node000035" title=" " alt="" coords="552,734,565,681,589,611,606,574,627,537,652,504,681,474,687,469,691,473,684,478,656,507,631,540,611,576,594,613,570,682,557,735"/>
+<area shape="poly" id="edge28_Node000054_Node000043" title=" " alt="" coords="555,734,571,690,597,634,633,576,656,549,681,526,689,521,692,525,684,530,659,553,637,579,601,636,576,692,560,736"/>
+<area shape="poly" id="edge29_Node000054_Node000018" title=" " alt="" coords="578,778,625,815,684,850,699,856,697,861,681,855,622,819,575,782"/>
+<area shape="poly" id="edge31_Node000054_Node000044" title=" " alt="" coords="559,733,578,699,605,657,640,614,681,578,701,567,722,560,724,565,703,572,684,582,643,618,609,660,582,702,564,736"/>
+<area shape="poly" id="edge32_Node000054_Node000045" title=" " alt="" coords="567,779,615,840,647,873,684,901,696,907,694,912,681,905,644,877,611,843,563,782"/>
+<area shape="poly" id="edge33_Node000054_Node000046" title=" " alt="" coords="562,779,580,817,606,864,641,912,684,953,693,958,690,963,681,957,637,916,602,867,575,820,557,781"/>
+<area shape="poly" id="edge34_Node000054_Node000053" title=" " alt="" coords="547,735,550,649,555,590,565,524,582,456,605,388,638,324,681,266,691,257,694,261,685,270,643,327,610,390,587,458,571,526,560,590,555,649,553,735"/>
+<area shape="poly" id="edge35_Node000054_Node000058" title=" " alt="" coords="548,735,552,656,558,603,569,544,585,484,609,424,640,367,681,318,685,314,689,318,685,322,645,371,614,426,591,485,574,545,563,603,557,656,553,735"/>
+<area shape="poly" id="edge37_Node000054_Node000059" title=" " alt="" coords="559,780,574,827,598,888,635,951,658,980,684,1005,701,1015,698,1019,681,1009,654,983,631,954,594,890,568,829,554,781"/>
+<area shape="poly" id="edge38_Node000054_Node000083" title=" " alt="" coords="625,747,727,723,728,728,626,752"/>
+<area shape="poly" id="edge53_Node000054_Node000084" title=" " alt="" coords="626,755,942,755,942,760,626,760"/>
+<area shape="poly" id="edge42_Node000054_Node000085" title=" " alt="" coords="557,780,568,836,591,911,608,951,629,989,654,1025,684,1057,690,1061,687,1066,681,1061,650,1029,625,992,603,953,586,913,563,837,551,781"/>
+<area shape="poly" id="edge43_Node000054_Node000086" title=" " alt="" coords="626,775,677,788,675,793,625,780"/>
+<area shape="poly" id="edge47_Node000054_Node000091" title=" " alt="" coords="556,780,565,844,587,932,604,979,625,1026,652,1070,685,1109,690,1114,687,1118,681,1113,648,1073,620,1029,599,982,582,934,560,845,550,781"/>
+<area shape="poly" id="edge48_Node000054_Node000092" title=" " alt="" coords="553,780,558,856,565,907,576,963,592,1022,615,1079,645,1132,684,1178,701,1190,698,1194,681,1182,641,1135,610,1081,587,1023,570,965,559,908,553,857,548,780"/>
+<area shape="poly" id="edge49_Node000054_Node000093" title=" " alt="" coords="569,733,617,684,648,658,681,635,707,623,709,628,684,640,651,662,621,688,572,736"/>
+<area shape="poly" id="edge52_Node000054_Node000097" title=" " alt="" coords="553,780,554,864,560,921,570,984,586,1050,610,1115,642,1176,685,1229,702,1241,699,1246,681,1233,638,1179,605,1117,581,1052,565,985,554,922,549,864,547,780"/>
+<area shape="poly" id="edge36_Node000058_Node000029" title=" " alt="" coords="834,305,875,318,966,350,964,355,873,323,832,310"/>
+<area shape="poly" id="edge39_Node000083_Node000029" title=" " alt="" coords="842,691,872,673,902,642,927,607,967,531,993,458,1008,401,1013,402,998,459,972,533,932,610,906,645,876,677,845,695"/>
+<area shape="poly" id="edge40_Node000083_Node000054" title=" " alt="" coords="713,716,631,734,630,728,712,710"/>
+<area shape="poly" id="edge41_Node000083_Node000084" title=" " alt="" coords="844,718,943,739,942,744,843,723"/>
+<area shape="poly" id="edge44_Node000086_Node000029" title=" " alt="" coords="810,793,842,765,872,731,899,688,923,642,962,549,990,464,1007,401,1012,402,995,465,967,550,928,644,903,690,876,734,846,769,813,797"/>
+<area shape="poly" id="edge46_Node000086_Node000084" title=" " alt="" coords="869,792,944,773,946,778,871,797"/>
+<area shape="poly" id="edge45_Node000086_Node000087" title=" " alt="" coords="858,838,876,850,901,874,924,901,962,958,990,1014,1009,1059,1004,1061,986,1016,957,961,920,904,897,878,872,854,855,843"/>
+<area shape="poly" id="edge50_Node000093_Node000029" title=" " alt="" coords="850,589,872,577,917,536,954,487,983,439,1002,399,1007,401,987,441,959,490,921,539,876,581,852,593"/>
+<area shape="poly" id="edge51_Node000093_Node000084" title=" " alt="" coords="803,618,983,733,980,737,800,622"/>
+<area shape="poly" id="edge56_Node000098_Node000029" title=" " alt="" coords="631,6,689,3,753,7,817,22,847,34,876,51,910,82,938,118,961,158,979,200,1004,280,1016,342,1010,343,999,281,974,201,956,160,934,121,906,85,872,56,845,39,815,27,752,12,689,8,631,11"/>
+</map>

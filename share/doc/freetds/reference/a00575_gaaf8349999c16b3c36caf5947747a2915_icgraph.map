@@ -1,0 +1,9 @@
+<map id="dbwillconvert" name="dbwillconvert">
+<area shape="rect" id="Node000001" title="Test whether or not a datatype can be converted to another datatype." alt="" coords="254,32,363,60"/>
+<area shape="rect" id="Node000002" href="$a00575.html#gafefd17e15b22adda84366c817178dd7d" title="Bind a compute column to a program variable." alt="" coords="124,5,206,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="238,35,206,29,207,24,239,30"/>
+<area shape="rect" id="Node000003" href="$a00575.html#ga873bc0f4663165e711655ade1dfae795" title="Tie a host variable to a resultset column." alt="" coords="132,57,198,85"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="239,61,199,68,198,63,238,55"/>
+<area shape="rect" id="Node000004" href="$a00086.html#af8ada101cd189eff87b3533cbeaaa23b" title="Pivot the rows, creating a new resultset." alt="" coords="5,57,76,85"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="116,74,76,74,76,68,116,68"/>
+</map>

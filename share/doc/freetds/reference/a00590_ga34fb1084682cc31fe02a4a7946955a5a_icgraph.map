@@ -1,0 +1,9 @@
+<map id="tds_set_cur_cursor" name="tds_set_cur_cursor">
+<area shape="rect" id="Node000001" title="Set current cursor." alt="" coords="578,14,721,42"/>
+<area shape="rect" id="Node000002" href="$a00590.html#gab25de0567ac096e8f8e88490eeddf562" title="Send a deallocation request to server." alt="" coords="388,14,530,42"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="563,30,531,30,531,25,563,25"/>
+<area shape="rect" id="Node000003" href="$a00592.html#ga69902dffb299d62a799888e0fa3ccd68" title="Attempt to close all deferred closes (dynamics and cursors)." alt="" coords="183,5,340,50"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="372,30,340,30,340,25,372,25"/>
+<area shape="rect" id="Node000004" href="$a00592.html#ga6ee2e7af38af768611b8bf4b79c36f46" title="tds_process_end() processes any of the DONE, DONEPROC, or DONEINPROC tokens." alt="" coords="5,14,135,42"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="167,30,135,30,135,25,167,25"/>
+</map>

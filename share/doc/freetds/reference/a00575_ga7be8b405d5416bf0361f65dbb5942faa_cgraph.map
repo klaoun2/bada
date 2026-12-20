@@ -1,0 +1,14 @@
+<map id="dbcolsource" name="dbcolsource">
+<area shape="rect" id="Node000001" title="Get base database column name for a result set column." alt="" coords="5,57,105,85"/>
+<area shape="rect" id="Node000002" href="$a00581.html#ga45d1c0fba44eafde5e156a70af5d6126" title="Sanity checks for column&#45;oriented functions." alt="" coords="166,7,240,34"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="97,54,150,36,152,41,99,59"/>
+<area shape="rect" id="Node000005" href="$a00593.html#ga197c6af67f2e7469d06c2aa055917b1e" title="test if string is empty" alt="" coords="426,57,560,85"/>
+<area shape="poly" id="edge6_Node000001_Node000005" title=" " alt="" coords="105,68,411,68,411,74,105,74"/>
+<area shape="rect" id="Node000006" href="$a00593.html#gae092e53680d954bcf4f19334987d43c7" title="Returns a buffer to edit the string." alt="" coords="153,108,254,136"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="99,83,147,100,145,105,97,88"/>
+<area shape="rect" id="Node000003" href="$a00581.html#ga302a4ce6559b81808e3be51615cd1b67" title="Call client&#45;installed error handler." alt="" coords="302,7,378,34"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="241,18,286,18,286,23,241,23"/>
+<area shape="rect" id="Node000004" href="$a00593.html#gac536f0e4d77d3cff5702719362ec1766" title="Returns a C version (NUL terminated string) of dstr." alt="" coords="441,5,545,33"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="379,18,425,17,425,22,379,23"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="379,30,436,50,434,55,378,36"/>
+</map>

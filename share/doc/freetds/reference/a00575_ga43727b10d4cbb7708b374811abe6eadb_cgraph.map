@@ -1,0 +1,14 @@
+<map id="dbfcmd" name="dbfcmd">
+<area shape="rect" id="Node000001" title="printf&#45;like way to form SQL to send to the server." alt="" coords="5,32,76,60"/>
+<area shape="rect" id="Node000002" href="$a00575.html#ga87b39d9863316b4ba85654b0885d53a0" title="Append SQL to the command buffer." alt="" coords="124,7,189,34"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="75,36,108,28,109,34,76,41"/>
+<area shape="rect" id="Node000004" href="$a00581.html#ga302a4ce6559b81808e3be51615cd1b67" title="Call client&#45;installed error handler." alt="" coords="241,57,317,85"/>
+<area shape="poly" id="edge6_Node000001_Node000004" title=" " alt="" coords="76,47,225,63,225,68,76,52"/>
+<area shape="rect" id="Node000003" href="$a00575.html#ga0fcfcf6846442dac9dd5584d270ec72a" title="Erase the command buffer, in case DBNOAUTOFREE was set with dbsetopt()." alt="" coords="237,5,321,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="189,17,221,17,221,22,189,23"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="190,31,231,48,229,53,188,36"/>
+<area shape="rect" id="Node000005" href="$a00593.html#gac536f0e4d77d3cff5702719362ec1766" title="Returns a C version (NUL terminated string) of dstr." alt="" coords="384,31,488,58"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="317,62,368,53,369,59,318,67"/>
+<area shape="rect" id="Node000006" href="$a00593.html#ga197c6af67f2e7469d06c2aa055917b1e" title="test if string is empty" alt="" coords="369,83,503,110"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="318,75,354,81,354,86,317,80"/>
+</map>

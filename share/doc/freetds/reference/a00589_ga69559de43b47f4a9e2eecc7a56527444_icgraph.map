@@ -1,0 +1,9 @@
+<map id="tds_alloc_dynamic" name="tds_alloc_dynamic">
+<area shape="rect" id="Node000001" title="Allocate a dynamic statement." alt="" coords="230,57,372,85"/>
+<area shape="rect" id="Node000002" href="$a00590.html#ga08877c101704bebe4fa57e0849dc272d" title="Creates a temporary stored procedure in the server and execute it." alt="" coords="5,5,182,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="227,56,151,36,153,31,228,50"/>
+<area shape="rect" id="Node000003" href="$a00590.html#gae603aed795a4c5bb26ab159a11256996" title="Submit a prepared query with parameters." alt="" coords="9,57,178,85"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="214,74,178,74,178,68,214,68"/>
+<area shape="rect" id="Node000004" href="$a00590.html#ga74eb08c3a1c85be8ac9db428842c8b9d" title="Creates a temporary stored procedure in the server." alt="" coords="18,109,169,137"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="228,92,153,111,151,106,227,87"/>
+</map>

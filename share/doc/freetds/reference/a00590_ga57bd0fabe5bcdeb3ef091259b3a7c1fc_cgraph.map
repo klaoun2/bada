@@ -1,0 +1,5 @@
+<map id="tds_deferred_cursor_dealloc" name="tds_deferred_cursor_dealloc">
+<area shape="rect" id="Node000001" title="Deallocate cursor on idle." alt="" coords="5,5,156,50"/>
+<area shape="rect" id="Node000002" href="$a00590.html#ga2a64baaf4aa50ef601a49b801dfdaaf6" title="Check if a cursor is allocated into the server." alt="" coords="204,14,404,42"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="156,25,188,25,188,30,156,30"/>
+</map>

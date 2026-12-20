@@ -1,0 +1,5 @@
+<map id="odbc_c_to_server_type" name="odbc_c_to_server_type">
+<area shape="rect" id="Node000001" title="Pass this an SQL_C_* type and get a SYB* type which most closely corresponds to the SQL_C_* type." alt="" coords="210,5,380,33"/>
+<area shape="rect" id="Node000002" href="$a00584.html#ga35028e8de1d50dc51ccef1d645c55e2a" title="Return length of parameter from parameter information." alt="" coords="5,5,162,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="194,22,162,22,162,16,194,16"/>
+</map>

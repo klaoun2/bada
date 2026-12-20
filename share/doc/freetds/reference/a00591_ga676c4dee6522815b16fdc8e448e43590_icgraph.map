@@ -1,0 +1,37 @@
+<map id="read_and_convert" name="read_and_convert">
+<area shape="rect" id="Node000001" title="For UTF&#45;8 and similar, tds_iconv() may encounter a partial sequence when the chunk boundary is not al..." alt="" coords="837,215,974,242"/>
+<area shape="rect" id="Node000002" href="$a00591.html#ga8d214089b6e97fc0da5e0be09f216d73" title="Fetch character data the wire." alt="" coords="648,111,789,138"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="864,209,744,141,747,137,867,204"/>
+<area shape="rect" id="Node000004" href="$a00591.html#ga90f080e6e9448feac15dee1370d66802" title="Fetch a string from the wire." alt="" coords="662,240,775,268"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="822,242,776,249,775,244,821,237"/>
+<area shape="rect" id="Node000003" href="$a00263.html#abac4d689e0e31e80587f89247c6395a4" title="Read a data from wire." alt="" coords="458,57,582,85"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="649,109,573,88,575,83,650,104"/>
+<area shape="rect" id="Node000005" href="$a00592.html#gafb26aba5d935e40b87b95e21a5185848" title="Reads a string from wire in a new allocated buffer." alt="" coords="444,109,595,137"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="681,233,541,140,544,135,684,229"/>
+<area shape="rect" id="Node000045" href="$a00591.html#ga017c427e9599c031be5c555cb32abe2c" title="Reads a string from wire and put in a DSTR." alt="" coords="469,240,570,268"/>
+<area shape="poly" id="edge8_Node000004_Node000045" title=" " alt="" coords="646,256,571,256,571,251,646,251"/>
+<area shape="rect" id="Node000057" href="$a00263.html#a84e17808683ba2dd956e811a42e23176" title="Write data to wire." alt="" coords="458,292,582,320"/>
+<area shape="poly" id="edge16_Node000004_Node000057" title=" " alt="" coords="648,275,576,294,575,289,647,270"/>
+<area shape="rect" id="Node000058" href="$a00592.html#ga5cfc0340d8d717e67f60037e029b2142" title="tds_process_dynamic() finds the element of the dyns array for the id" alt="" coords="439,369,600,397"/>
+<area shape="poly" id="edge17_Node000004_Node000058" title=" " alt="" coords="684,279,602,333,544,371,541,367,599,329,682,274"/>
+<area shape="rect" id="Node000006" href="$a00592.html#ga7482b5730d880fcedbe9fcd609a550ce" title="Reads table names for TDS 7.1+." alt="" coords="204,5,388,33"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="449,105,437,99,422,86,413,72,404,60,390,48,364,36,366,31,392,44,408,56,417,69,426,82,441,94,451,100"/>
+<area shape="rect" id="Node000041" href="$a00592.html#ga3e1b4df4410a86a563a8c155e7799720" title="tds_process_env_chg() when ever certain things change on the server, such as database,..." alt="" coords="217,57,376,85"/>
+<area shape="poly" id="edge6_Node000005_Node000041" title=" " alt="" coords="442,108,359,88,360,83,443,103"/>
+<area shape="rect" id="Node000042" href="$a00592.html#gaeaaed2ea1d8c827da1a0f5b419524ae1" title="Reads list of names (usually table names)." alt="" coords="226,109,367,137"/>
+<area shape="poly" id="edge7_Node000005_Node000042" title=" " alt="" coords="428,126,367,126,367,120,428,120"/>
+<area shape="rect" id="Node000046" href="$a00592.html#gae688b515631141acfbc41bbb91c8b921" title="Process new TDS 5.0 token for describing output parameters." alt="" coords="202,161,391,189"/>
+<area shape="poly" id="edge9_Node000045_Node000046" title=" " alt="" coords="471,236,390,204,351,192,353,187,392,199,473,231"/>
+<area shape="rect" id="Node000047" href="$a00592.html#gabe2bdd5a41ce067cb31aef18ff81cb1c" title="tds5_process_result2() is the new TDS 5.0 result set processing routine." alt="" coords="217,213,376,241"/>
+<area shape="poly" id="edge11_Node000045_Node000047" title=" " alt="" coords="453,249,376,239,376,234,454,243"/>
+<area shape="rect" id="Node000048" href="$a00592.html#ga07cee55fd522cca16fb59b7a8f0b1376" title="Reads data information from wire." alt="" coords="224,265,369,293"/>
+<area shape="poly" id="edge13_Node000045_Node000048" title=" " alt="" coords="454,264,370,274,369,268,454,259"/>
+<area shape="rect" id="Node000051" href="$a00592.html#gad9b6b86f48be077fb44ac603845a0c27" title="Reads data metadata from wire." alt="" coords="228,317,365,345"/>
+<area shape="poly" id="edge14_Node000045_Node000051" title=" " alt="" coords="458,276,440,283,392,307,355,319,354,314,390,302,438,278,456,271"/>
+<area shape="rect" id="Node000056" href="$a00592.html#ga22c7f413d43fc0d511e122a3de389166" title="Reads column information." alt="" coords="222,369,371,397"/>
+<area shape="poly" id="edge15_Node000045_Node000056" title=" " alt="" coords="456,273,441,283,425,301,418,320,410,339,393,359,370,371,368,366,389,354,405,337,413,318,420,298,437,278,454,268"/>
+<area shape="rect" id="Node000010" href="$a00592.html#gabfc9de1d1fe718818caf63a4be4035a6" title="process all streams." alt="" coords="5,213,154,241"/>
+<area shape="poly" id="edge10_Node000046_Node000010" title=" " alt="" coords="221,196,141,215,140,210,220,191"/>
+<area shape="poly" id="edge12_Node000047_Node000010" title=" " alt="" coords="202,230,154,230,154,224,202,224"/>
+<area shape="poly" id="edge18_Node000058_Node000010" title=" " alt="" coords="470,405,412,422,343,434,307,435,270,433,234,425,200,411,176,394,154,374,120,326,96,279,83,242,88,241,101,277,124,323,158,370,179,390,203,406,236,420,271,427,307,430,343,429,411,417,468,400"/>
+</map>

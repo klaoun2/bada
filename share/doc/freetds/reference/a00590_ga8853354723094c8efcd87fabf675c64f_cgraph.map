@@ -1,0 +1,13 @@
+<map id="tds5_fix_dot_query" name="tds5_fix_dot_query">
+<area shape="rect" id="Node000001" title="Substitute ?" alt="" coords="5,32,151,60"/>
+<area shape="rect" id="Node000002" href="$a00593.html#gad96366d9fa93bfc283cef1299fbe97ab" title="copy a string from another" alt="" coords="223,5,334,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="151,34,207,26,208,31,151,39"/>
+<area shape="rect" id="Node000004" href="$a00590.html#ga8f3b00c34af2484eccb169e60a37dc36" title="Get position of next placeholder." alt="" coords="199,57,359,85"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="151,52,183,56,183,62,151,58"/>
+<area shape="rect" id="Node000003" href="$a00593.html#ga656718f240d7403f986ae887d84a6ca1" title="Set string to a given buffer of characters." alt="" coords="420,5,539,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="335,16,404,16,404,22,335,22"/>
+<area shape="rect" id="Node000005" href="$a00590.html#gacf0a4f2a1c2166588f4d232eda737cf5" title="Skip a comment in a query." alt="" coords="407,57,551,85"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="359,68,392,68,392,74,359,74"/>
+<area shape="rect" id="Node000006" href="$a00590.html#ga0856776b63a475de7cd3fb62b1af2411" title="Skip quoting string (like &#39;sfsf&#39;, &quot;dflkdj&quot; or [dfkjd])." alt="" coords="416,109,543,137"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="336,83,409,102,408,107,335,88"/>
+</map>

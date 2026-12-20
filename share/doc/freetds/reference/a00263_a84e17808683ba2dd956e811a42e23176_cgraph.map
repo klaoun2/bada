@@ -1,0 +1,58 @@
+<map id="tds_generic_put" name="tds_generic_put">
+<area shape="rect" id="Node000001" title="Write data to wire." alt="" coords="5,245,130,273"/>
+<area shape="rect" id="Node000002" href="$a00590.html#gad5b76c688898b86984d09628f030d01c" title="Convert a string in an allocated buffer." alt="" coords="402,397,543,425"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="78,271,116,328,145,359,179,383,230,403,284,413,337,418,386,417,386,423,337,423,283,419,228,408,176,388,141,363,112,331,74,274"/>
+<area shape="rect" id="Node000006" href="$a00590.html#ga79e31bdb1d8e8e214ea2bed964ff0e77" title="Get column size for wire." alt="" coords="180,37,333,65"/>
+<area shape="poly" id="edge6_Node000001_Node000006" title=" " alt="" coords="71,244,84,210,106,165,137,117,176,75,183,70,186,74,179,79,141,120,111,167,89,212,76,246"/>
+<area shape="rect" id="Node000007" href="$a00591.html#ga6b2b012b999bd0a4f159fabc8d11a5bf" title="Stop writing to server and cache every packet not sending them to server." alt="" coords="212,89,301,117"/>
+<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="75,243,114,187,143,155,176,127,196,116,198,121,179,132,146,159,118,191,79,246"/>
+<area shape="rect" id="Node000008" href="$a00591.html#ga2660b893ae2bf36fe1b63b354e748bad" title="Stop keeping data for this specific freeze." alt="" coords="178,141,335,169"/>
+<area shape="poly" id="edge8_Node000001_Node000008" title=" " alt="" coords="84,242,125,211,176,179,191,172,193,177,179,184,128,216,87,247"/>
+<area shape="rect" id="Node000009" href="$a00591.html#ga528cc96da09c11bc2930daae64e33e83" title="Compute how many bytes has been written from freeze." alt="" coords="185,193,328,221"/>
+<area shape="poly" id="edge9_Node000001_Node000009" title=" " alt="" coords="120,242,188,223,190,228,121,247"/>
+<area shape="rect" id="Node000010" href="$a00591.html#ga0cb72d3f6943795c39db1fa692be0a58" title="Return a single byte from the input buffer." alt="" coords="420,89,525,117"/>
+<area shape="poly" id="edge10_Node000001_Node000010" title=" " alt="" coords="68,244,76,199,94,137,108,104,126,73,149,46,176,23,210,8,246,3,284,6,320,15,389,45,442,77,439,82,386,50,319,20,283,11,247,8,212,13,179,28,152,49,130,76,113,107,99,139,81,200,73,245"/>
+<area shape="rect" id="Node000013" href="$a00591.html#gae777dd57e8d1bb40349d7d7d8434fddf" title="Get N bytes from the buffer and return them in the already allocated space &#160;&#160;given to us." alt="" coords="430,245,515,273"/>
+<area shape="poly" id="edge13_Node000001_Node000013" title=" " alt="" coords="120,270,178,281,256,287,335,281,414,269,415,274,335,287,256,292,177,287,119,276"/>
+<area shape="rect" id="Node000014" href="$a00591.html#ga90f080e6e9448feac15dee1370d66802" title="Fetch a string from the wire." alt="" coords="200,346,313,374"/>
+<area shape="poly" id="edge16_Node000001_Node000014" title=" " alt="" coords="91,271,131,298,179,326,204,337,201,342,176,330,128,302,88,275"/>
+<area shape="rect" id="Node000021" href="$a00591.html#gad38aa5b9547817854ccba1fcc7855861" title="Get an uint16 from the server." alt="" coords="188,245,325,273"/>
+<area shape="poly" id="edge23_Node000001_Node000021" title=" " alt="" coords="130,256,172,256,172,261,130,261"/>
+<area shape="rect" id="Node000022" href="$a00591.html#ga1fcaf8d488cc1390f106ce3ad0bf37b4" title="Output a string to wire automatic translate string to unicode if needed." alt="" coords="200,448,313,475"/>
+<area shape="poly" id="edge25_Node000001_Node000022" title=" " alt="" coords="77,272,113,345,143,389,179,427,195,438,192,442,176,431,139,392,109,348,72,274"/>
+<area shape="rect" id="Node000027" href="$a00263.html#aa818c1cbf4d16e609b7e4895cc7ed74f" title="Converts numeric from Microsoft representation to internal one (Sybase)." alt="" coords="185,500,328,527"/>
+<area shape="poly" id="edge31_Node000001_Node000027" title=" " alt="" coords="74,272,85,314,105,371,136,432,156,460,179,485,185,489,182,494,176,489,152,463,131,434,100,373,80,315,69,273"/>
+<area shape="rect" id="Node000003" href="$a00588.html#ga87db49044919f1bc84c0ff5e9ab00304" title="Wrapper around iconv(3)." alt="" coords="869,421,952,449"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="544,412,853,429,853,434,544,417"/>
+<area shape="rect" id="Node000004" href="$a00588.html#ga3380140fc6eb9f2090c430f40e846876" title="Move the input sequence pointer to the next valid position." alt="" coords="1024,396,1212,423"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="952,427,1009,420,1009,425,953,432"/>
+<area shape="rect" id="Node000005" href="$a00588.html#ga900b0bce08c6bfc2e7c988f4b5970516" title="Inputs are FreeTDS canonical names, no other." alt="" coords="1260,421,1412,449"/>
+<area shape="poly" id="edge5_Node000003_Node000005" title=" " alt="" coords="953,432,1245,432,1245,437,953,437"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="1213,418,1246,422,1245,427,1212,423"/>
+<area shape="rect" id="Node000011" href="$a00591.html#ga410619783bdf2bb60b0f27a5578e0e07" title="Read in one &#39;packet&#39; from the server." alt="" coords="640,192,767,219"/>
+<area shape="poly" id="edge11_Node000010_Node000011" title=" " alt="" coords="507,115,658,182,655,187,505,120"/>
+<area shape="rect" id="Node000012" href="$a00591.html#ga3e3f76009fce5ceedb2f42bb2c9aed2e" title="Close current socket." alt="" coords="845,217,976,245"/>
+<area shape="poly" id="edge12_Node000011_Node000012" title=" " alt="" coords="768,211,830,218,829,223,767,216"/>
+<area shape="poly" id="edge15_Node000013_Node000011" title=" " alt="" coords="515,246,625,221,626,226,516,252"/>
+<area shape="poly" id="edge14_Node000013_Node000012" title=" " alt="" coords="515,253,829,233,829,238,515,259"/>
+<area shape="poly" id="edge22_Node000014_Node000013" title=" " alt="" coords="293,343,334,326,430,278,432,283,336,330,295,348"/>
+<area shape="rect" id="Node000015" href="$a00591.html#ga676c4dee6522815b16fdc8e448e43590" title="For UTF&#45;8 and similar, tds_iconv() may encounter a partial sequence when the chunk boundary is not al..." alt="" coords="404,345,541,373"/>
+<area shape="poly" id="edge17_Node000014_Node000015" title=" " alt="" coords="313,357,388,357,388,362,313,362"/>
+<area shape="rect" id="Node000016" href="$a01479.html#a9d8eb43a81ff58ab423dce0ce95b9564" title="Reads and writes from a stream converting characters." alt="" coords="628,446,779,474"/>
+<area shape="poly" id="edge18_Node000015_Node000016" title=" " alt="" coords="529,371,563,383,618,409,667,436,664,440,616,414,561,388,527,376"/>
+<area shape="rect" id="Node000017" href="$a01479.html#abc3a77c8aa28842e7f28583cbabc1415" title="Initialize a data input stream." alt="" coords="618,293,789,321"/>
+<area shape="poly" id="edge20_Node000015_Node000017" title=" " alt="" coords="537,342,623,322,624,327,538,347"/>
+<area shape="rect" id="Node000019" href="$a01479.html#a9fe0d3799d2e3bde49b614c9d0c3785d" title="Initialize an output stream for write into a static allocated buffer." alt="" coords="610,345,797,373"/>
+<area shape="poly" id="edge21_Node000015_Node000019" title=" " alt="" coords="542,356,595,356,595,361,542,361"/>
+<area shape="poly" id="edge19_Node000016_Node000003" title=" " alt="" coords="779,448,853,439,854,444,779,453"/>
+<area shape="poly" id="edge24_Node000021_Node000013" title=" " alt="" coords="325,256,415,256,415,261,325,261"/>
+<area shape="poly" id="edge26_Node000022_Node000016" title=" " alt="" coords="314,459,613,458,613,463,314,464"/>
+<area shape="rect" id="Node000023" href="$a01479.html#aa038a9125979f8f0915dbd53cbf27e5a" title="Initialize a data output stream." alt="" coords="383,554,562,582"/>
+<area shape="poly" id="edge27_Node000022_Node000023" title=" " alt="" coords="312,473,336,486,352,499,361,511,370,523,384,535,405,546,402,550,382,540,366,527,357,514,348,502,334,490,309,478"/>
+<area shape="rect" id="Node000025" href="$a01479.html#aa9e1e45f0305622dd6aed9f8fe158581" title="Initialize an input stream for read from a static allocated buffer." alt="" coords="384,498,561,526"/>
+<area shape="poly" id="edge29_Node000022_Node000025" title=" " alt="" coords="314,472,396,491,395,497,313,477"/>
+<area shape="rect" id="Node000024" href="$a01479.html#ae38a590ee08cf398e7adef536ac94538" title="Writes data to network for output stream." alt="" coords="628,550,779,594"/>
+<area shape="poly" id="edge28_Node000023_Node000024" title=" " alt="" coords="563,567,612,568,612,573,563,572"/>
+<area shape="rect" id="Node000026" href="$a01479.html#a76b02f1fa5b79dc7e1ef2651a9afe3f7" title="Reads data from a static allocated buffer." alt="" coords="611,498,796,526"/>
+<area shape="poly" id="edge30_Node000025_Node000026" title=" " alt="" coords="562,509,595,509,595,515,562,515"/>
+</map>

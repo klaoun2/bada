@@ -1,0 +1,10 @@
+<map id="tds_convert_stream" name="tds_convert_stream">
+<area shape="rect" id="Node000001" title="Reads and writes from a stream converting characters." alt="" coords="5,31,156,58"/>
+<area shape="rect" id="Node000002" href="$a00588.html#ga87db49044919f1bc84c0ff5e9ab00304" title="Wrapper around iconv(3)." alt="" coords="204,31,287,58"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="156,42,188,42,188,47,156,47"/>
+<area shape="rect" id="Node000003" href="$a00588.html#ga3380140fc6eb9f2090c430f40e846876" title="Move the input sequence pointer to the next valid position." alt="" coords="335,5,523,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="287,36,319,32,320,37,288,41"/>
+<area shape="rect" id="Node000004" href="$a00588.html#ga900b0bce08c6bfc2e7c988f4b5970516" title="Inputs are FreeTDS canonical names, no other." alt="" coords="571,31,723,58"/>
+<area shape="poly" id="edge4_Node000002_Node000004" title=" " alt="" coords="287,42,555,42,555,47,287,47"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="524,27,557,31,556,37,523,33"/>
+</map>

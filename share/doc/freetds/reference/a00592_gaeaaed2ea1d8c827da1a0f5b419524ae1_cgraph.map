@@ -1,0 +1,21 @@
+<map id="tds_read_namelist" name="tds_read_namelist">
+<area shape="rect" id="Node000001" title="Reads list of names (usually table names)." alt="" coords="5,83,147,110"/>
+<area shape="rect" id="Node000002" href="$a00592.html#gafb26aba5d935e40b87b95e21a5185848" title="Reads a string from wire in a new allocated buffer." alt="" coords="195,5,346,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="108,80,194,43,212,36,214,41,196,48,110,85"/>
+<area shape="rect" id="Node000016" href="$a00592.html#ga21e9de33de9c8c492aa2f96c823596bb" title="Frees list of names." alt="" coords="201,57,340,85"/>
+<area shape="poly" id="edge6_Node000001_Node000016" title=" " alt="" coords="147,85,186,80,186,85,147,90"/>
+<area shape="rect" id="Node000017" href="$a00591.html#ga0cb72d3f6943795c39db1fa692be0a58" title="Return a single byte from the input buffer." alt="" coords="410,159,515,186"/>
+<area shape="poly" id="edge7_Node000001_Node000017" title=" " alt="" coords="148,108,395,157,394,162,147,113"/>
+<area shape="rect" id="Node000018" href="$a00591.html#gad38aa5b9547817854ccba1fcc7855861" title="Get an uint16 from the server." alt="" coords="394,107,531,134"/>
+<area shape="poly" id="edge9_Node000001_Node000018" title=" " alt="" coords="147,98,379,113,378,118,147,104"/>
+<area shape="rect" id="Node000003" href="$a00591.html#ga90f080e6e9448feac15dee1370d66802" title="Fetch a string from the wire." alt="" coords="406,31,519,58"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="347,27,391,32,390,38,346,32"/>
+<area shape="rect" id="Node000004" href="$a00591.html#ga676c4dee6522815b16fdc8e448e43590" title="For UTF&#45;8 and similar, tds_iconv() may encounter a partial sequence when the chunk boundary is not al..." alt="" coords="579,31,717,58"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="520,42,564,42,564,47,520,47"/>
+<area shape="rect" id="Node000011" href="$a00591.html#gae777dd57e8d1bb40349d7d7d8434fddf" title="Get N bytes from the buffer and return them in the already allocated space &#160;&#160;given to us." alt="" coords="606,107,690,134"/>
+<area shape="poly" id="edge4_Node000003_Node000011" title=" " alt="" coords="500,57,599,98,597,103,498,61"/>
+<area shape="rect" id="Node000013" href="$a00591.html#ga410619783bdf2bb60b0f27a5578e0e07" title="Read in one &#39;packet&#39; from the server." alt="" coords="765,132,892,160"/>
+<area shape="poly" id="edge5_Node000011_Node000013" title=" " alt="" coords="691,124,749,132,749,137,690,129"/>
+<area shape="poly" id="edge8_Node000017_Node000013" title=" " alt="" coords="515,166,749,149,750,154,516,171"/>
+<area shape="poly" id="edge10_Node000018_Node000011" title=" " alt="" coords="531,118,590,118,590,123,531,123"/>
+</map>

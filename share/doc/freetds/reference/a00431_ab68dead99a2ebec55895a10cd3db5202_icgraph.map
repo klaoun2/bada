@@ -1,0 +1,7 @@
+<map id="tds_writetext_continue" name="tds_writetext_continue">
+<area shape="rect" id="Node000001" title="Send some data in the writetext request started by tds_writetext_start." alt="" coords="151,32,321,60"/>
+<area shape="rect" id="Node000002" href="$a00575.html#ga6f13381522a1fa0b6ce2c15378088cdd" title="Send chunk of a text/image value to the server." alt="" coords="5,5,103,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="135,34,103,29,104,24,135,28"/>
+<area shape="rect" id="Node000003" href="$a00575.html#ga548153eb2eae76c48aa9d4b72258dc1c" title="Send text or image data to the server." alt="" coords="6,57,102,85"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="136,63,103,67,102,62,135,57"/>
+</map>

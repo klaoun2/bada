@@ -1,0 +1,15 @@
+<map id="tds_quote_and_put" name="tds_quote_and_put">
+<area shape="rect" id="Node000001" title="Send a string to server while quoting it." alt="" coords="709,32,854,60"/>
+<area shape="rect" id="Node000002" href="$a00590.html#ga0e2e7230c425e925402d7856ff5b4b18" title="Send a parameter to server." alt="" coords="477,32,661,60"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="694,48,662,48,662,43,694,43"/>
+<area shape="rect" id="Node000003" href="$a00590.html#ga2d0a06c1a30dd2470dc7a788de21b080" title="Send RPC as string query." alt="" coords="234,5,417,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="461,37,417,32,418,27,462,31"/>
+<area shape="rect" id="Node000006" href="$a00590.html#ga02c6ce3ff96369603a6ee4efee64caae" title="Emulate prepared execute traslating to a normal language." alt="" coords="222,57,429,85"/>
+<area shape="poly" id="edge4_Node000002_Node000006" title=" " alt="" coords="462,60,430,63,429,58,461,54"/>
+<area shape="rect" id="Node000004" href="$a00590.html#ga5f071b94ad7889690762dc85646c74ab" title="Calls a RPC from server." alt="" coords="29,5,150,33"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="218,22,150,22,150,16,218,16"/>
+<area shape="rect" id="Node000007" href="$a00590.html#gae603aed795a4c5bb26ab159a11256996" title="Submit a prepared query with parameters." alt="" coords="5,57,174,85"/>
+<area shape="poly" id="edge5_Node000006_Node000007" title=" " alt="" coords="206,74,174,74,174,68,206,68"/>
+<area shape="rect" id="Node000008" href="$a00590.html#ga3e7b4793c6f799fbc6c174f673bb5b32" title="Sends a previously prepared dynamic statement to the server." alt="" coords="13,109,166,137"/>
+<area shape="poly" id="edge6_Node000006_Node000008" title=" " alt="" coords="245,92,156,111,155,106,244,86"/>
+</map>

@@ -1,0 +1,23 @@
+<map id="bcp_readfmt" name="bcp_readfmt">
+<area shape="rect" id="Node000001" title="Read a format definition file." alt="" coords="5,133,109,161"/>
+<area shape="rect" id="Node000002" href="$a00578.html#gab672799007e720bf918caa1b33c989ea" title=" " alt="" coords="192,5,283,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="68,131,104,91,155,49,176,37,179,42,158,53,108,95,72,134"/>
+<area shape="rect" id="Node000003" href="$a00578.html#gacf69ac4cbe8e3c3e6ea665e31e5e85b8" title=" " alt="" coords="366,95,512,122"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="77,131,112,110,156,93,206,84,258,82,353,89,352,94,257,87,207,89,157,98,115,114,80,135"/>
+<area shape="rect" id="Node000004" href="$a00578.html#gafc23d62bc86b38fb757e3ac4aadca0a4" title=" " alt="" coords="157,159,318,186"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="110,152,142,156,141,162,109,157"/>
+<area shape="rect" id="Node000005" href="$a00581.html#ga302a4ce6559b81808e3be51615cd1b67" title="Call client&#45;installed error handler." alt="" coords="401,172,477,200"/>
+<area shape="poly" id="edge12_Node000001_Node000005" title=" " alt="" coords="80,159,115,179,157,195,217,204,279,205,336,201,385,194,386,199,337,206,279,211,217,210,156,200,113,184,78,164"/>
+<area shape="rect" id="Node000008" href="$a00577.html#ga0ed03c69e698336d015bb315ad755fd5" title="Specify the format of a datafile prior to writing to a table." alt="" coords="191,260,284,288"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="72,160,108,199,158,240,179,251,176,256,155,244,105,203,68,163"/>
+<area shape="rect" id="Node000009" href="$a00577.html#ga330b9f1028f856a9eec5115550bcb4f7" title="Indicate how many columns are to be found in the datafile." alt="" coords="184,107,290,134"/>
+<area shape="poly" id="edge9_Node000001_Node000009" title=" " alt="" coords="109,137,169,128,169,133,110,142"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="319,175,386,180,385,185,318,181"/>
+<area shape="rect" id="Node000006" href="$a00593.html#gac536f0e4d77d3cff5702719362ec1766" title="Returns a C version (NUL terminated string) of dstr." alt="" coords="575,145,679,173"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="478,178,559,166,559,171,478,183"/>
+<area shape="rect" id="Node000007" href="$a00593.html#ga197c6af67f2e7469d06c2aa055917b1e" title="test if string is empty" alt="" coords="560,197,694,225"/>
+<area shape="poly" id="edge6_Node000005_Node000007" title=" " alt="" coords="478,188,545,197,544,203,478,194"/>
+<area shape="poly" id="edge8_Node000008_Node000005" title=" " alt="" coords="275,257,317,239,394,204,396,209,319,244,277,262"/>
+<area shape="poly" id="edge10_Node000009_Node000003" title=" " alt="" coords="291,115,350,111,351,116,291,120"/>
+<area shape="poly" id="edge11_Node000009_Node000005" title=" " alt="" coords="284,132,387,166,385,171,282,138"/>
+</map>

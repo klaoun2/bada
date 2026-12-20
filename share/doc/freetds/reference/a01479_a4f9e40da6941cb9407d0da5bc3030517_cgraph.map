@@ -1,0 +1,7 @@
+<map id="tds_dynamic_stream_init" name="tds_dynamic_stream_init">
+<area shape="rect" id="Node000001" title="Initialize a dynamic output stream." alt="" coords="5,14,191,42"/>
+<area shape="rect" id="Node000002" href="$a01479.html#abaf688c85ea04a2392103d519a55d04e" title="Writes data to a dynamic allocated buffer." alt="" coords="239,5,396,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="191,25,223,25,223,30,191,30"/>
+<area shape="rect" id="Node000003" href="$a00589.html#ga8645f5abc49db03d14b66f72b83a9a4c" title="Reallocate a pointer and update it if success." alt="" coords="444,14,536,42"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="396,25,428,25,428,30,396,30"/>
+</map>

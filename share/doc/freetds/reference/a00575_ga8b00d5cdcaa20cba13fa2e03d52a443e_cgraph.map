@@ -1,0 +1,16 @@
+<map id="dbconvert_ps" name="dbconvert_ps">
+<area shape="rect" id="Node000001" title="Convert one datatype to another." alt="" coords="5,83,114,110"/>
+<area shape="rect" id="Node000002" href="$a00089.html#aea6a865806d454280126de940478c214" title=" " alt="" coords="180,7,262,34"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="90,80,175,39,177,44,92,84"/>
+<area shape="rect" id="Node000003" href="$a00581.html#ga302a4ce6559b81808e3be51615cd1b67" title="Call client&#45;installed error handler." alt="" coords="329,32,405,60"/>
+<area shape="poly" id="edge5_Node000001_Node000003" title=" " alt="" coords="114,85,313,52,314,57,115,90"/>
+<area shape="rect" id="Node000006" href="$a00587.html#gad83c146aa5ba3f1515557d6b5248494a" title="tds_convert convert a type to another." alt="" coords="173,108,270,136"/>
+<area shape="poly" id="edge6_Node000001_Node000006" title=" " alt="" coords="115,102,158,109,157,114,114,108"/>
+<area shape="rect" id="Node000007" href="$a00089.html#ac7a199aaeb82935f6d1dda2be551a089" title="Returns type in string." alt="" coords="162,160,281,188"/>
+<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="90,109,163,145,175,151,173,155,161,150,88,113"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="263,25,314,34,313,39,262,30"/>
+<area shape="rect" id="Node000004" href="$a00593.html#gac536f0e4d77d3cff5702719362ec1766" title="Returns a C version (NUL terminated string) of dstr." alt="" coords="468,5,572,33"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="405,37,452,28,453,34,406,42"/>
+<area shape="rect" id="Node000005" href="$a00593.html#ga197c6af67f2e7469d06c2aa055917b1e" title="test if string is empty" alt="" coords="453,57,587,85"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="406,49,438,55,437,60,405,55"/>
+</map>

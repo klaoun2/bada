@@ -1,0 +1,47 @@
+<map id="dbprrow" name="dbprrow">
+<area shape="rect" id="Node000001" title="Print a result set to stdout." alt="" coords="5,315,80,342"/>
+<area shape="rect" id="Node000002" href="$a00575.html#ga19752b1feae34d9e7663eda6dde46192" title="Get address of compute column data." alt="" coords="147,5,221,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="42,314,45,265,58,194,83,116,102,78,126,44,132,38,136,42,130,48,106,81,88,118,63,195,51,265,47,315"/>
+<area shape="rect" id="Node000003" href="$a00575.html#gad10c9fd75a86c7a0ac375937df0e90a6" title="Get column ID of a compute column." alt="" coords="141,57,226,85"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="43,314,49,272,63,215,88,153,105,123,126,96,129,92,133,96,130,100,110,126,93,155,69,217,54,274,48,315"/>
+<area shape="rect" id="Node000004" href="$a00575.html#ga947837a5c8fd99898c043435945b668c" title="Get aggregation operator for a compute column." alt="" coords="149,109,219,137"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="45,313,54,281,70,237,94,190,126,148,134,141,137,145,130,152,98,193,75,239,59,282,50,315"/>
+<area shape="rect" id="Node000005" href="$a00575.html#gaa85171e020dc606f2bd3395ad1d3ab4f" title="Get datatype for a compute column." alt="" coords="142,161,226,189"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="48,313,77,259,99,228,126,200,131,195,135,200,129,204,103,231,82,262,53,315"/>
+<area shape="rect" id="Node000006" href="$a00575.html#ga32eb72f6fb3edb130e59fb3dd0766e7e" title="cf." alt="" coords="141,213,227,241"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="58,312,126,257,141,247,144,251,129,261,61,316"/>
+<area shape="rect" id="Node000009" href="$a00581.html#ga302a4ce6559b81808e3be51615cd1b67" title="Call client&#45;installed error handler." alt="" coords="612,188,688,216"/>
+<area shape="poly" id="edge19_Node000001_Node000009" title=" " alt="" coords="80,313,127,301,193,290,250,285,348,284,395,283,444,279,499,268,563,250,591,238,616,222,619,227,593,242,565,255,500,274,445,284,395,288,348,289,251,290,194,295,128,306,81,319"/>
+<area shape="rect" id="Node000014" href="$a00575.html#ga1137a30014c6ebb6d6e9836581a09cff" title="Get address of data in a regular result column." alt="" coords="151,315,217,342"/>
+<area shape="poly" id="edge12_Node000001_Node000014" title=" " alt="" coords="80,326,135,326,135,331,80,331"/>
+<area shape="rect" id="Node000017" href="$a00575.html#gae666d141533126babb0235af21bdca0f" title="Get size of current row&#39;s data in a regular result column." alt="" coords="145,367,223,394"/>
+<area shape="poly" id="edge16_Node000001_Node000017" title=" " alt="" coords="81,340,131,358,129,363,79,345"/>
+<area shape="rect" id="Node000018" href="$a00575.html#ga67934deac3bebbf8238eff8c0559389a" title="Get count of columns in a compute row." alt="" coords="139,419,229,446"/>
+<area shape="poly" id="edge18_Node000001_Node000018" title=" " alt="" coords="59,341,90,372,129,404,137,409,134,413,126,408,86,376,55,345"/>
+<area shape="rect" id="Node000019" href="$a00575.html#ga767fa9649ec421a1ac6c12d00397adb5" title="Print a token value&#39;s name to a buffer." alt="" coords="144,471,224,498"/>
+<area shape="poly" id="edge20_Node000001_Node000019" title=" " alt="" coords="52,341,81,396,103,428,129,456,135,460,131,464,126,460,99,431,77,399,48,344"/>
+<area shape="rect" id="Node000021" href="$a00587.html#ga883855e6e3793de6684b21db39c756c4" title="Convert from db date format to a structured date format." alt="" coords="128,523,240,550"/>
+<area shape="poly" id="edge22_Node000001_Node000021" title=" " alt="" coords="49,342,58,375,74,419,98,466,130,508,134,512,130,516,126,512,93,469,69,421,53,377,44,343"/>
+<area shape="rect" id="Node000022" href="$a00593.html#ga396f139e4f886ac1b224a735138e73dd" title="Returns the length of the string in bytes." alt="" coords="134,575,234,602"/>
+<area shape="poly" id="edge23_Node000001_Node000022" title=" " alt="" coords="48,342,54,383,68,441,92,504,109,533,130,560,133,563,129,567,126,564,105,536,88,506,63,443,49,384,43,343"/>
+<area shape="rect" id="Node000023" href="$a00587.html#ga8c9652e8b1f3e56a3289fd71b12cee1d" title="format a date string according to an &quot;extended&quot; strftime(3) formatting definition." alt="" coords="134,627,234,654"/>
+<area shape="poly" id="edge24_Node000001_Node000023" title=" " alt="" coords="47,343,51,392,62,463,73,502,87,541,106,579,130,612,132,615,129,619,126,616,101,581,82,543,68,504,57,464,45,393,41,343"/>
+<area shape="rect" id="Node000007" href="$a00575.html#ga8b00d5cdcaa20cba13fa2e03d52a443e" title="Convert one datatype to another." alt="" coords="288,161,396,189"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="226,211,282,192,284,197,228,216"/>
+<area shape="rect" id="Node000008" href="$a00089.html#aea6a865806d454280126de940478c214" title=" " alt="" coords="463,60,545,88"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="362,159,443,104,460,93,463,98,446,108,365,163"/>
+<area shape="poly" id="edge9_Node000007_Node000009" title=" " alt="" coords="385,158,424,148,469,141,517,140,564,147,595,160,621,176,618,181,592,165,563,152,517,145,469,147,425,154,387,163"/>
+<area shape="rect" id="Node000012" href="$a00587.html#gad83c146aa5ba3f1515557d6b5248494a" title="tds_convert convert a type to another." alt="" coords="455,161,553,189"/>
+<area shape="poly" id="edge10_Node000007_Node000012" title=" " alt="" coords="397,172,440,172,440,178,397,178"/>
+<area shape="rect" id="Node000013" href="$a00089.html#ac7a199aaeb82935f6d1dda2be551a089" title="Returns type in string." alt="" coords="444,213,564,241"/>
+<area shape="poly" id="edge11_Node000007_Node000013" title=" " alt="" coords="389,187,445,205,443,211,387,192"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="538,86,565,104,602,139,632,174,627,177,598,143,562,108,535,90"/>
+<area shape="rect" id="Node000015" href="$a00581.html#ga3c6f474c0662158f3100fe464bf077d9" title="Return data from a column." alt="" coords="296,315,388,342"/>
+<area shape="poly" id="edge13_Node000014_Node000015" title=" " alt="" coords="217,326,280,326,280,331,217,331"/>
+<area shape="rect" id="Node000016" href="$a00581.html#ga45d1c0fba44eafde5e156a70af5d6126" title="Sanity checks for column&#45;oriented functions." alt="" coords="305,367,379,394"/>
+<area shape="poly" id="edge14_Node000014_Node000016" title=" " alt="" coords="218,337,291,361,290,366,217,342"/>
+<area shape="poly" id="edge15_Node000016_Node000009" title=" " alt="" coords="379,370,466,343,516,321,562,294,599,261,628,226,632,230,603,265,565,299,518,326,468,348,381,375"/>
+<area shape="poly" id="edge17_Node000017_Node000016" title=" " alt="" coords="224,378,289,378,289,383,224,383"/>
+<area shape="rect" id="Node000020" href="$a00592.html#ga307f949194204f71f1a7e574424048b1" title="Returns string representation of the given type." alt="" coords="297,471,387,498"/>
+<area shape="poly" id="edge21_Node000019_Node000020" title=" " alt="" coords="224,482,281,482,281,487,224,487"/>
+</map>

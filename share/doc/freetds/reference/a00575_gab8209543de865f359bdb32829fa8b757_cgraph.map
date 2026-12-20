@@ -1,0 +1,5 @@
+<map id="dberrhandle" name="dberrhandle">
+<area shape="rect" id="Node000001" title="Set an error handler, for messages from db&#45;lib." alt="" coords="5,5,105,33"/>
+<area shape="rect" id="Node000002" href="$a00581.html#gaccbc6d98d9528c48cf0254d809ca73ff" title="default error handler for db&#45;lib (handles library&#45;generated errors)" alt="" coords="153,5,301,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="105,16,137,16,137,22,105,22"/>
+</map>

@@ -1,0 +1,9 @@
+<map id="tds_peek" name="tds_peek">
+<area shape="rect" id="Node000001" title="Reads a byte from the TDS stream without removing it." alt="" coords="5,5,86,33"/>
+<area shape="rect" id="Node000002" href="$a00591.html#ga0cb72d3f6943795c39db1fa692be0a58" title="Return a single byte from the input buffer." alt="" coords="134,5,239,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="86,16,118,16,118,22,86,22"/>
+<area shape="rect" id="Node000003" href="$a00591.html#ga410619783bdf2bb60b0f27a5578e0e07" title="Read in one &#39;packet&#39; from the server." alt="" coords="287,5,414,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="239,16,271,16,271,22,239,22"/>
+<area shape="rect" id="Node000004" href="$a00591.html#ga3e3f76009fce5ceedb2f42bb2c9aed2e" title="Close current socket." alt="" coords="462,5,594,33"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="415,16,447,16,447,22,415,22"/>
+</map>

@@ -1,0 +1,7 @@
+<map id="dbcmd" name="dbcmd">
+<area shape="rect" id="Node000001" title="Append SQL to the command buffer." alt="" coords="124,32,189,60"/>
+<area shape="rect" id="Node000002" href="$a00575.html#ga43727b10d4cbb7708b374811abe6eadb" title="printf&#45;like way to form SQL to send to the server." alt="" coords="5,5,76,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="108,37,75,30,77,25,109,32"/>
+<area shape="rect" id="Node000003" href="$a00575.html#ga66ea891910f0a357cc78107d6ab7d962" title="Change current database." alt="" coords="10,57,71,85"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="109,59,72,67,71,62,108,54"/>
+</map>

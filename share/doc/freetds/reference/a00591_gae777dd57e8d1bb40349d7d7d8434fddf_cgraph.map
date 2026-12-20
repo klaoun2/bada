@@ -1,0 +1,8 @@
+<map id="tds_get_n" name="tds_get_n">
+<area shape="rect" id="Node000001" title="Get N bytes from the buffer and return them in the already allocated space &#160;&#160;given to us." alt="" coords="5,5,90,33"/>
+<area shape="rect" id="Node000002" href="$a00591.html#ga3e3f76009fce5ceedb2f42bb2c9aed2e" title="Close current socket." alt="" coords="313,5,444,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="90,16,297,16,297,22,90,22"/>
+<area shape="rect" id="Node000003" href="$a00591.html#ga410619783bdf2bb60b0f27a5578e0e07" title="Read in one &#39;packet&#39; from the server." alt="" coords="138,31,265,58"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="91,23,123,29,122,34,90,29"/>
+<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="265,33,298,28,298,33,266,38"/>
+</map>

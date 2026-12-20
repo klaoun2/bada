@@ -1,0 +1,5 @@
+<map id="skip_one_input_sequence" name="skip_one_input_sequence">
+<area shape="rect" id="Node000001" title="Move the input sequence pointer to the next valid position." alt="" coords="5,5,194,33"/>
+<area shape="rect" id="Node000002" href="$a00588.html#ga900b0bce08c6bfc2e7c988f4b5970516" title="Inputs are FreeTDS canonical names, no other." alt="" coords="242,5,393,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="194,16,227,16,227,22,194,22"/>
+</map>

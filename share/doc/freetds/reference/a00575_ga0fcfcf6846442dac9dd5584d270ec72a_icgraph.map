@@ -1,0 +1,17 @@
+<map id="dbfreebuf" name="dbfreebuf">
+<area shape="rect" id="Node000001" title="Erase the command buffer, in case DBNOAUTOFREE was set with dbsetopt()." alt="" coords="379,84,464,112"/>
+<area shape="rect" id="Node000002" href="$a00575.html#gaef740b394b44eb33925c2718f7b30d69" title="Close a connection to the server and free associated resources." alt="" coords="260,57,331,85"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="364,88,331,81,332,76,365,83"/>
+<area shape="rect" id="Node000006" href="$a00575.html#ga87b39d9863316b4ba85654b0885d53a0" title="Append SQL to the command buffer." alt="" coords="263,109,328,137"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="364,112,329,119,328,114,363,107"/>
+<area shape="rect" id="Node000003" href="$a00575.html#gac0ee936a9b1db7217b745a63e25f876b" title="Close server connections and free all related structures." alt="" coords="136,5,198,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="245,53,198,34,200,29,247,49"/>
+<area shape="rect" id="Node000004" href="$a00581.html#gae6da75d7b9e7b567890fc83c9459d824" title="Form a connection with the server." alt="" coords="123,57,212,85"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="245,74,212,74,212,68,245,68"/>
+<area shape="rect" id="Node000005" href="$a00092.html#af2b7a0ebad53fe7e4e0eda3bbdb89de3" title="Normally not used." alt="" coords="5,57,75,85"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="107,74,75,74,75,68,107,68"/>
+<area shape="rect" id="Node000007" href="$a00575.html#ga43727b10d4cbb7708b374811abe6eadb" title="printf&#45;like way to form SQL to send to the server." alt="" coords="132,109,202,137"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="247,126,203,126,203,120,247,120"/>
+<area shape="rect" id="Node000008" href="$a00575.html#ga66ea891910f0a357cc78107d6ab7d962" title="Change current database." alt="" coords="137,161,198,189"/>
+<area shape="poly" id="edge7_Node000006_Node000008" title=" " alt="" coords="250,144,199,166,197,161,248,140"/>
+</map>

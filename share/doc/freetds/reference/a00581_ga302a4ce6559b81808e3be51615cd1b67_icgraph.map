@@ -1,0 +1,119 @@
+<map id="dbperror" name="dbperror">
+<area shape="rect" id="Node000001" title="Call client&#45;installed error handler." alt="" coords="510,1006,587,1033"/>
+<area shape="rect" id="Node000002" href="$a00578.html#ga7370f1223f13510d6b33e98f2de09fb5" title=" " alt="" coords="140,59,248,87"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="544,990,539,796,525,512,514,369,500,243,482,148,471,117,460,99,438,81,413,69,386,61,357,56,300,56,249,63,249,57,300,51,358,51,387,55,415,64,441,77,464,95,476,115,487,147,505,242,519,368,530,511,544,796,549,990"/>
+<area shape="rect" id="Node000004" href="$a00578.html#gae67546338cb9542a4902aa914f57f314" title=" " alt="" coords="136,7,253,35"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="544,990,539,789,526,491,515,341,501,210,482,110,472,77,460,57,439,40,415,26,388,17,360,12,304,8,253,12,253,7,304,3,361,6,390,12,417,21,442,35,464,54,477,75,487,109,506,209,520,341,531,491,544,789,549,990"/>
+<area shape="rect" id="Node000005" href="$a00578.html#gaf5e43c6f2b4b1da8e998ebaf0287906f" title=" " alt="" coords="310,108,453,136"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="543,990,535,809,519,544,507,411,494,294,478,205,469,174,460,156,439,139,442,135,464,153,474,172,483,203,499,293,513,411,524,544,540,808,549,990"/>
+<area shape="rect" id="Node000006" href="$a00578.html#gafc23d62bc86b38fb757e3ac4aadca0a4" title=" " alt="" coords="301,210,462,237"/>
+<area shape="poly" id="edge7_Node000001_Node000006" title=" " alt="" coords="543,991,534,827,517,593,492,372,477,294,469,268,460,252,446,240,450,236,464,249,473,266,482,293,497,372,522,592,539,827,548,990"/>
+<area shape="rect" id="Node000007" href="$a00577.html#ga963c5e38bca7668afc57f5cc123d10fb" title="Read a format definition file." alt="" coords="143,236,246,264"/>
+<area shape="poly" id="edge17_Node000001_Node000007" title=" " alt="" coords="544,991,537,816,523,563,512,436,498,326,480,243,471,216,460,200,432,183,401,175,367,176,332,184,267,210,218,238,215,233,265,205,331,179,366,171,401,170,435,178,464,196,476,213,486,241,503,325,517,436,528,562,543,816,549,991"/>
+<area shape="rect" id="Node000008" href="$a00577.html#ga6cf03708baaf02eb016b9ee77160d879" title="Bind a program host variable to a database column." alt="" coords="342,366,421,393"/>
+<area shape="poly" id="edge9_Node000001_Node000008" title=" " alt="" coords="544,990,541,866,530,691,519,602,504,521,485,454,473,428,460,408,443,394,421,386,423,381,445,390,464,404,478,425,490,452,510,520,525,602,535,691,547,865,550,990"/>
+<area shape="rect" id="Node000009" href="$a00577.html#ga0ed03c69e698336d015bb315ad755fd5" title="Specify the format of a datafile prior to writing to a table." alt="" coords="335,262,428,289"/>
+<area shape="poly" id="edge10_Node000001_Node000009" title=" " alt="" coords="545,990,545,847,536,642,526,536,510,439,489,359,475,328,460,304,446,292,428,284,430,279,449,287,464,301,480,325,494,357,516,438,531,535,541,641,550,847,550,990"/>
+<area shape="rect" id="Node000010" href="$a00577.html#ga6498235e4ef8e41ea43b01494b28998d" title="Override bcp_bind() by pointing to a different host variable." alt="" coords="338,418,426,445"/>
+<area shape="poly" id="edge12_Node000001_Node000010" title=" " alt="" coords="544,991,540,876,527,717,516,636,502,562,483,502,460,460,445,447,425,440,427,435,447,443,464,457,488,499,507,561,521,635,532,716,545,876,549,991"/>
+<area shape="rect" id="Node000011" href="$a00577.html#ga330b9f1028f856a9eec5115550bcb4f7" title="Indicate how many columns are to be found in the datafile." alt="" coords="328,314,435,341"/>
+<area shape="poly" id="edge13_Node000001_Node000011" title=" " alt="" coords="545,990,543,856,533,666,522,569,507,480,487,406,474,378,460,356,449,346,434,338,436,334,451,341,464,353,479,375,492,404,513,479,528,568,538,666,548,856,550,990"/>
+<area shape="rect" id="Node000012" href="$a00577.html#ga244547855b41788fa3a67756956fbc81" title="Set BCP options for uploading a datafile." alt="" coords="334,470,430,497"/>
+<area shape="poly" id="edge15_Node000001_Node000012" title=" " alt="" coords="543,991,538,885,524,742,513,669,499,603,481,549,460,512,446,501,429,493,431,488,449,496,464,509,486,547,504,602,518,668,529,741,543,885,549,990"/>
+<area shape="rect" id="Node000013" href="$a00577.html#gada8e987c4a6225b9276c05ba3a4f47a0" title="Prepare for bulk copy operation on a table." alt="" coords="346,522,418,549"/>
+<area shape="poly" id="edge16_Node000001_Node000013" title=" " alt="" coords="543,991,535,895,520,767,509,703,496,645,479,597,460,564,441,550,417,542,419,537,443,545,464,560,484,594,501,643,515,702,526,766,541,894,548,990"/>
+<area shape="rect" id="Node000014" href="$a00577.html#gaf1130ac97f6af55e86ec70b0aa4f5b40" title="Write data in host variables to the table." alt="" coords="328,574,435,601"/>
+<area shape="poly" id="edge18_Node000001_Node000014" title=" " alt="" coords="542,991,533,905,517,793,493,686,478,644,460,616,449,606,434,599,437,594,451,602,464,613,482,642,498,684,522,792,539,904,547,990"/>
+<area shape="rect" id="Node000015" href="$a00575.html#gafefd17e15b22adda84366c817178dd7d" title="Bind a compute column to a program variable." alt="" coords="340,626,423,653"/>
+<area shape="poly" id="edge19_Node000001_Node000015" title=" " alt="" coords="541,991,530,916,512,822,489,732,475,697,460,673,443,659,422,650,424,645,446,655,464,670,480,695,494,731,518,821,535,915,546,990"/>
+<area shape="rect" id="Node000016" href="$a00575.html#ga873bc0f4663165e711655ade1dfae795" title="Tie a host variable to a resultset column." alt="" coords="162,419,227,447"/>
+<area shape="poly" id="edge20_Node000001_Node000016" title=" " alt="" coords="545,991,541,935,529,864,518,826,503,789,484,755,460,724,441,708,422,700,381,697,340,693,319,684,299,667,281,641,273,616,271,591,272,567,273,518,266,493,251,467,240,455,226,447,229,442,243,451,255,463,271,491,278,517,277,567,276,591,278,615,286,639,303,663,322,679,341,687,381,691,423,695,444,704,464,720,489,752,508,787,523,825,534,863,546,934,550,990"/>
+<area shape="rect" id="Node000017" href="$a00086.html#af8ada101cd189eff87b3533cbeaaa23b" title="Pivot the rows, creating a new resultset." alt="" coords="11,520,82,548"/>
+<area shape="poly" id="edge49_Node000001_Node000017" title=" " alt="" coords="543,991,538,942,524,882,500,821,482,793,461,768,441,754,421,748,381,748,340,747,319,740,299,724,280,697,273,668,274,640,278,612,281,584,280,559,272,534,251,511,231,499,209,493,185,491,161,494,114,506,75,522,73,517,112,501,160,488,185,486,210,488,233,494,255,507,276,531,286,558,286,585,283,612,279,640,278,668,285,694,303,720,322,735,341,742,381,743,422,743,443,750,464,764,486,790,504,818,529,881,543,941,549,990"/>
+<area shape="rect" id="Node000018" href="$a00575.html#ga29b0e22f5b5b8a1dae9ea59f09f279c9" title="Get bylist for a compute row." alt="" coords="345,879,418,907"/>
+<area shape="poly" id="edge22_Node000001_Node000018" title=" " alt="" coords="527,995,498,960,461,927,418,906,420,901,464,923,502,957,531,992"/>
+<area shape="rect" id="Node000019" href="$a00575.html#ga87b39d9863316b4ba85654b0885d53a0" title="Append SQL to the command buffer." alt="" coords="349,980,414,1008"/>
+<area shape="poly" id="edge23_Node000001_Node000019" title=" " alt="" coords="495,1014,414,1002,415,997,495,1009"/>
+<area shape="rect" id="Node000020" href="$a00575.html#ga43727b10d4cbb7708b374811abe6eadb" title="printf&#45;like way to form SQL to send to the server." alt="" coords="159,983,230,1011"/>
+<area shape="poly" id="edge45_Node000001_Node000020" title=" " alt="" coords="516,999,490,983,462,972,399,963,335,966,277,976,231,988,229,983,276,970,335,960,399,957,463,966,493,978,519,994"/>
+<area shape="rect" id="Node000021" href="$a00575.html#ga66ea891910f0a357cc78107d6ab7d962" title="Change current database." alt="" coords="164,1035,224,1063"/>
+<area shape="poly" id="edge65_Node000001_Node000021" title=" " alt="" coords="495,1027,225,1049,225,1044,495,1021"/>
+<area shape="rect" id="Node000022" href="$a00581.html#ga45d1c0fba44eafde5e156a70af5d6126" title="Sanity checks for column&#45;oriented functions." alt="" coords="344,778,419,805"/>
+<area shape="poly" id="edge26_Node000001_Node000022" title=" " alt="" coords="539,991,530,954,514,910,491,865,460,826,441,811,418,802,420,797,443,807,464,822,496,862,519,908,535,952,544,990"/>
+<area shape="rect" id="Node000031" href="$a00575.html#gaa30be3414a97aac6139af2e928db91ca" title="Print a result set to stdout." alt="" coords="9,907,84,935"/>
+<area shape="poly" id="edge50_Node000001_Node000031" title=" " alt="" coords="538,991,528,961,512,927,490,895,461,870,420,851,383,846,346,853,302,870,287,881,279,896,271,911,254,923,210,936,164,940,120,938,84,932,85,927,121,932,164,935,209,931,252,919,267,907,275,893,283,878,300,865,344,848,383,840,421,846,464,865,494,891,517,924,533,959,543,990"/>
+<area shape="rect" id="Node000040" href="$a00575.html#ga8b00d5cdcaa20cba13fa2e03d52a443e" title="Convert one datatype to another." alt="" coords="140,1110,248,1137"/>
+<area shape="poly" id="edge44_Node000001_Node000040" title=" " alt="" coords="496,1038,463,1048,246,1112,244,1107,462,1042,495,1033"/>
+<area shape="rect" id="Node000043" href="$a00089.html#aea6a865806d454280126de940478c214" title=" " alt="" coords="340,1132,423,1160"/>
+<area shape="poly" id="edge46_Node000001_Node000043" title=" " alt="" coords="531,1048,502,1083,464,1116,424,1137,422,1132,461,1112,498,1079,527,1044"/>
+<area shape="rect" id="Node000044" href="$a00575.html#ga0c66b475d359cb3e69cdf4b163a07eeb" title="Allocate a LOGINREC structure." alt="" coords="347,1184,416,1212"/>
+<area shape="poly" id="edge48_Node000001_Node000044" title=" " alt="" coords="541,1049,513,1112,491,1145,464,1174,442,1187,418,1195,416,1190,439,1182,461,1170,487,1142,508,1109,536,1047"/>
+<area shape="rect" id="Node000045" href="$a00575.html#gabb14ad9f268b92a8d63fa506098b24dd" title="Record to a file all SQL commands sent to the server." alt="" coords="340,1236,423,1264"/>
+<area shape="poly" id="edge51_Node000001_Node000045" title=" " alt="" coords="545,1049,537,1088,521,1136,498,1184,464,1226,445,1238,424,1246,422,1241,443,1234,461,1222,493,1181,516,1134,532,1087,540,1048"/>
+<area shape="rect" id="Node000046" href="$a00576.html#ga5b4374c13c7a83cd4345b0bfa3e787bd" title="Initialize a remote procedure call." alt="" coords="342,1288,421,1316"/>
+<area shape="poly" id="edge52_Node000001_Node000046" title=" " alt="" coords="548,1050,542,1099,528,1159,504,1222,486,1252,464,1278,444,1291,422,1299,420,1294,442,1287,461,1274,482,1248,499,1220,523,1158,537,1098,543,1049"/>
+<area shape="rect" id="Node000047" href="$a00576.html#gaf6b6b0a641180a5c28382df39cd7d346" title="Add a parameter to a remote procedure call." alt="" coords="332,1340,431,1368"/>
+<area shape="poly" id="edge53_Node000001_Node000047" title=" " alt="" coords="550,1049,547,1107,536,1182,525,1221,510,1260,490,1297,464,1330,450,1341,433,1348,431,1344,447,1336,460,1326,485,1294,505,1258,520,1220,530,1181,542,1107,545,1049"/>
+<area shape="rect" id="Node000048" href="$a00581.html#ga03e850369aca6fba074da5e9da4effd7" title="Set a boolean value in a LOGINREC structure." alt="" coords="337,1392,426,1420"/>
+<area shape="poly" id="edge54_Node000001_Node000048" title=" " alt="" coords="547,1049,536,1126,519,1225,495,1319,481,1356,464,1381,447,1394,428,1402,426,1398,445,1390,460,1378,476,1353,490,1317,514,1224,531,1126,541,1049"/>
+<area shape="rect" id="Node000049" href="$a00581.html#gabdcccf4e0d093ff48c0e7048a4bfaf84" title="Set an integer value in a LOGINREC structure." alt="" coords="337,1444,426,1472"/>
+<area shape="poly" id="edge55_Node000001_Node000049" title=" " alt="" coords="548,1049,539,1137,523,1251,498,1360,483,1403,464,1433,447,1447,428,1455,426,1450,445,1442,460,1430,478,1401,493,1359,517,1250,533,1136,542,1049"/>
+<area shape="rect" id="Node000050" href="$a00581.html#gae1fc46447c4f8a9ff7f66607b8cd23b6" title="Set the value of a string in a LOGINREC structure." alt="" coords="332,1496,431,1524"/>
+<area shape="poly" id="edge56_Node000001_Node000050" title=" " alt="" coords="548,1049,541,1147,526,1276,515,1342,501,1402,484,1451,464,1485,450,1497,433,1505,430,1500,447,1493,460,1482,480,1449,496,1400,510,1341,521,1276,536,1146,543,1049"/>
+<area shape="rect" id="Node000051" href="$a00581.html#ga2198a3f7b4eb768ce790dce09b6eff24" title="Set an integer value in a LOGINREC structure." alt="" coords="334,1548,429,1576"/>
+<area shape="poly" id="edge57_Node000001_Node000051" title=" " alt="" coords="549,1049,543,1156,529,1302,518,1375,504,1443,486,1498,464,1537,449,1550,430,1558,428,1553,446,1546,460,1534,481,1496,499,1441,513,1375,524,1301,538,1156,544,1049"/>
+<area shape="rect" id="Node000052" href="$a00575.html#gaa22dce1ee0eb83059699c34c47d07c14" title="Set TDS version for future connections." alt="" coords="327,1600,436,1628"/>
+<area shape="poly" id="edge58_Node000001_Node000052" title=" " alt="" coords="549,1049,545,1165,532,1326,522,1409,507,1484,488,1546,464,1589,452,1600,438,1608,435,1603,449,1596,460,1586,483,1544,502,1482,516,1408,527,1326,540,1165,544,1049"/>
+<area shape="rect" id="Node000053" href="$a00575.html#gaf2ca0e63f800b3839684c894ff651dd4" title="Set maximum simultaneous connections db&#45;lib will open to the server." alt="" coords="321,1652,442,1680"/>
+<area shape="poly" id="edge59_Node000001_Node000053" title=" " alt="" coords="550,1049,547,1176,535,1352,525,1442,510,1525,490,1593,478,1620,464,1641,444,1657,441,1652,460,1638,473,1618,485,1592,505,1524,520,1441,530,1351,542,1175,544,1049"/>
+<area shape="rect" id="Node000054" href="$a00575.html#ga399512ec78c15ce3db79ea88ef3b1293" title="Define substitution values to be used when binding null values." alt="" coords="341,1704,422,1732"/>
+<area shape="poly" id="edge60_Node000001_Node000054" title=" " alt="" coords="550,1049,549,1185,539,1377,528,1475,513,1566,492,1641,479,1670,464,1693,446,1708,424,1716,422,1711,443,1703,460,1690,474,1668,487,1639,508,1565,523,1475,533,1376,543,1184,545,1049"/>
+<area shape="rect" id="Node000055" href="$a00575.html#ga9d660d278f3f58871b4086c0e175f4c6" title="Set db&#45;lib or server option." alt="" coords="342,1756,421,1784"/>
+<area shape="poly" id="edge61_Node000001_Node000055" title=" " alt="" coords="550,1049,550,1194,542,1401,531,1508,516,1607,494,1688,480,1720,464,1745,445,1761,422,1769,420,1764,442,1756,460,1742,476,1718,489,1687,511,1606,526,1508,536,1401,545,1194,545,1049"/>
+<area shape="rect" id="Node000056" href="$a00575.html#gab9aa181fb3081ffb314340cbd71e434d" title="Specify a db&#45;lib version level." alt="" coords="329,1808,434,1836"/>
+<area shape="poly" id="edge62_Node000001_Node000056" title=" " alt="" coords="548,1049,539,1214,522,1451,497,1673,482,1753,474,1780,464,1797,451,1809,436,1817,434,1812,448,1804,460,1794,469,1778,477,1751,492,1672,517,1450,534,1214,543,1049"/>
+<area shape="rect" id="Node000057" href="$a00575.html#gac980139b9cea03cf93e373d425991481" title="Transmit the command buffer to the server." alt="" coords="338,1860,425,1888"/>
+<area shape="poly" id="edge63_Node000001_Node000057" title=" " alt="" coords="549,1049,540,1224,524,1477,512,1604,499,1716,483,1801,474,1831,464,1849,447,1863,427,1872,425,1867,444,1859,460,1846,469,1829,478,1800,493,1715,507,1604,518,1477,535,1224,543,1049"/>
+<area shape="rect" id="Node000059" href="$a00575.html#gaf130b12e9e58b1bfd4a6685e33f5b3cd" title="Get a copy of a chunk of the command buffer." alt="" coords="343,1912,420,1940"/>
+<area shape="poly" id="edge64_Node000001_Node000059" title=" " alt="" coords="549,1049,541,1234,525,1504,514,1639,500,1759,484,1850,475,1881,464,1901,445,1917,422,1925,420,1920,442,1912,460,1898,470,1879,479,1849,495,1758,509,1639,520,1503,536,1234,544,1049"/>
+<area shape="rect" id="Node000042" href="$a00575.html#ga548153eb2eae76c48aa9d4b72258dc1c" title="Send text or image data to the server." alt="" coords="334,1964,430,1992"/>
+<area shape="poly" id="edge66_Node000001_Node000042" title=" " alt="" coords="549,1049,542,1243,527,1530,516,1674,502,1802,485,1899,475,1932,464,1953,449,1966,432,1974,429,1969,447,1962,460,1950,470,1930,480,1898,496,1801,510,1674,522,1529,537,1243,544,1049"/>
+<area shape="rect" id="Node000060" href="$a00581.html#gae6da75d7b9e7b567890fc83c9459d824" title="Form a connection with the server." alt="" coords="337,2016,426,2044"/>
+<area shape="poly" id="edge67_Node000001_Node000060" title=" " alt="" coords="549,1049,543,1253,528,1556,517,1709,503,1844,486,1947,476,1983,464,2005,448,2019,428,2027,426,2023,445,2015,460,2002,471,1981,481,1946,498,1843,512,1708,523,1555,538,1252,544,1049"/>
+<area shape="rect" id="Node000003" href="$a00577.html#ga7a184158b27a50f713e9cfae3b746209" title="Write a datafile to a table." alt="" coords="5,34,88,61"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="124,64,88,57,89,52,125,58"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="121,37,88,43,88,38,120,32"/>
+<area shape="poly" id="edge6_Node000005_Node000002" title=" " alt="" coords="311,107,248,90,249,85,312,101"/>
+<area shape="poly" id="edge8_Node000006_Node000007" title=" " alt="" coords="286,240,247,246,246,240,285,235"/>
+<area shape="poly" id="edge11_Node000009_Node000007" title=" " alt="" coords="319,270,246,260,247,255,320,265"/>
+<area shape="poly" id="edge14_Node000011_Node000007" title=" " alt="" coords="319,311,300,303,222,267,224,262,302,298,321,306"/>
+<area shape="poly" id="edge21_Node000016_Node000017" title=" " alt="" coords="154,457,137,467,66,522,62,518,134,463,151,452"/>
+<area shape="poly" id="edge24_Node000019_Node000020" title=" " alt="" coords="334,998,230,999,230,994,334,992"/>
+<area shape="poly" id="edge25_Node000019_Node000021" title=" " alt="" coords="335,1011,225,1043,224,1038,333,1005"/>
+<area shape="rect" id="Node000023" href="$a00089.html#a9b73fd1afa2c3ccfca481635212d2e43" title="Get a bunch of column attributes with a single call (Microsoft&#45;compatibility feature)." alt="" coords="6,650,87,677"/>
+<area shape="poly" id="edge27_Node000022_Node000023" title=" " alt="" coords="329,777,300,762,285,750,275,738,266,727,252,717,210,698,166,685,87,670,88,665,167,679,212,693,254,712,270,723,279,735,289,746,302,757,331,772"/>
+<area shape="rect" id="Node000024" href="$a00575.html#ga89fc5589b4bf41932324d2cfc6ad6433" title="Get size of a regular result column." alt="" coords="156,520,232,548"/>
+<area shape="poly" id="edge28_Node000022_Node000024" title=" " alt="" coords="329,782,313,773,299,761,282,735,274,710,272,685,274,661,274,612,267,588,251,563,231,548,235,544,255,559,272,586,279,612,279,661,278,685,279,709,287,733,303,758,316,769,331,777"/>
+<area shape="rect" id="Node000025" href="$a00575.html#ga3bcdc8f584537b8278483f2cee59f130" title="Return name of a regular result column." alt="" coords="148,572,241,600"/>
+<area shape="poly" id="edge31_Node000022_Node000025" title=" " alt="" coords="328,781,299,762,285,742,278,723,274,687,271,651,264,633,251,615,236,603,239,598,255,611,269,631,276,650,279,686,283,722,290,740,303,758,331,777"/>
+<area shape="rect" id="Node000026" href="$a00575.html#ga7be8b405d5416bf0361f65dbb5942faa" title="Get base database column name for a result set column." alt="" coords="145,830,244,857"/>
+<area shape="poly" id="edge34_Node000022_Node000026" title=" " alt="" coords="330,809,245,832,244,827,329,803"/>
+<area shape="rect" id="Node000027" href="$a00575.html#ga636e6f1b64743f3cf22158a56eef371f" title="Get the datatype of a regular result set column." alt="" coords="152,624,237,652"/>
+<area shape="poly" id="edge35_Node000022_Node000027" title=" " alt="" coords="329,780,299,762,281,739,274,717,267,695,251,672,227,655,230,650,255,668,272,692,279,715,286,736,303,758,332,775"/>
+<area shape="rect" id="Node000028" href="$a00575.html#ga0b5ca7723f370dac9fe1f6db35e331a0" title="Get precision and scale information for a regular result column." alt="" coords="139,726,250,753"/>
+<area shape="poly" id="edge38_Node000022_Node000028" title=" " alt="" coords="328,780,246,757,248,752,330,775"/>
+<area shape="rect" id="Node000029" href="$a00575.html#gab33d2f4fd44f50e55b6c71902db4fdae" title="Get user&#45;defined datatype of a regular result column." alt="" coords="148,778,241,805"/>
+<area shape="poly" id="edge40_Node000022_Node000029" title=" " alt="" coords="329,794,242,794,242,789,329,789"/>
+<area shape="rect" id="Node000030" href="$a00575.html#ga1137a30014c6ebb6d6e9836581a09cff" title="Get address of data in a regular result column." alt="" coords="161,882,228,909"/>
+<area shape="poly" id="edge42_Node000022_Node000030" title=" " alt="" coords="331,811,303,826,279,848,255,871,229,885,226,881,251,867,275,844,299,821,329,806"/>
+<area shape="poly" id="edge30_Node000024_Node000017" title=" " alt="" coords="141,537,82,537,82,532,141,532"/>
+<area shape="poly" id="edge29_Node000024_Node000023" title=" " alt="" coords="144,558,137,563,113,585,91,608,59,651,55,648,87,605,109,581,134,559,141,554"/>
+<area shape="poly" id="edge33_Node000025_Node000017" title=" " alt="" coords="138,569,81,549,83,544,139,564"/>
+<area shape="poly" id="edge32_Node000025_Node000023" title=" " alt="" coords="148,610,137,615,73,652,70,647,134,611,146,605"/>
+<area shape="poly" id="edge37_Node000027_Node000017" title=" " alt="" coords="143,619,134,614,92,581,59,550,63,546,95,577,137,609,146,615"/>
+<area shape="poly" id="edge36_Node000027_Node000023" title=" " alt="" coords="136,651,88,659,87,654,136,646"/>
+<area shape="poly" id="edge39_Node000028_Node000023" title=" " alt="" coords="151,721,74,680,77,676,153,716"/>
+<area shape="poly" id="edge41_Node000029_Node000023" title=" " alt="" coords="141,772,134,767,87,722,55,680,59,676,91,718,137,763,144,768"/>
+<area shape="poly" id="edge43_Node000030_Node000031" title=" " alt="" coords="147,906,85,917,84,912,146,901"/>
+<area shape="poly" id="edge47_Node000043_Node000040" title=" " alt="" coords="325,1142,249,1133,249,1128,325,1137"/>
+</map>

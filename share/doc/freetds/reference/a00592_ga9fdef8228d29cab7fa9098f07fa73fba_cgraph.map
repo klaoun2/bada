@@ -1,0 +1,37 @@
+<map id="tds_process_param_result_tokens" name="tds_process_param_result_tokens">
+<area shape="rect" id="Node000001" title="Process parameters from networks." alt="" coords="5,137,197,182"/>
+<area shape="rect" id="Node000002" href="$a00591.html#ga0cb72d3f6943795c39db1fa692be0a58" title="Return a single byte from the input buffer." alt="" coords="760,172,866,200"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="136,135,229,84,290,56,359,31,433,13,509,4,584,8,621,15,657,28,703,54,742,89,774,125,797,157,793,161,769,128,738,92,699,58,655,33,620,21,584,13,509,9,434,18,361,36,292,61,231,89,139,139"/>
+<area shape="rect" id="Node000005" href="$a00592.html#gacb3354443bcefe7a500a500a4904cc05" title="process output parameters of a stored procedure." alt="" coords="245,146,436,173"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="197,157,229,157,229,162,197,162"/>
+<area shape="rect" id="Node000033" href="$a00591.html#gad70d59fb317d098b0c9fd29dd77131a8" title="Unget will always work as long as you don&#39;t call it twice in a row." alt="" coords="280,198,401,225"/>
+<area shape="poly" id="edge19_Node000001_Node000033" title=" " alt="" coords="198,178,265,193,264,198,197,183"/>
+<area shape="rect" id="Node000003" href="$a00591.html#ga410619783bdf2bb60b0f27a5578e0e07" title="Read in one &#39;packet&#39; from the server." alt="" coords="1102,226,1229,253"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="866,191,1087,225,1086,230,866,197"/>
+<area shape="rect" id="Node000004" href="$a00591.html#ga3e3f76009fce5ceedb2f42bb2c9aed2e" title="Close current socket." alt="" coords="1277,251,1409,279"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="1230,246,1263,251,1262,256,1229,251"/>
+<area shape="rect" id="Node000006" href="$a00589.html#ga4bbf9a6b6d514fc62ae67f548d54d78a" title="Allocate data for a parameter." alt="" coords="488,42,652,69"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="363,143,417,112,483,80,502,72,504,77,485,85,420,117,366,148"/>
+<area shape="rect" id="Node000007" href="$a00589.html#ga314c65c067570dc1ef3e58bbfc4eb763" title="Adds a output parameter to TDSPARAMINFO." alt="" coords="484,94,656,121"/>
+<area shape="poly" id="edge6_Node000005_Node000007" title=" " alt="" coords="404,142,490,123,491,128,406,148"/>
+<area shape="rect" id="Node000008" href="$a00593.html#gac536f0e4d77d3cff5702719362ec1766" title="Returns a C version (NUL terminated string) of dstr." alt="" coords="518,146,622,173"/>
+<area shape="poly" id="edge7_Node000005_Node000008" title=" " alt="" coords="436,157,503,157,503,162,436,162"/>
+<area shape="rect" id="Node000009" href="$a00593.html#ga197c6af67f2e7469d06c2aa055917b1e" title="test if string is empty" alt="" coords="504,198,637,225"/>
+<area shape="poly" id="edge8_Node000005_Node000009" title=" " alt="" coords="406,171,491,191,490,196,404,177"/>
+<area shape="rect" id="Node000010" href="$a00589.html#ga66cd6e3c5089ced9415a8a0e258d205a" title="Delete latest parameter." alt="" coords="486,250,654,277"/>
+<area shape="poly" id="edge9_Node000005_Node000010" title=" " alt="" coords="411,171,437,184,453,197,462,210,471,222,486,235,497,241,494,245,482,239,467,226,458,213,449,200,435,188,408,176"/>
+<area shape="rect" id="Node000011" href="$a00592.html#gad9b6b86f48be077fb44ac603845a0c27" title="Reads data metadata from wire." alt="" coords="502,302,639,329"/>
+<area shape="poly" id="edge10_Node000005_Node000011" title=" " alt="" coords="418,172,438,184,450,197,457,210,463,237,468,262,475,275,486,287,492,292,489,296,482,291,470,278,463,264,458,238,452,212,445,200,434,188,415,176"/>
+<area shape="poly" id="edge16_Node000011_Node000002" title=" " alt="" coords="634,299,655,287,670,269,678,250,685,230,703,211,723,199,744,192,746,197,725,204,706,215,690,233,683,251,675,271,658,291,636,303"/>
+<area shape="rect" id="Node000012" href="$a00592.html#ga91770634ce8c0d6f1fe007b45da186fd" title="Adjust column size according to client&#39;s encoding." alt="" coords="704,224,922,252"/>
+<area shape="poly" id="edge11_Node000011_Node000012" title=" " alt="" coords="621,299,655,286,703,262,729,254,730,259,705,267,657,291,623,304"/>
+<area shape="rect" id="Node000018" href="$a00591.html#ga017c427e9599c031be5c555cb32abe2c" title="Reads a string from wire and put in a DSTR." alt="" coords="762,276,864,304"/>
+<area shape="poly" id="edge12_Node000011_Node000018" title=" " alt="" coords="639,306,746,294,747,300,639,311"/>
+<area shape="rect" id="Node000022" href="$a00591.html#gae777dd57e8d1bb40349d7d7d8434fddf" title="Get N bytes from the buffer and return them in the already allocated space &#160;&#160;given to us." alt="" coords="970,276,1054,304"/>
+<area shape="poly" id="edge17_Node000011_Node000022" title=" " alt="" coords="639,318,770,322,846,320,921,313,954,306,956,311,922,318,846,325,770,328,639,324"/>
+<area shape="rect" id="Node000032" href="$a00592.html#ga307f949194204f71f1a7e574424048b1" title="Returns string representation of the given type." alt="" coords="768,378,858,405"/>
+<area shape="poly" id="edge18_Node000011_Node000032" title=" " alt="" coords="615,327,705,357,753,372,752,377,704,362,613,332"/>
+<area shape="poly" id="edge13_Node000018_Node000022" title=" " alt="" coords="864,288,954,288,954,293,864,293"/>
+<area shape="poly" id="edge15_Node000022_Node000003" title=" " alt="" coords="1054,274,1106,256,1108,261,1055,279"/>
+<area shape="poly" id="edge14_Node000022_Node000004" title=" " alt="" coords="1054,284,1261,268,1262,274,1054,290"/>
+</map>

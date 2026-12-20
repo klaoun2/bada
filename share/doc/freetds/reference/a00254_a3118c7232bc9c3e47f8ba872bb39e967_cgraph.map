@@ -1,0 +1,15 @@
+<map id="tds7_build_bulk_insert_stmt" name="tds7_build_bulk_insert_stmt">
+<area shape="rect" id="Node000001" title="Help to build query to be sent to server." alt="" coords="5,84,210,112"/>
+<area shape="rect" id="Node000002" href="$a00593.html#gac536f0e4d77d3cff5702719362ec1766" title="Returns a C version (NUL terminated string) of dstr." alt="" coords="308,5,412,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="146,81,257,43,292,33,294,38,258,48,148,86"/>
+<area shape="rect" id="Node000003" href="$a00593.html#ga396f139e4f886ac1b224a735138e73dd" title="Returns the length of the string in bytes." alt="" coords="310,57,410,85"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="210,84,294,75,295,81,210,90"/>
+<area shape="rect" id="Node000004" href="$a00590.html#ga50d62edeb2a432e2dc668263f3f958ff" title="Return declaration for column (like &quot;varchar(20)&quot;)." alt="" coords="258,109,462,137"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="210,105,242,109,242,114,210,111"/>
+<area shape="rect" id="Node000006" href="$a00590.html#ga8d8f2f1c91635ee95f30722208ae3043" title="Quote an id." alt="" coords="308,161,412,189"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="149,110,258,146,293,156,292,161,257,151,148,115"/>
+<area shape="rect" id="Node000005" href="$a00590.html#ga79e31bdb1d8e8e214ea2bed964ff0e77" title="Get column size for wire." alt="" coords="510,109,663,137"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="462,120,495,120,495,126,462,126"/>
+<area shape="rect" id="Node000007" href="$a00590.html#gaa4cb9266a930adc1f1e0f607f7d6edb5" title="Quote a string properly." alt="" coords="544,161,629,189"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="413,172,528,172,528,178,413,178"/>
+</map>

@@ -1,0 +1,16 @@
+<map id="tds5_process_optioncmd" name="tds5_process_optioncmd">
+<area shape="rect" id="Node000001" title="Process option cmd results." alt="" coords="5,56,188,84"/>
+<area shape="rect" id="Node000002" href="$a00591.html#ga0cb72d3f6943795c39db1fa692be0a58" title="Return a single byte from the input buffer." alt="" coords="421,5,526,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="188,55,405,26,406,31,188,60"/>
+<area shape="rect" id="Node000005" href="$a00591.html#gae777dd57e8d1bb40349d7d7d8434fddf" title="Get N bytes from the buffer and return them in the already allocated space &#160;&#160;given to us." alt="" coords="432,57,516,85"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="188,67,416,68,416,74,188,73"/>
+<area shape="rect" id="Node000006" href="$a00591.html#gad38aa5b9547817854ccba1fcc7855861" title="Get an uint16 from the server." alt="" coords="236,107,373,134"/>
+<area shape="poly" id="edge7_Node000001_Node000006" title=" " alt="" coords="157,82,231,100,229,105,155,87"/>
+<area shape="rect" id="Node000003" href="$a00591.html#ga410619783bdf2bb60b0f27a5578e0e07" title="Read in one &#39;packet&#39; from the server." alt="" coords="574,7,702,34"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="527,17,559,17,558,23,527,22"/>
+<area shape="rect" id="Node000004" href="$a00591.html#ga3e3f76009fce5ceedb2f42bb2c9aed2e" title="Close current socket." alt="" coords="750,32,881,60"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="702,27,735,32,734,37,702,32"/>
+<area shape="poly" id="edge6_Node000005_Node000003" title=" " alt="" coords="515,56,576,37,578,42,517,61"/>
+<area shape="poly" id="edge5_Node000005_Node000004" title=" " alt="" coords="516,65,734,49,735,54,516,71"/>
+<area shape="poly" id="edge8_Node000006_Node000005" title=" " alt="" coords="354,104,416,85,418,90,355,109"/>
+</map>

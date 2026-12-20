@@ -1,0 +1,9 @@
+<map id="tds_canonical_charset" name="tds_canonical_charset">
+<area shape="rect" id="Node000001" title="Determine canonical iconv character set." alt="" coords="623,5,789,33"/>
+<area shape="rect" id="Node000002" href="$a00588.html#ga22c61ca41f64c7fe368659ed1eebdb56" title="Determine canonical iconv character set name." alt="" coords="366,5,575,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="608,22,576,22,576,16,608,16"/>
+<area shape="rect" id="Node000003" href="$a00589.html#ga4f7b22f681e7160ac03dfe8d2ae8bd39" title="Initialize login structure with locale information and other stuff for connection." alt="" coords="210,5,318,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="350,22,318,22,318,16,350,16"/>
+<area shape="rect" id="Node000004" href="$a00586.html#ga9ff2436ea56ddcdecf984acf46ce4b90" title="tds_read_config_info() will fill the tds connection structure based on configuration information gath..." alt="" coords="5,5,162,33"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="194,22,162,22,162,16,194,16"/>
+</map>

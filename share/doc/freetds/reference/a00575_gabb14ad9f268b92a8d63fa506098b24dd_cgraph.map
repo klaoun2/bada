@@ -1,0 +1,9 @@
+<map id="dbrecftos" name="dbrecftos">
+<area shape="rect" id="Node000001" title="Record to a file all SQL commands sent to the server." alt="" coords="5,32,88,60"/>
+<area shape="rect" id="Node000002" href="$a00581.html#ga302a4ce6559b81808e3be51615cd1b67" title="Call client&#45;installed error handler." alt="" coords="136,32,212,60"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="88,43,120,43,120,48,88,48"/>
+<area shape="rect" id="Node000003" href="$a00593.html#gac536f0e4d77d3cff5702719362ec1766" title="Returns a C version (NUL terminated string) of dstr." alt="" coords="274,5,379,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="212,37,258,28,259,34,213,42"/>
+<area shape="rect" id="Node000004" href="$a00593.html#ga197c6af67f2e7469d06c2aa055917b1e" title="test if string is empty" alt="" coords="260,57,393,85"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="213,49,245,55,244,60,212,55"/>
+</map>

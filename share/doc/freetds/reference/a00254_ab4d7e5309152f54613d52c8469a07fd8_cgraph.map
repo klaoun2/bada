@@ -1,0 +1,20 @@
+<map id="tds_bcp_start_insert_stmt" name="tds_bcp_start_insert_stmt">
+<area shape="rect" id="Node000001" title="Prepare the query to be sent to server to request BCP information." alt="" coords="5,57,195,85"/>
+<area shape="rect" id="Node000002" href="$a00254.html#a3118c7232bc9c3e47f8ba872bb39e967" title="Help to build query to be sent to server." alt="" coords="243,57,447,85"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="195,68,227,68,227,74,195,74"/>
+<area shape="rect" id="Node000003" href="$a00593.html#gac536f0e4d77d3cff5702719362ec1766" title="Returns a C version (NUL terminated string) of dstr." alt="" coords="545,5,649,33"/>
+<area shape="poly" id="edge8_Node000001_Node000003" title=" " alt="" coords="173,54,242,43,397,28,530,19,530,25,397,33,243,48,174,59"/>
+<area shape="rect" id="Node000009" href="$a00593.html#ga197c6af67f2e7469d06c2aa055917b1e" title="test if string is empty" alt="" coords="278,109,412,137"/>
+<area shape="poly" id="edge9_Node000001_Node000009" title=" " alt="" coords="169,83,264,103,262,108,168,88"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="415,54,529,30,530,36,416,59"/>
+<area shape="rect" id="Node000004" href="$a00593.html#ga396f139e4f886ac1b224a735138e73dd" title="Returns the length of the string in bytes." alt="" coords="547,57,647,85"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="447,68,531,68,531,74,447,74"/>
+<area shape="rect" id="Node000005" href="$a00590.html#ga50d62edeb2a432e2dc668263f3f958ff" title="Return declaration for column (like &quot;varchar(20)&quot;)." alt="" coords="495,109,699,137"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="416,83,512,103,511,108,415,88"/>
+<area shape="rect" id="Node000007" href="$a00590.html#ga8d8f2f1c91635ee95f30722208ae3043" title="Quote an id." alt="" coords="545,161,649,189"/>
+<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="421,83,448,96,464,108,473,122,482,134,496,146,531,161,529,166,494,151,478,138,469,125,460,112,446,100,419,88"/>
+<area shape="rect" id="Node000006" href="$a00590.html#ga79e31bdb1d8e8e214ea2bed964ff0e77" title="Get column size for wire." alt="" coords="747,109,901,137"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="699,120,732,120,732,126,699,126"/>
+<area shape="rect" id="Node000008" href="$a00590.html#gaa4cb9266a930adc1f1e0f607f7d6edb5" title="Quote a string properly." alt="" coords="781,161,867,189"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="650,172,766,172,766,178,650,178"/>
+</map>

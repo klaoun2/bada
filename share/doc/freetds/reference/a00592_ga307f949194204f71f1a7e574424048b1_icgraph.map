@@ -1,0 +1,44 @@
+<map id="tds_prtype" name="tds_prtype">
+<area shape="rect" id="Node000001" title="Returns string representation of the given type." alt="" coords="1084,247,1174,274"/>
+<area shape="rect" id="Node000002" href="$a00575.html#ga767fa9649ec421a1ac6c12d00397adb5" title="Print a token value&#39;s name to a buffer." alt="" coords="928,57,1007,85"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1105,237,1034,152,979,87,983,84,1038,148,1109,233"/>
+<area shape="rect" id="Node000005" href="$a00592.html#ga07cee55fd522cca16fb59b7a8f0b1376" title="Reads data information from wire." alt="" coords="682,109,828,137"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="1074,243,794,140,796,135,1075,238"/>
+<area shape="rect" id="Node000041" href="$a00592.html#gad9b6b86f48be077fb44ac603845a0c27" title="Reads data metadata from wire." alt="" coords="899,247,1036,274"/>
+<area shape="poly" id="edge11_Node000001_Node000041" title=" " alt="" coords="1068,263,1037,263,1037,258,1068,258"/>
+<area shape="rect" id="Node000046" href="$a00592.html#ga4e3dd9d3614f5f0433b78b761dd68741" title="tds_process_col_fmt() is the other half of result set processing under TDS 4.2." alt="" coords="438,355,593,382"/>
+<area shape="poly" id="edge23_Node000001_Node000046" title=" " alt="" coords="1070,280,1037,288,795,333,594,362,593,356,794,328,1035,283,1068,275"/>
+<area shape="rect" id="Node000047" href="$a00275.html#aaee3fe5c514ce5570c9548de9b16e0d9" title="Write a column value to the debug log." alt="" coords="915,399,1020,426"/>
+<area shape="poly" id="edge26_Node000001_Node000047" title=" " alt="" coords="1114,290,1082,336,1038,383,1009,400,1006,396,1034,378,1078,333,1110,286"/>
+<area shape="rect" id="Node000003" href="$a00577.html#ga6cf03708baaf02eb016b9ee77160d879" title="Bind a program host variable to a database column." alt="" coords="715,57,795,85"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="912,74,795,74,795,68,912,68"/>
+<area shape="rect" id="Node000004" href="$a00575.html#gaa30be3414a97aac6139af2e928db91ca" title="Print a result set to stdout." alt="" coords="718,5,792,33"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="912,60,792,31,793,26,913,55"/>
+<area shape="rect" id="Node000006" href="$a00592.html#ga6728e344caa20aea1def85f58dea138b" title="tds7_process_compute_result() processes compute result sets for TDS 7/8." alt="" coords="202,12,372,56"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="679,107,658,99,634,84,610,71,550,55,487,45,372,36,373,31,488,39,551,50,612,66,637,79,661,94,681,102"/>
+<area shape="rect" id="Node000040" href="$a00592.html#gaca56fc22d65a24a96d1bef310ade73aa" title="tds7_process_result() is the TDS 7.0 result set processing routine." alt="" coords="440,80,591,108"/>
+<area shape="poly" id="edge7_Node000005_Node000040" title=" " alt="" coords="667,115,591,106,592,100,667,110"/>
+<area shape="rect" id="Node000007" href="$a00592.html#gabfc9de1d1fe718818caf63a4be4035a6" title="process all streams." alt="" coords="5,212,154,240"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="219,66,203,77,167,112,135,150,91,213,87,210,131,146,163,108,200,73,216,62"/>
+<area shape="poly" id="edge10_Node000040_Node000007" title=" " alt="" coords="425,92,373,94,316,99,258,110,203,128,169,146,139,169,95,213,91,210,136,165,166,142,201,123,257,105,315,94,373,88,425,87"/>
+<area shape="rect" id="Node000035" href="$a00592.html#ga39453d084f3f780ac4602d4abf2839f7" title="tds_process_default_tokens() is a catch all function that is called to process tokens not known to ot..." alt="" coords="211,233,362,278"/>
+<area shape="poly" id="edge8_Node000040_Node000035" title=" " alt="" coords="484,119,322,234,319,230,480,115"/>
+<area shape="poly" id="edge9_Node000035_Node000007" title=" " alt="" coords="196,245,154,239,155,234,196,240"/>
+<area shape="rect" id="Node000042" href="$a00592.html#ga547b2f48659f77a69aa802d861ac827d" title="tds5_process_result() is the TDS 5.0 result set processing routine." alt="" coords="440,251,591,278"/>
+<area shape="poly" id="edge12_Node000041_Node000042" title=" " alt="" coords="883,264,591,267,591,261,883,259"/>
+<area shape="rect" id="Node000043" href="$a00592.html#ga416cf119c1d4a0fca27dc5b50c261358" title="Process results from dynamic." alt="" coords="429,303,602,330"/>
+<area shape="poly" id="edge15_Node000041_Node000043" title=" " alt="" coords="884,273,603,308,603,303,883,268"/>
+<area shape="rect" id="Node000044" href="$a00592.html#gacb3354443bcefe7a500a500a4904cc05" title="process output parameters of a stored procedure." alt="" coords="659,191,851,218"/>
+<area shape="poly" id="edge18_Node000041_Node000044" title=" " alt="" coords="897,245,810,222,811,216,898,240"/>
+<area shape="poly" id="edge14_Node000042_Node000007" title=" " alt="" coords="447,285,393,295,331,302,266,302,201,292,172,283,144,270,99,242,102,238,147,265,174,278,202,287,266,297,331,296,393,290,446,280"/>
+<area shape="poly" id="edge13_Node000042_Node000035" title=" " alt="" coords="425,263,363,261,363,256,426,258"/>
+<area shape="poly" id="edge17_Node000043_Node000007" title=" " alt="" coords="414,329,310,328,254,321,201,308,169,295,140,277,94,242,98,238,143,273,172,290,203,303,255,316,310,323,414,324"/>
+<area shape="poly" id="edge16_Node000043_Node000035" title=" " alt="" coords="446,301,362,278,364,273,447,296"/>
+<area shape="poly" id="edge22_Node000044_Node000007" title=" " alt="" coords="692,189,611,172,496,163,406,165,316,178,202,199,135,214,134,209,201,194,316,173,406,160,496,158,612,167,693,184"/>
+<area shape="rect" id="Node000045" href="$a00592.html#ga9fdef8228d29cab7fa9098f07fa73fba" title="Process parameters from networks." alt="" coords="420,182,611,227"/>
+<area shape="poly" id="edge19_Node000044_Node000045" title=" " alt="" coords="643,207,612,207,612,202,643,202"/>
+<area shape="poly" id="edge21_Node000045_Node000007" title=" " alt="" coords="405,213,154,225,154,220,405,207"/>
+<area shape="poly" id="edge20_Node000045_Node000035" title=" " alt="" coords="406,232,364,241,363,236,404,226"/>
+<area shape="poly" id="edge25_Node000046_Node000007" title=" " alt="" coords="423,375,371,374,314,368,256,356,201,336,165,316,134,290,90,242,94,238,138,286,168,311,203,331,257,350,315,362,371,368,423,370"/>
+<area shape="poly" id="edge24_Node000046_Node000035" title=" " alt="" coords="438,352,419,344,363,313,315,280,319,276,365,308,421,339,440,347"/>
+</map>

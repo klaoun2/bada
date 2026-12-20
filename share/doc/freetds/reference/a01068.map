@@ -1,0 +1,13 @@
+<map id="_hdesc" name="_hdesc">
+<area shape="rect" id="Node000001" title=" " alt="" coords="129,497,195,525"/>
+<area shape="rect" id="Node000002" href="$a01058.html" title=" " alt="" coords="5,396,98,424"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="79,432,149,494,146,498,75,436"/>
+<area shape="rect" id="Node000003" href="$a01054.html" title=" " alt="" coords="9,5,94,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="54,49,54,396,49,396,49,49"/>
+<area shape="rect" id="Node000004" href="$a01062.html" title="Descriptor header." alt="" coords="122,396,203,424"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="165,440,165,496,160,496,160,440"/>
+<area shape="rect" id="Node000005" href="$a01066.html" title="Descriptor record." alt="" coords="228,396,305,424"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="253,439,223,475,189,499,186,494,219,471,248,435"/>
+<area shape="rect" id="Node000006" href="$a01374.html" title="Structure to hold a string." alt="" coords="230,5,303,33"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="269,49,269,396,264,396,264,49"/>
+</map>

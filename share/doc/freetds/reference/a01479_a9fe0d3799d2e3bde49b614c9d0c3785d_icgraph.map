@@ -1,0 +1,19 @@
+<map id="tds_staticout_stream_init" name="tds_staticout_stream_init">
+<area shape="rect" id="Node000001" title="Initialize an output stream for write into a static allocated buffer." alt="" coords="588,84,775,112"/>
+<area shape="rect" id="Node000002" href="$a00591.html#ga676c4dee6522815b16fdc8e448e43590" title="For UTF&#45;8 and similar, tds_iconv() may encounter a partial sequence when the chunk boundary is not al..." alt="" coords="403,84,540,112"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="573,100,541,100,541,95,573,95"/>
+<area shape="rect" id="Node000003" href="$a00591.html#ga8d214089b6e97fc0da5e0be09f216d73" title="Fetch character data the wire." alt="" coords="215,32,355,60"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="404,82,336,63,338,58,406,77"/>
+<area shape="rect" id="Node000005" href="$a00591.html#ga90f080e6e9448feac15dee1370d66802" title="Fetch a string from the wire." alt="" coords="228,109,342,137"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="388,112,342,118,341,113,388,107"/>
+<area shape="rect" id="Node000004" href="$a00263.html#abac4d689e0e31e80587f89247c6395a4" title="Read a data from wire." alt="" coords="24,5,148,33"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="199,37,148,30,149,25,200,32"/>
+<area shape="rect" id="Node000006" href="$a00592.html#gafb26aba5d935e40b87b95e21a5185848" title="Reads a string from wire in a new allocated buffer." alt="" coords="10,57,162,85"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="213,107,141,88,143,83,215,102"/>
+<area shape="rect" id="Node000046" href="$a00591.html#ga017c427e9599c031be5c555cb32abe2c" title="Reads a string from wire and put in a DSTR." alt="" coords="35,109,137,137"/>
+<area shape="poly" id="edge6_Node000005_Node000046" title=" " alt="" coords="213,126,137,126,137,120,213,120"/>
+<area shape="rect" id="Node000058" href="$a00263.html#a84e17808683ba2dd956e811a42e23176" title="Write data to wire." alt="" coords="24,161,148,189"/>
+<area shape="poly" id="edge7_Node000005_Node000058" title=" " alt="" coords="215,144,143,163,141,158,213,139"/>
+<area shape="rect" id="Node000059" href="$a00592.html#ga5cfc0340d8d717e67f60037e029b2142" title="tds_process_dynamic() finds the element of the dyns array for the id" alt="" coords="5,213,167,241"/>
+<area shape="poly" id="edge8_Node000005_Node000059" title=" " alt="" coords="254,149,214,176,168,203,138,215,136,210,165,198,211,172,251,145"/>
+</map>

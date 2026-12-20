@@ -1,0 +1,7 @@
+<map id="_bcp_get_term_var" name="_bcp_get_term_var">
+<area shape="rect" id="Node000001" title="Get the data for bcp&#45;in from program variables, where the program data have been identified as charac..." alt="" coords="349,5,494,33"/>
+<area shape="rect" id="Node000002" href="$a00578.html#ga852ce2e787d27f9f497c5333201dae4b" title="For a bcp in from program variables, get the data from the host variable." alt="" coords="160,5,301,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="333,22,301,22,301,16,333,16"/>
+<area shape="rect" id="Node000003" href="$a00577.html#gaf1130ac97f6af55e86ec70b0aa4f5b40" title="Write data in host variables to the table." alt="" coords="5,5,112,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="144,22,112,22,112,16,144,16"/>
+</map>

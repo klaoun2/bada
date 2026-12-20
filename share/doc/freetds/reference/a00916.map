@@ -1,0 +1,14 @@
+<map id="cs_diag_msg_svr" name="cs_diag_msg_svr">
+<area shape="rect" id="Node000001" title=" " alt="" coords="335,207,468,234"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="485,212,494,220,486,229,468,232,467,227,484,224,489,221,481,216"/>
+<area shape="rect" id="Node000002" href="$a00914.html" title=" " alt="" coords="302,106,501,134"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="404,149,404,206,399,206,399,149"/>
+<area shape="rect" id="Node000003" href="$a00898.html" title=" " alt="" coords="5,5,182,33"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="150,36,286,79,360,103,359,108,285,85,148,41"/>
+<area shape="rect" id="Node000004" href="$a00902.html" title=" " alt="" coords="206,5,384,33"/>
+<area shape="poly" id="edge4_Node000002_Node000004" title=" " alt="" coords="322,42,389,103,385,107,318,46"/>
+<area shape="rect" id="Node000005" href="$a00906.html" title=" " alt="" coords="407,5,612,33"/>
+<area shape="poly" id="edge5_Node000002_Node000005" title=" " alt="" coords="486,45,418,107,414,103,483,41"/>
+<area shape="rect" id="Node000006" href="$a00886.html" title=" " alt="" coords="636,5,754,33"/>
+<area shape="poly" id="edge6_Node000002_Node000006" title=" " alt="" coords="652,42,540,85,457,108,456,103,538,79,650,37"/>
+</map>

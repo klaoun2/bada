@@ -1,0 +1,17 @@
+<map id="tds_column" name="tds_column">
+<area shape="rect" id="Node000001" title="Metadata about columns in regular and compute rows." alt="" coords="225,352,321,380"/>
+<area shape="rect" id="Node000002" href="$a01246.html" title=" " alt="" coords="5,207,144,234"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="93,246,124,287,144,308,166,326,195,341,226,352,224,357,193,346,163,330,140,312,120,291,88,249"/>
+<area shape="rect" id="Node000003" href="$a01050.html" title=" " alt="" coords="168,207,269,234"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="217,250,216,288,220,308,227,327,237,339,249,349,246,354,233,343,222,329,214,309,211,288,211,250"/>
+<area shape="rect" id="Node000004" href="$a01046.html" title=" " alt="" coords="65,106,158,134"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="139,142,206,204,202,208,135,146"/>
+<area shape="rect" id="Node000005" href="$a01238.html" title="Information relevant to libiconv." alt="" coords="58,5,166,33"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="114,49,114,105,109,105,109,49"/>
+<area shape="rect" id="Node000006" href="$a01042.html" title=" " alt="" coords="182,106,370,134"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="263,148,228,207,224,205,258,146"/>
+<area shape="rect" id="Node000007" href="$a01374.html" title="Structure to hold a string." alt="" coords="294,207,367,234"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="327,250,317,288,301,329,286,353,281,350,296,327,312,287,322,249"/>
+<area shape="rect" id="Node000008" href="$a01242.html" title=" " alt="" coords="439,207,558,234"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="501,251,493,292,484,312,470,330,444,343,406,353,322,364,322,358,405,347,442,338,466,326,479,310,488,290,496,250"/>
+</map>

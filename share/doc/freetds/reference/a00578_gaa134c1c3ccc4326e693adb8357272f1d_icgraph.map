@@ -1,0 +1,9 @@
+<map id="_bcp_free_storage" name="_bcp_free_storage">
+<area shape="rect" id="Node000001" title=" " alt="" coords="137,57,277,85"/>
+<area shape="rect" id="Node000002" href="$a00577.html#ga8b85f79f53a62ac7a728fe626d609b65" title="Conclude the transfer of data from program variables." alt="" coords="5,5,89,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="147,54,88,35,90,30,148,49"/>
+<area shape="rect" id="Node000003" href="$a00577.html#ga7a184158b27a50f713e9cfae3b746209" title="Write a datafile to a table." alt="" coords="6,57,88,85"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="121,74,89,74,89,68,121,68"/>
+<area shape="rect" id="Node000004" href="$a00577.html#gada8e987c4a6225b9276c05ba3a4f47a0" title="Prepare for bulk copy operation on a table." alt="" coords="11,109,83,137"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="148,93,84,114,83,109,146,88"/>
+</map>

@@ -1,0 +1,87 @@
+<map id="tds_put_string" name="tds_put_string">
+<area shape="rect" id="Node000001" title="Output a string to wire automatic translate string to unicode if needed." alt="" coords="1125,672,1238,700"/>
+<area shape="rect" id="Node000002" href="$a00590.html#ga2d0a06c1a30dd2470dc7a788de21b080" title="Send RPC as string query." alt="" coords="435,144,618,172"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1177,657,1170,543,1154,386,1141,307,1123,236,1102,179,1089,158,1075,143,1042,125,993,115,932,112,865,113,725,127,604,146,603,141,724,122,865,108,932,106,993,110,1043,120,1079,138,1093,155,1106,177,1128,235,1146,306,1159,385,1176,542,1182,657"/>
+<area shape="rect" id="Node000003" href="$a00590.html#ga5f071b94ad7889690762dc85646c74ab" title="Calls a RPC from server." alt="" coords="239,195,359,222"/>
+<area shape="poly" id="edge58_Node000001_Node000003" title=" " alt="" coords="1177,656,1172,535,1157,368,1143,284,1126,208,1103,147,1090,124,1075,108,1035,76,995,51,957,32,919,19,882,12,845,9,770,15,693,35,611,64,424,135,394,148,365,164,319,196,316,192,362,160,391,143,422,130,609,59,691,29,770,10,845,3,883,6,921,14,959,27,998,46,1038,72,1079,104,1094,121,1108,145,1131,206,1149,283,1162,367,1177,535,1182,656"/>
+<area shape="rect" id="Node000005" href="$a00590.html#ga6e42b4a1d1d3898229ea2fe4afc2ecec" title="Output params types and query (required by sp_prepare/sp_executesql/sp_prepexec)." alt="" coords="682,873,859,901"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="1169,715,1134,771,1108,800,1078,824,1026,851,969,869,912,881,860,887,860,882,911,875,967,864,1024,846,1076,820,1105,796,1130,768,1165,712"/>
+<area shape="rect" id="Node000007" href="$a00590.html#gae603aed795a4c5bb26ab159a11256996" title="Submit a prepared query with parameters." alt="" coords="6,651,174,678"/>
+<area shape="poly" id="edge54_Node000001_Node000007" title=" " alt="" coords="1180,716,1170,812,1150,941,1136,1006,1120,1064,1101,1112,1079,1145,1055,1164,1025,1181,947,1210,854,1231,753,1244,651,1248,557,1242,478,1224,446,1211,421,1194,392,1160,379,1125,378,1089,384,1052,391,1015,395,976,390,936,373,894,357,871,340,854,306,831,267,811,221,781,105,681,109,677,224,777,269,807,308,826,344,850,361,867,377,891,396,934,400,976,396,1015,389,1053,384,1090,385,1124,397,1158,425,1190,449,1206,479,1219,558,1236,651,1243,752,1239,853,1226,946,1205,1023,1176,1052,1159,1075,1141,1096,1110,1115,1063,1131,1004,1145,940,1164,812,1175,715"/>
+<area shape="rect" id="Node000008" href="$a00590.html#ga74eb08c3a1c85be8ac9db428842c8b9d" title="Creates a temporary stored procedure in the server." alt="" coords="452,853,602,881"/>
+<area shape="poly" id="edge56_Node000001_Node000008" title=" " alt="" coords="1177,716,1165,755,1145,802,1117,848,1099,868,1079,885,1027,917,979,937,934,947,889,948,843,944,794,936,678,915,630,903,570,884,571,879,631,898,679,910,795,931,844,939,889,943,933,941,977,932,1024,912,1075,881,1095,864,1113,844,1141,799,1160,753,1171,714"/>
+<area shape="rect" id="Node000009" href="$a00590.html#ga95e0fccedc459a4404f496eec74a369a" title="Sends a language string to the database server for processing." alt="" coords="430,651,623,678"/>
+<area shape="poly" id="edge57_Node000001_Node000009" title=" " alt="" coords="1110,686,623,670,624,665,1110,681"/>
+<area shape="rect" id="Node000030" href="$a00590.html#ga6513afd79629f7a928e1d3da9f56dee1" title="Write string with parameters definition, useful for TDS7+." alt="" coords="911,714,1077,759"/>
+<area shape="poly" id="edge14_Node000001_Node000030" title=" " alt="" coords="1114,707,1078,716,1077,711,1112,702"/>
+<area shape="rect" id="Node000031" href="$a00590.html#ga24345856c16b15aa3e84459c2f551320" title="Write string with parameters definition, useful for TDS7+." alt="" coords="687,805,854,849"/>
+<area shape="poly" id="edge16_Node000001_Node000031" title=" " alt="" coords="1159,712,1123,745,1078,773,1022,795,963,810,855,826,854,821,962,805,1020,790,1076,769,1120,741,1156,708"/>
+<area shape="rect" id="Node000032" href="$a00263.html#a84e17808683ba2dd956e811a42e23176" title="Write data to wire." alt="" coords="932,1259,1056,1286"/>
+<area shape="poly" id="edge21_Node000001_Node000032" title=" " alt="" coords="1181,715,1172,829,1153,986,1140,1066,1123,1139,1103,1200,1079,1242,1055,1260,1052,1256,1075,1239,1098,1197,1118,1137,1135,1065,1148,985,1167,828,1176,715"/>
+<area shape="rect" id="Node000033" href="$a00590.html#gafd74652c4722ddce4d642cc4209449d4" title="Put data information to wire." alt="" coords="925,449,1062,477"/>
+<area shape="poly" id="edge22_Node000001_Node000033" title=" " alt="" coords="1157,662,1005,479,1009,476,1161,659"/>
+<area shape="rect" id="Node000035" href="$a00590.html#ga3e7b4793c6f799fbc6c174f673bb5b32" title="Sends a previously prepared dynamic statement to the server." alt="" coords="223,549,375,577"/>
+<area shape="poly" id="edge55_Node000001_Node000035" title=" " alt="" coords="1184,716,1181,785,1167,876,1154,924,1136,972,1111,1016,1079,1056,1055,1075,1025,1094,948,1128,855,1156,753,1177,652,1188,558,1189,516,1184,478,1176,446,1164,421,1148,404,1124,393,1091,382,1006,379,917,372,849,333,690,302,578,307,577,339,688,378,848,384,916,388,1005,399,1090,409,1122,425,1144,449,1159,480,1171,516,1179,558,1183,652,1183,753,1172,853,1151,946,1123,1022,1089,1052,1071,1075,1052,1106,1013,1131,970,1149,923,1162,875,1176,784,1178,715"/>
+<area shape="rect" id="Node000037" href="$a00590.html#ga0e2e7230c425e925402d7856ff5b4b18" title="Send a parameter to server." alt="" coords="678,144,863,172"/>
+<area shape="poly" id="edge34_Node000001_Node000037" title=" " alt="" coords="1176,656,1168,550,1150,407,1137,335,1120,271,1099,219,1088,199,1075,185,1049,166,1020,153,988,144,956,139,891,139,834,146,833,141,891,134,956,134,989,139,1022,148,1052,162,1079,181,1092,196,1104,217,1125,269,1142,334,1155,406,1173,550,1181,656"/>
+<area shape="rect" id="Node000038" href="$a00590.html#ga02c6ce3ff96369603a6ee4efee64caae" title="Emulate prepared execute traslating to a normal language." alt="" coords="423,296,630,324"/>
+<area shape="poly" id="edge41_Node000001_Node000038" title=" " alt="" coords="1173,657,1162,610,1143,553,1115,493,1096,465,1075,440,1028,400,974,368,916,344,856,327,795,316,736,309,631,306,631,300,736,304,796,311,857,322,918,339,977,363,1031,395,1079,436,1101,462,1119,490,1148,551,1167,609,1178,656"/>
+<area shape="rect" id="Node000039" href="$a00590.html#ga26b26296d060dca75f6a43e9ac41e58d" title="Send a string to server while quoting it." alt="" coords="922,195,1066,222"/>
+<area shape="poly" id="edge39_Node000001_Node000039" title=" " alt="" coords="1175,657,1162,564,1141,440,1112,321,1094,274,1075,242,1051,225,1055,221,1079,239,1099,272,1117,319,1147,439,1168,563,1180,657"/>
+<area shape="rect" id="Node000040" href="$a00590.html#ga9ad2e6defce530a8778791cce0166ccd" title="Start query packet of a given type." alt="" coords="913,601,1074,629"/>
+<area shape="poly" id="edge42_Node000001_Node000040" title=" " alt="" coords="1127,668,1032,632,1034,627,1129,663"/>
+<area shape="rect" id="Node000042" href="$a00590.html#gaf573d8d4d2660c8c27770573fca05ff5" title="Send a unprepare request for a prepared query." alt="" coords="444,1107,610,1134"/>
+<area shape="poly" id="edge59_Node000001_Node000042" title=" " alt="" coords="1180,716,1171,767,1153,830,1123,896,1103,926,1079,953,1026,995,966,1030,904,1057,839,1079,776,1095,715,1107,610,1119,610,1114,714,1101,775,1090,838,1074,902,1052,964,1025,1023,991,1075,949,1099,923,1119,893,1148,829,1166,766,1175,715"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="447,178,360,198,359,192,446,173"/>
+<area shape="rect" id="Node000004" href="$a00576.html#gafa4dfd181be21e49c397f7daaa9cf96c" title="Execute the procedure and free associated memory." alt="" coords="46,195,134,222"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="223,211,135,211,135,206,223,206"/>
+<area shape="rect" id="Node000006" href="$a00590.html#ga08877c101704bebe4fa57e0849dc272d" title="Creates a temporary stored procedure in the server and execute it." alt="" coords="438,752,615,780"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="684,869,677,864,660,848,652,831,644,815,629,800,594,783,596,778,632,796,648,812,657,829,665,845,680,860,687,864"/>
+<area shape="poly" id="edge6_Node000005_Node000007" title=" " alt="" coords="698,871,677,864,629,844,572,828,526,819,480,809,422,794,253,734,124,681,126,676,255,729,424,789,482,804,527,813,573,823,631,839,679,859,700,866"/>
+<area shape="poly" id="edge7_Node000005_Node000008" title=" " alt="" coords="666,881,602,876,602,871,667,876"/>
+<area shape="poly" id="edge8_Node000005_Node000009" title=" " alt="" coords="680,867,676,864,663,849,655,834,649,804,644,774,638,758,628,742,592,707,554,681,557,677,595,703,632,739,643,756,649,773,654,803,660,832,668,846,680,860,684,863"/>
+<area shape="rect" id="Node000010" href="$a00590.html#ga5a29ae7f99d089dc3cea85ec6ee5f3ab" title="Sends a language string to the database server for processing." alt="" coords="230,904,368,932"/>
+<area shape="poly" id="edge9_Node000009_Node000010" title=" " alt="" coords="490,689,457,713,425,742,388,786,355,831,310,905,306,902,350,829,384,782,421,739,454,709,487,685"/>
+<area shape="poly" id="edge12_Node000010_Node000007" title=" " alt="" coords="236,899,221,888,196,863,173,834,136,775,109,719,94,679,99,677,114,717,141,772,178,831,200,859,224,884,239,894"/>
+<area shape="rect" id="Node000021" href="$a00590.html#ga7bf3670d3d6dabed469b9eb117298079" title="Send a rollback request." alt="" coords="5,909,175,937"/>
+<area shape="poly" id="edge10_Node000010_Node000021" title=" " alt="" coords="215,923,175,924,175,918,215,917"/>
+<area shape="rect" id="Node000022" href="$a00590.html#ga7d68588fdd0beeae52197a6d6cef8754" title="Send a commit request." alt="" coords="15,1049,165,1077"/>
+<area shape="poly" id="edge11_Node000010_Node000022" title=" " alt="" coords="270,944,176,1015,118,1051,115,1046,173,1010,267,940"/>
+<area shape="rect" id="Node000029" href="$a00590.html#ga7f20f58e43ba5eb916c97c7396395563" title="Send a rollback request." alt="" coords="14,973,166,1001"/>
+<area shape="poly" id="edge13_Node000010_Node000029" title=" " alt="" coords="241,939,135,975,134,970,240,934"/>
+<area shape="poly" id="edge15_Node000030_Node000009" title=" " alt="" coords="895,724,621,682,622,676,896,719"/>
+<area shape="poly" id="edge17_Node000031_Node000006" title=" " alt="" coords="671,805,584,783,586,778,673,800"/>
+<area shape="poly" id="edge18_Node000031_Node000007" title=" " alt="" coords="727,798,682,768,629,743,542,722,420,702,175,675,175,669,421,697,543,716,631,738,684,763,730,793"/>
+<area shape="poly" id="edge19_Node000031_Node000008" title=" " alt="" coords="672,846,603,857,602,852,671,841"/>
+<area shape="poly" id="edge20_Node000031_Node000009" title=" " alt="" coords="690,798,676,788,659,764,652,741,646,719,629,698,598,681,601,677,632,694,650,717,658,740,664,762,680,784,693,794"/>
+<area shape="poly" id="edge33_Node000033_Node000003" title=" " alt="" coords="977,436,959,403,933,364,900,325,861,293,799,260,731,236,662,219,592,208,524,202,462,201,360,205,359,199,462,195,525,197,593,203,663,213,733,231,801,255,864,289,904,321,937,360,963,400,982,434"/>
+<area shape="poly" id="edge28_Node000033_Node000006" title=" " alt="" coords="974,491,927,545,864,601,786,652,704,695,569,754,567,749,702,690,783,647,861,597,923,541,970,487"/>
+<area shape="poly" id="edge31_Node000033_Node000007" title=" " alt="" coords="910,446,909,445,893,430,885,414,877,400,861,388,800,364,746,353,696,352,648,359,548,390,490,408,424,426,318,445,274,460,224,489,181,529,145,574,118,618,100,651,96,649,113,615,141,571,177,525,221,485,272,455,317,440,422,421,489,403,547,384,647,354,696,347,746,348,801,359,864,383,881,396,890,412,898,427,912,441,912,441"/>
+<area shape="poly" id="edge32_Node000033_Node000009" title=" " alt="" coords="947,486,562,653,560,648,945,481"/>
+<area shape="rect" id="Node000034" href="$a00590.html#ga4f1f0a4f77bc4ea1440dfdebc19a157c" title="Send parameters to server." alt="" coords="704,397,837,425"/>
+<area shape="poly" id="edge23_Node000033_Node000034" title=" " alt="" coords="916,448,833,428,834,423,917,443"/>
+<area shape="rect" id="Node000036" href="$a00590.html#ga9f6f25dd405f45e75420e6e084bf2d85" title="Send dynamic request on TDS 7+ to be executed." alt="" coords="697,449,844,477"/>
+<area shape="poly" id="edge29_Node000033_Node000036" title=" " alt="" coords="910,466,844,466,844,460,910,460"/>
+<area shape="poly" id="edge27_Node000034_Node000003" title=" " alt="" coords="688,409,627,402,559,388,488,367,422,337,385,311,352,280,308,225,312,221,356,276,388,307,424,333,490,362,560,383,628,396,689,404"/>
+<area shape="poly" id="edge24_Node000034_Node000007" title=" " alt="" coords="689,419,590,430,471,452,408,467,344,487,282,511,224,540,186,566,152,597,104,652,100,648,148,593,183,562,221,535,280,506,343,482,406,462,470,446,590,425,688,413"/>
+<area shape="poly" id="edge26_Node000034_Node000009" title=" " alt="" coords="691,432,680,440,661,461,653,482,646,505,633,532,584,601,542,652,538,649,580,597,628,530,641,503,648,480,657,458,677,436,688,428"/>
+<area shape="poly" id="edge25_Node000034_Node000035" title=" " alt="" coords="694,433,680,440,666,450,656,461,647,472,632,483,576,506,530,516,483,522,424,534,355,551,354,546,422,529,482,517,529,511,575,501,629,478,643,468,652,458,662,446,677,435,691,428"/>
+<area shape="poly" id="edge30_Node000036_Node000035" title=" " alt="" coords="706,485,680,497,657,516,647,525,631,534,566,553,498,564,433,569,376,570,376,565,433,564,497,559,565,548,629,529,643,521,653,512,677,493,704,480"/>
+<area shape="poly" id="edge35_Node000037_Node000002" title=" " alt="" coords="663,160,619,160,619,155,663,155"/>
+<area shape="poly" id="edge36_Node000037_Node000038" title=" " alt="" coords="735,182,552,298,549,293,733,178"/>
+<area shape="poly" id="edge37_Node000038_Node000007" title=" " alt="" coords="407,298,360,299,312,306,266,320,224,344,189,377,161,417,139,462,122,507,102,592,95,650,90,650,97,591,117,505,134,459,156,415,185,374,221,340,264,315,311,301,360,294,407,292"/>
+<area shape="poly" id="edge38_Node000038_Node000035" title=" " alt="" coords="504,337,315,551,311,547,500,334"/>
+<area shape="poly" id="edge40_Node000039_Node000037" title=" " alt="" coords="915,193,834,175,835,170,916,188"/>
+<area shape="poly" id="edge53_Node000040_Node000003" title=" " alt="" coords="971,590,908,490,895,460,889,435,880,412,861,388,832,362,806,344,755,321,700,307,630,287,485,247,359,221,360,216,486,242,631,282,701,302,757,316,809,339,836,358,865,384,884,409,894,433,900,458,913,487,976,587"/>
+<area shape="poly" id="edge51_Node000040_Node000007" title=" " alt="" coords="898,617,678,622,402,639,175,659,175,654,402,634,678,616,898,612"/>
+<area shape="poly" id="edge52_Node000040_Node000009" title=" " alt="" coords="898,627,679,650,624,656,624,651,678,644,898,622"/>
+<area shape="rect" id="Node000041" href="$a00590.html#ga0da385231bfa3dc49377e1fb2bea2c07" title="Start query packet of a given type." alt="" coords="709,975,832,1002"/>
+<area shape="poly" id="edge43_Node000040_Node000041" title=" " alt="" coords="965,641,937,669,913,703,900,733,894,759,891,808,888,857,880,884,865,914,833,950,798,976,795,972,829,946,860,911,875,882,882,856,886,808,888,759,895,731,908,700,933,666,961,637"/>
+<area shape="poly" id="edge44_Node000041_Node000006" title=" " alt="" coords="735,967,706,943,676,914,662,895,652,878,643,862,628,844,589,809,550,782,553,778,592,805,632,840,648,859,657,876,666,892,680,911,709,939,739,963"/>
+<area shape="poly" id="edge48_Node000041_Node000008" title=" " alt="" coords="698,970,677,959,661,944,652,929,644,915,629,901,593,884,595,879,632,897,648,911,657,926,665,940,680,954,700,966"/>
+<area shape="poly" id="edge45_Node000041_Node000021" title=" " alt="" coords="694,986,481,971,222,946,175,939,176,934,223,940,482,966,694,981"/>
+<area shape="poly" id="edge46_Node000041_Node000022" title=" " alt="" coords="694,999,166,1058,165,1052,693,994"/>
+<area shape="poly" id="edge49_Node000041_Node000029" title=" " alt="" coords="694,991,167,990,167,985,694,986"/>
+<area shape="poly" id="edge47_Node000041_Node000035" title=" " alt="" coords="702,973,630,952,569,942,518,938,495,935,471,928,447,915,421,894,388,857,361,814,340,768,324,721,305,636,298,578,304,577,311,635,329,720,345,766,366,811,392,854,425,891,450,910,473,923,496,930,519,933,569,936,631,947,704,967"/>
+<area shape="poly" id="edge50_Node000041_Node000042" title=" " alt="" coords="743,1014,693,1053,632,1091,587,1108,585,1104,629,1086,690,1049,740,1010"/>
+</map>

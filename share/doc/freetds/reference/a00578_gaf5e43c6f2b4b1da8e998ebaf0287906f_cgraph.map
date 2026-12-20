@@ -1,0 +1,27 @@
+<map id="_bcp_read_hostfile" name="_bcp_read_hostfile">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,96,149,124"/>
+<area shape="rect" id="Node000002" href="$a01464.html#a4e7740b6f755d7d3f2502a47b7d71a85" title="Convert column for input to a table." alt="" coords="197,19,323,46"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="111,93,210,50,212,55,113,98"/>
+<area shape="rect" id="Node000004" href="$a00581.html#ga302a4ce6559b81808e3be51615cd1b67" title="Call client&#45;installed error handler." alt="" coords="222,96,298,124"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="149,107,206,107,206,112,149,112"/>
+<area shape="rect" id="Node000007" href="$a00254.html#a86ac92bd8a3c61a413d27150ec9bc202" title="Read a data file, passing the data through iconv()." alt="" coords="204,213,316,241"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="102,122,226,203,223,207,99,126"/>
+<area shape="rect" id="Node000003" href="$a00587.html#gad83c146aa5ba3f1515557d6b5248494a" title="tds_convert convert a type to another." alt="" coords="415,5,512,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="323,26,400,21,400,26,323,31"/>
+<area shape="rect" id="Node000005" href="$a00593.html#gac536f0e4d77d3cff5702719362ec1766" title="Returns a C version (NUL terminated string) of dstr." alt="" coords="412,57,516,85"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="298,100,396,81,397,86,299,105"/>
+<area shape="rect" id="Node000006" href="$a00593.html#ga197c6af67f2e7469d06c2aa055917b1e" title="test if string is empty" alt="" coords="397,109,530,137"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="299,110,382,115,381,120,298,115"/>
+<area shape="rect" id="Node000008" href="$a01479.html#a9d8eb43a81ff58ab423dce0ce95b9564" title="Reads and writes from a stream converting characters." alt="" coords="388,161,539,189"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="315,210,391,191,392,196,317,216"/>
+<area shape="rect" id="Node000012" href="$a01479.html#a50bc3749988d1c3c441044fc07ab44e4" title="Reads and writes from a stream to another." alt="" coords="398,213,530,241"/>
+<area shape="poly" id="edge9_Node000007_Node000012" title=" " alt="" coords="316,224,382,224,382,230,316,230"/>
+<area shape="rect" id="Node000013" href="$a01479.html#a4f9e40da6941cb9407d0da5bc3030517" title="Initialize a dynamic output stream." alt="" coords="371,265,556,293"/>
+<area shape="poly" id="edge10_Node000007_Node000013" title=" " alt="" coords="317,239,392,258,391,264,315,244"/>
+<area shape="rect" id="Node000016" href="$a00254.html#a1b83c9db016b481aa1fa0352f976d50d" title="Reads a chunk of data from file stream checking for terminator." alt="" coords="384,317,543,345"/>
+<area shape="poly" id="edge12_Node000007_Node000016" title=" " alt="" coords="280,240,320,271,372,302,389,309,387,314,370,307,317,275,276,244"/>
+<area shape="rect" id="Node000009" href="$a00588.html#ga87db49044919f1bc84c0ff5e9ab00304" title="Wrapper around iconv(3)." alt="" coords="641,161,725,189"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="539,172,626,172,626,178,539,178"/>
+<area shape="rect" id="Node000014" href="$a01479.html#abaf688c85ea04a2392103d519a55d04e" title="Writes data to a dynamic allocated buffer." alt="" coords="604,257,762,302"/>
+<area shape="poly" id="edge11_Node000013_Node000014" title=" " alt="" coords="557,276,589,276,589,282,557,282"/>
+</map>

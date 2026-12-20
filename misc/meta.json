@@ -1,0 +1,12 @@
+{
+    "id": 14,
+    "prefix": "php85",
+    "extension_list_path": "/var/packages/php85/target/misc/extension_list.json",
+    "default_settings": "/var/packages/php85/target/misc/default_settings.json",
+    "default_ini": "/var/packages/php85/target/misc/php-fpm.ini",
+    "cgi_path": "/var/packages/php85/target/bin/php85-cgi",
+    "fpm_path": "/var/packages/php85/target/sbin/php-fpm",
+    "cli_path": "/var/packages/php85/target/bin/php85",
+    "fpm_syslog_ident": "php85-fpm",
+    "version": 1
+}

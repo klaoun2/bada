@@ -1,0 +1,9 @@
+<map id="dbmoretext" name="dbmoretext">
+<area shape="rect" id="Node000001" title="Send chunk of a text/image value to the server." alt="" coords="5,32,103,60"/>
+<area shape="rect" id="Node000002" href="$a00254.html#ab68dead99a2ebec55895a10cd3db5202" title="Send some data in the writetext request started by tds_writetext_start." alt="" coords="151,5,321,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="102,36,134,31,135,37,103,41"/>
+<area shape="rect" id="Node000003" href="$a00254.html#ac1e460551f1188620ea478238864ac4b" title="Finish sending writetext data." alt="" coords="167,57,305,85"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="103,50,151,57,151,62,103,55"/>
+<area shape="rect" id="Node000004" href="$a00591.html#ga5feb53554e8917a81bbbc332163a61fb" title="Flush packet to server." alt="" coords="369,57,499,85"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="306,68,354,68,354,74,306,74"/>
+</map>

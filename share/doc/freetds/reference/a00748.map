@@ -1,0 +1,5 @@
+<map id="tds_file_stream" name="tds_file_stream">
+<area shape="rect" id="Node000001" title="input stream to read a file" alt="" coords="11,106,134,134"/>
+<area shape="rect" id="Node000002" href="$a01162.html" title="define a stream of data used for input" alt="" coords="5,5,140,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="75,49,75,105,70,105,70,49"/>
+</map>

@@ -1,0 +1,72 @@
+<map id="tds_flush_packet" name="tds_flush_packet">
+<area shape="rect" id="Node000001" title="Flush packet to server." alt="" coords="892,419,1022,446"/>
+<area shape="rect" id="Node000002" href="$a00575.html#gae1f50a6a2c31fda57cb481922b06841e" title="Wait for results of a query from the server." alt="" coords="720,57,793,85"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="952,403,945,340,928,259,913,216,895,174,871,134,842,100,819,85,792,77,794,72,821,80,845,96,875,131,900,171,918,214,933,257,950,340,957,403"/>
+<area shape="rect" id="Node000006" href="$a00254.html#ade7df2db455b61edc83819ad60edb339" title="Tell we finished sending BCP data to server." alt="" coords="701,240,812,268"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="927,410,772,270,776,266,930,406"/>
+<area shape="rect" id="Node000011" href="$a00590.html#gada27f4cfce925240ad33b71b63ca692d" title="Flush query packet." alt="" coords="669,597,844,625"/>
+<area shape="poly" id="edge10_Node000001_Node000011" title=" " alt="" coords="930,459,776,599,772,595,927,455"/>
+<area shape="rect" id="Node000043" href="$a00590.html#gae603aed795a4c5bb26ab159a11256996" title="Submit a prepared query with parameters." alt="" coords="6,775,174,802"/>
+<area shape="poly" id="edge36_Node000001_Node000043" title=" " alt="" coords="951,462,918,566,891,635,856,710,812,786,759,858,696,921,660,948,623,971,566,996,515,1009,467,1011,421,1004,375,988,327,966,221,907,185,882,151,854,102,805,106,801,154,850,188,878,224,902,330,961,377,983,422,999,467,1006,514,1004,564,991,620,966,657,943,692,917,754,854,807,783,851,708,886,633,913,564,946,461"/>
+<area shape="rect" id="Node000051" href="$a00590.html#ga11338742dc30fd0c2711f58eb830316f" title="tds_send_cancel() sends an empty packet (8 byte header only) tds_process_cancel should be called dire..." alt="" coords="692,1031,821,1058"/>
+<area shape="poly" id="edge33_Node000001_Node000051" title=" " alt="" coords="956,463,946,581,925,746,911,830,893,906,871,970,846,1014,822,1032,818,1028,842,1011,866,968,888,905,905,829,920,745,941,581,951,462"/>
+<area shape="rect" id="Node000053" href="$a00254.html#ac1e460551f1188620ea478238864ac4b" title="Finish sending writetext data." alt="" coords="687,109,826,137"/>
+<area shape="poly" id="edge37_Node000001_Node000053" title=" " alt="" coords="940,406,898,325,841,230,803,179,769,139,773,136,807,176,846,227,903,323,945,403"/>
+<area shape="rect" id="Node000003" href="$a00575.html#gaae889abeb145ec41f7361aa8f597fe46" title="send the SQL command to the server and wait for an answer." alt="" coords="481,5,568,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="705,62,568,31,569,26,706,57"/>
+<area shape="rect" id="Node000005" href="$a00575.html#ga548153eb2eae76c48aa9d4b72258dc1c" title="Send text or image data to the server." alt="" coords="476,57,573,85"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="705,74,573,74,573,68,705,68"/>
+<area shape="rect" id="Node000004" href="$a00575.html#ga66ea891910f0a357cc78107d6ab7d962" title="Change current database." alt="" coords="271,5,332,33"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="466,22,332,22,332,16,466,16"/>
+<area shape="rect" id="Node000007" href="$a00578.html#ga7370f1223f13510d6b33e98f2de09fb5" title=" " alt="" coords="470,161,579,189"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="706,236,620,204,578,192,580,187,622,199,708,231"/>
+<area shape="rect" id="Node000009" href="$a00577.html#gaa23f8e5c7f437a94746c90292dd1cb01" title="Commit a set of rows to the table." alt="" coords="481,213,568,241"/>
+<area shape="poly" id="edge8_Node000006_Node000009" title=" " alt="" coords="685,248,569,235,569,230,686,243"/>
+<area shape="rect" id="Node000010" href="$a00577.html#ga8b85f79f53a62ac7a728fe626d609b65" title="Conclude the transfer of data from program variables." alt="" coords="483,265,566,293"/>
+<area shape="poly" id="edge9_Node000006_Node000010" title=" " alt="" coords="686,264,567,277,566,272,686,259"/>
+<area shape="rect" id="Node000008" href="$a00577.html#ga7a184158b27a50f713e9cfae3b746209" title="Write a datafile to a table." alt="" coords="260,161,342,189"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="455,178,343,178,343,172,455,172"/>
+<area shape="rect" id="Node000012" href="$a00590.html#ga2d0a06c1a30dd2470dc7a788de21b080" title="Send RPC as string query." alt="" coords="433,471,616,498"/>
+<area shape="poly" id="edge11_Node000011_Node000012" title=" " alt="" coords="725,590,677,554,620,519,577,501,579,496,623,514,680,549,728,585"/>
+<area shape="rect" id="Node000013" href="$a00590.html#ga5f071b94ad7889690762dc85646c74ab" title="Calls a RPC from server." alt="" coords="241,419,362,446"/>
+<area shape="poly" id="edge30_Node000011_Node000013" title=" " alt="" coords="744,583,727,541,701,493,666,446,644,426,620,410,584,395,546,387,507,385,468,388,395,402,338,421,336,416,394,397,467,383,507,380,547,382,586,390,623,405,648,421,670,442,706,490,732,539,749,581"/>
+<area shape="rect" id="Node000015" href="$a00590.html#ga08877c101704bebe4fa57e0849dc272d" title="Creates a temporary stored procedure in the server and execute it." alt="" coords="436,419,613,446"/>
+<area shape="poly" id="edge13_Node000011_Node000015" title=" " alt="" coords="737,586,689,523,657,490,620,461,595,449,597,444,623,457,660,486,693,519,741,583"/>
+<area shape="rect" id="Node000016" href="$a00590.html#gab25de0567ac096e8f8e88490eeddf562" title="Send a deallocation request to server." alt="" coords="454,825,596,853"/>
+<area shape="poly" id="edge14_Node000011_Node000016" title=" " alt="" coords="746,640,727,678,700,723,665,769,623,809,590,827,587,822,620,805,661,766,695,720,722,676,741,638"/>
+<area shape="rect" id="Node000041" href="$a00590.html#ga7bf3670d3d6dabed469b9eb117298079" title="Send a rollback request." alt="" coords="5,525,175,553"/>
+<area shape="poly" id="edge16_Node000011_Node000041" title=" " alt="" coords="671,597,621,588,378,562,175,547,175,541,379,557,622,583,671,591"/>
+<area shape="rect" id="Node000042" href="$a00590.html#ga7d68588fdd0beeae52197a6d6cef8754" title="Send a commit request." alt="" coords="15,580,165,608"/>
+<area shape="poly" id="edge17_Node000011_Node000042" title=" " alt="" coords="654,611,165,598,166,593,654,606"/>
+<area shape="poly" id="edge18_Node000011_Node000043" title=" " alt="" coords="741,640,693,700,660,730,623,754,566,776,506,792,445,803,384,808,269,810,174,803,175,798,270,805,384,803,444,797,505,787,564,771,620,749,657,726,689,696,736,637"/>
+<area shape="rect" id="Node000044" href="$a00590.html#ga3e7b4793c6f799fbc6c174f673bb5b32" title="Sends a previously prepared dynamic statement to the server." alt="" coords="448,929,601,957"/>
+<area shape="poly" id="edge19_Node000011_Node000044" title=" " alt="" coords="753,641,741,699,717,774,700,814,679,852,653,887,623,919,603,931,600,927,620,914,649,884,674,849,695,811,712,772,736,698,748,640"/>
+<area shape="rect" id="Node000038" href="$a00590.html#gaf0da49585d39e99780a004ee2ca23479" title="Send option commands to server." alt="" coords="5,637,175,665"/>
+<area shape="poly" id="edge20_Node000011_Node000038" title=" " alt="" coords="654,620,175,649,175,643,653,615"/>
+<area shape="rect" id="Node000045" href="$a00590.html#ga74eb08c3a1c85be8ac9db428842c8b9d" title="Creates a temporary stored procedure in the server." alt="" coords="450,317,600,345"/>
+<area shape="poly" id="edge21_Node000011_Node000045" title=" " alt="" coords="745,583,729,536,703,477,667,417,645,390,620,365,590,348,592,343,623,361,649,386,671,414,708,475,734,534,750,582"/>
+<area shape="rect" id="Node000046" href="$a00590.html#ga95e0fccedc459a4404f496eec74a369a" title="Sends a language string to the database server for processing." alt="" coords="428,673,621,701"/>
+<area shape="poly" id="edge22_Node000011_Node000046" title=" " alt="" coords="698,633,570,675,569,670,696,628"/>
+<area shape="rect" id="Node000049" href="$a00590.html#ga7f20f58e43ba5eb916c97c7396395563" title="Send a rollback request." alt="" coords="14,700,166,728"/>
+<area shape="poly" id="edge29_Node000011_Node000049" title=" " alt="" coords="734,638,686,680,655,700,622,715,562,731,500,742,437,748,375,749,260,743,166,731,167,726,260,738,375,744,437,742,499,737,561,726,620,710,653,695,683,676,730,634"/>
+<area shape="rect" id="Node000050" href="$a00590.html#gaf573d8d4d2660c8c27770573fca05ff5" title="Send a unprepare request for a prepared query." alt="" coords="442,877,608,905"/>
+<area shape="poly" id="edge31_Node000011_Node000050" title=" " alt="" coords="751,641,735,690,710,751,673,813,649,842,623,867,602,879,599,875,620,862,646,838,668,810,705,748,730,688,746,639"/>
+<area shape="poly" id="edge12_Node000012_Node000013" title=" " alt="" coords="447,469,361,449,363,444,448,464"/>
+<area shape="rect" id="Node000017" href="$a00592.html#ga69902dffb299d62a799888e0fa3ccd68" title="Attempt to close all deferred closes (dynamics and cursors)." alt="" coords="223,848,380,892"/>
+<area shape="poly" id="edge15_Node000016_Node000017" title=" " alt="" coords="438,854,381,862,380,856,438,848"/>
+<area shape="rect" id="Node000047" href="$a00590.html#ga5a29ae7f99d089dc3cea85ec6ee5f3ab" title="Sends a language string to the database server for processing." alt="" coords="233,673,370,701"/>
+<area shape="poly" id="edge23_Node000046_Node000047" title=" " alt="" coords="413,690,370,690,370,684,413,684"/>
+<area shape="poly" id="edge24_Node000047_Node000041" title=" " alt="" coords="277,663,232,616,204,592,173,571,142,556,144,551,176,566,207,588,235,613,281,659"/>
+<area shape="poly" id="edge25_Node000047_Node000042" title=" " alt="" coords="258,668,174,628,130,611,132,606,176,623,260,664"/>
+<area shape="poly" id="edge26_Node000047_Node000043" title=" " alt="" coords="258,710,122,777,120,772,256,706"/>
+<area shape="poly" id="edge27_Node000047_Node000038" title=" " alt="" coords="217,676,175,668,176,663,218,670"/>
+<area shape="poly" id="edge28_Node000047_Node000049" title=" " alt="" coords="218,700,167,707,166,702,217,695"/>
+<area shape="poly" id="edge32_Node000050_Node000017" title=" " alt="" coords="426,884,380,880,381,875,426,879"/>
+<area shape="rect" id="Node000033" href="$a00575.html#ga5ea23272124fff03b8d87538c1ec3ee5" title="Cancel the current command batch." alt="" coords="485,1031,564,1058"/>
+<area shape="poly" id="edge34_Node000051_Node000033" title=" " alt="" coords="677,1047,565,1047,565,1042,677,1042"/>
+<area shape="rect" id="Node000052" href="$a01485.html#abf18b98efef6ce2dc0b97d658a3a1918" title="Call the client library&#39;s error handler (for library&#45;generated errors only)." alt="" coords="488,1083,561,1110"/>
+<area shape="poly" id="edge35_Node000051_Node000052" title=" " alt="" coords="678,1065,562,1091,561,1086,677,1060"/>
+<area shape="poly" id="edge39_Node000053_Node000005" title=" " alt="" coords="676,108,573,84,574,79,677,103"/>
+<area shape="rect" id="Node000054" href="$a00575.html#ga6f13381522a1fa0b6ce2c15378088cdd" title="Send chunk of a text/image value to the server." alt="" coords="476,109,573,137"/>
+<area shape="poly" id="edge38_Node000053_Node000054" title=" " alt="" coords="672,126,574,126,574,120,672,120"/>
+</map>

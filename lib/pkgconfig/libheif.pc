@@ -1,0 +1,15 @@
+prefix=/spksrc/spk/php85/work-armv7-7.1/install/var/packages/php85/target
+exec_prefix=${prefix}
+libdir=${exec_prefix}/lib
+includedir=${prefix}/include
+
+Name: libheif
+Description: HEIF image codec.
+URL: https://github.com/strukturag/libheif
+Version: 1.20.2
+Requires:
+Requires.private: libde265 dav1d
+Libs: -L${libdir} -lheif
+Libs.private: -lstdc++
+Cflags: -I${includedir}
+Cflags.private: -DLIBHEIF_STATIC_BUILD

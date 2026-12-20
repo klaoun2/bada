@@ -1,0 +1,9 @@
+<map id="dbrpcparam" name="dbrpcparam">
+<area shape="rect" id="Node000001" title="Add a parameter to a remote procedure call." alt="" coords="5,32,105,60"/>
+<area shape="rect" id="Node000002" href="$a00581.html#ga302a4ce6559b81808e3be51615cd1b67" title="Call client&#45;installed error handler." alt="" coords="153,32,229,60"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="105,43,137,43,137,48,105,48"/>
+<area shape="rect" id="Node000003" href="$a00593.html#gac536f0e4d77d3cff5702719362ec1766" title="Returns a C version (NUL terminated string) of dstr." alt="" coords="292,5,396,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="229,37,275,28,276,34,230,42"/>
+<area shape="rect" id="Node000004" href="$a00593.html#ga197c6af67f2e7469d06c2aa055917b1e" title="test if string is empty" alt="" coords="277,57,410,85"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="230,49,262,55,261,60,229,55"/>
+</map>

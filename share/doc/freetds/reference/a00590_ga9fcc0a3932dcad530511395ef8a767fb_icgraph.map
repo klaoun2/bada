@@ -1,0 +1,26 @@
+<map id="tds_put_data" name="tds_put_data">
+<area shape="rect" id="Node000001" title="Write data to wire." alt="" coords="873,130,978,157"/>
+<area shape="rect" id="Node000002" href="$a00590.html#ga4f1f0a4f77bc4ea1440dfdebc19a157c" title="Send parameters to server." alt="" coords="670,103,803,131"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="857,137,803,129,804,124,858,131"/>
+<area shape="rect" id="Node000003" href="$a00590.html#gae603aed795a4c5bb26ab159a11256996" title="Submit a prepared query with parameters." alt="" coords="5,52,174,80"/>
+<area shape="poly" id="edge12_Node000001_Node000003" title=" " alt="" coords="900,120,866,88,824,62,732,32,636,15,539,9,444,10,354,18,272,29,146,54,145,49,271,24,353,12,444,5,539,3,637,10,733,27,826,57,870,84,904,116"/>
+<area shape="rect" id="Node000005" href="$a00590.html#ga95e0fccedc459a4404f496eec74a369a" title="Sends a language string to the database server for processing." alt="" coords="407,52,600,80"/>
+<area shape="poly" id="edge13_Node000001_Node000005" title=" " alt="" coords="888,123,858,107,824,94,767,81,709,73,601,67,601,61,710,67,768,76,825,89,860,102,891,119"/>
+<area shape="rect" id="Node000026" href="$a00590.html#ga5f071b94ad7889690762dc85646c74ab" title="Calls a RPC from server." alt="" coords="444,206,564,233"/>
+<area shape="poly" id="edge14_Node000001_Node000026" title=" " alt="" coords="890,168,860,184,825,197,756,212,686,220,564,224,564,219,685,215,755,207,824,192,857,179,888,163"/>
+<area shape="rect" id="Node000028" href="$a00590.html#ga08877c101704bebe4fa57e0849dc272d" title="Creates a temporary stored procedure in the server and execute it." alt="" coords="648,256,825,284"/>
+<area shape="poly" id="edge9_Node000001_Node000028" title=" " alt="" coords="904,171,870,206,826,240,789,258,787,253,823,236,866,203,901,167"/>
+<area shape="rect" id="Node000029" href="$a00590.html#ga9f6f25dd405f45e75420e6e084bf2d85" title="Send dynamic request on TDS 7+ to be executed." alt="" coords="663,155,810,183"/>
+<area shape="poly" id="edge10_Node000001_Node000029" title=" " alt="" coords="858,155,811,162,810,156,857,150"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="654,119,457,113,339,106,221,94,155,83,156,78,222,89,339,100,457,108,654,114"/>
+<area shape="rect" id="Node000004" href="$a00590.html#ga3e7b4793c6f799fbc6c174f673bb5b32" title="Sends a previously prepared dynamic statement to the server." alt="" coords="428,154,580,181"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="655,137,571,156,570,151,654,132"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="654,102,570,83,571,78,655,97"/>
+<area shape="poly" id="edge7_Node000002_Node000026" title=" " alt="" coords="661,140,650,146,635,158,627,170,617,183,602,195,566,211,563,206,599,191,613,179,622,167,632,154,647,141,659,135"/>
+<area shape="rect" id="Node000006" href="$a00590.html#ga5a29ae7f99d089dc3cea85ec6ee5f3ab" title="Sends a language string to the database server for processing." alt="" coords="222,52,359,80"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="392,69,359,69,359,64,392,64"/>
+<area shape="poly" id="edge6_Node000006_Node000003" title=" " alt="" coords="206,69,174,69,174,64,206,64"/>
+<area shape="rect" id="Node000027" href="$a00576.html#gafa4dfd181be21e49c397f7daaa9cf96c" title="Execute the procedure and free associated memory." alt="" coords="246,206,334,233"/>
+<area shape="poly" id="edge8_Node000026_Node000027" title=" " alt="" coords="428,222,335,222,335,217,428,217"/>
+<area shape="poly" id="edge11_Node000029_Node000004" title=" " alt="" coords="648,171,580,171,580,165,648,166"/>
+</map>

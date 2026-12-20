@@ -1,0 +1,11 @@
+<map id="dbtxptr" name="dbtxptr">
+<area shape="rect" id="Node000001" title="Get text pointer for a column in the current row." alt="" coords="5,32,74,60"/>
+<area shape="rect" id="Node000002" href="$a00581.html#ga45d1c0fba44eafde5e156a70af5d6126" title="Sanity checks for column&#45;oriented functions." alt="" coords="122,32,196,60"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="74,43,106,43,106,48,74,48"/>
+<area shape="rect" id="Node000003" href="$a00581.html#ga302a4ce6559b81808e3be51615cd1b67" title="Call client&#45;installed error handler." alt="" coords="244,32,320,60"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="196,43,228,43,228,48,196,48"/>
+<area shape="rect" id="Node000004" href="$a00593.html#gac536f0e4d77d3cff5702719362ec1766" title="Returns a C version (NUL terminated string) of dstr." alt="" coords="383,5,487,33"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="320,37,367,28,368,34,321,42"/>
+<area shape="rect" id="Node000005" href="$a00593.html#ga197c6af67f2e7469d06c2aa055917b1e" title="test if string is empty" alt="" coords="368,57,502,85"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="321,49,353,55,352,60,320,55"/>
+</map>

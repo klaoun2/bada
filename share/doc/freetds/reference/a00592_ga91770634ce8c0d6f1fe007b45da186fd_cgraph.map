@@ -1,0 +1,14 @@
+<map id="adjust_character_column_size" name="adjust_character_column_size">
+<area shape="rect" id="Node000001" title="Adjust column size according to client&#39;s encoding." alt="" coords="5,32,223,60"/>
+<area shape="rect" id="Node000002" href="$a00592.html#gaacb26868882440aa08de9fb952628eaf" title="Allow for maximum possible size of converted data, while being careful about integer division truncat..." alt="" coords="271,5,455,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="223,31,255,28,255,33,224,37"/>
+<area shape="rect" id="Node000003" href="$a00588.html#ga1639ccaa7e17c07457bcb37f313bc52f" title="Get a iconv info structure, allocate and initialize if needed." alt="" coords="291,57,434,85"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="224,54,276,60,275,65,223,60"/>
+<area shape="rect" id="Node000004" href="$a00588.html#ga3a7a7b4d6ed344127e164dd0b443d790" title="Open iconv descriptors to convert between character sets (both directions)." alt="" coords="503,57,646,85"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="435,68,487,68,487,74,435,74"/>
+<area shape="rect" id="Node000005" href="$a01491.html#a585ebac61354ce540d28f6da2d771b5b" title="Get iconv name given canonic." alt="" coords="694,32,849,60"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="646,59,678,55,679,60,647,65"/>
+<area shape="rect" id="Node000006" href="$a00588.html#ga900b0bce08c6bfc2e7c988f4b5970516" title="Inputs are FreeTDS canonical names, no other." alt="" coords="897,57,1048,85"/>
+<area shape="poly" id="edge6_Node000004_Node000006" title=" " alt="" coords="647,68,881,68,881,74,647,74"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="849,53,881,57,881,62,849,58"/>
+</map>

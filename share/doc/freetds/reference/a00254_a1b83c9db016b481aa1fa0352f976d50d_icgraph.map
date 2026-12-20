@@ -1,0 +1,9 @@
+<map id="tds_file_stream_read" name="tds_file_stream_read">
+<area shape="rect" id="Node000001" title="Reads a chunk of data from file stream checking for terminator." alt="" coords="513,5,672,33"/>
+<area shape="rect" id="Node000002" href="$a00254.html#a86ac92bd8a3c61a413d27150ec9bc202" title="Read a data file, passing the data through iconv()." alt="" coords="353,5,465,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="498,22,466,22,466,16,498,16"/>
+<area shape="rect" id="Node000003" href="$a00578.html#gaf5e43c6f2b4b1da8e998ebaf0287906f" title=" " alt="" coords="162,5,305,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="337,22,305,22,305,16,337,16"/>
+<area shape="rect" id="Node000004" href="$a00578.html#ga7370f1223f13510d6b33e98f2de09fb5" title=" " alt="" coords="5,5,114,33"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="146,22,114,22,114,16,146,16"/>
+</map>

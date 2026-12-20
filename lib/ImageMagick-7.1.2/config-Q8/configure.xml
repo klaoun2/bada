@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE configuremap [
+  <!ELEMENT configuremap (configure)+>
+  <!ATTLIST configuremap xmlns CDATA #FIXED ''>
+  <!ELEMENT configure EMPTY>
+  <!ATTLIST configure xmlns CDATA #FIXED '' name NMTOKEN #REQUIRED
+    value CDATA #REQUIRED>
+]>
+<!--
+  ImageMagick build configuration.
+-->
+<configuremap>
+  <configure name="CC" value="/spksrc/toolchain/syno-armv7-7.1/work/arm-unknown-linux-gnueabi/bin/arm-unknown-linux-gnueabi-gcc"/>
+  <configure name="CFLAGS" value="-I/spksrc/spk/php85/work-armv7-7.1/install/var/packages/php85/target/include/libxml2 -I/spksrc/spk/php85/work-armv7-7.1/install/var/packages/php85/target/include -I/spksrc/spk/php85/work-armv7-7.1/install/var/packages/php85/target/include/webp -I/spksrc/spk/php85/work-armv7-7.1/install/var/packages/php85/target/include -I/spksrc/spk/php85/work-armv7-7.1/install/var/packages/php85/target/include/webp -I/spksrc/spk/php85/work-armv7-7.1/install/var/packages/php85/target/include -I/spksrc/spk/php85/work-armv7-7.1/install/var/packages/php85/target/include/libpng16 -I/spksrc/spk/php85/work-armv7-7.1/install/var/packages/php85/target/include -I/spksrc/spk/php85/work-armv7-7.1/install/var/packages/php85/target/include -I/spksrc/spk/php85/work-armv7-7.1/install/var/packages/php85/target/include -I/spksrc/spk/php85/work-armv7-7.1/install/var/packages/php85/target/include -I/spksrc/spk/php85/work-armv7-7.1/install/var/packages/php85/target/include/freetype2 -I/spksrc/spk/php85/work-armv7-7.1/install/var/packages/php85/target/include -I/spksrc/spk/php85/work-armv7-7.1/install/var/packages/php85/target/include/libpng16 -I/spksrc/spk/php85/work-armv7-7.1/install/var/packages/php85/target/include -Wall -O2 -I/spksrc/toolchain/syno-armv7-7.1/work/arm-unknown-linux-gnueabi/arm-unknown-linux-gnueabi/sysroot/usr/include -I/spksrc/spk/php85/work-armv7-7.1/install/var/packages/php85/target/include -D__ARM_PCS_VFP=1 -O2 -fexceptions -pthread -DMAGICKCORE_HDRI_ENABLE=0 -DMAGICKCORE_QUANTUM_DEPTH=8 -I/spksrc/spk/php85/work-armv7-7.1/install/var/packages/php85/target/include -I/spksrc/spk/php85/work-armv7-7.1/install/var/packages/php85/target/include -DMAGICKCORE_CHANNEL_MASK_DEPTH=32"/>
+  <configure name="CHANNEL_MASK_DEPTH" value="32"/>
+  <configure name="CODER_PATH" value="/var/packages/php85/target/lib/ImageMagick-7.1.2/modules-Q8/coders"/>
+  <configure name="CONFIGURE_PATH" value="/var/packages/php85/target/etc/ImageMagick-7/"/>
+  <configure name="CONFIGURE" value="./configure  '--host=arm-unknown-linux-gnueabi' '--build=i686-pc-linux' '--prefix=/var/packages/php85/target' '--localstatedir=/var/packages/php85/var' '--disable-static' '--with-quantum-depth=8' '--disable-hdri' '--disable-openmp' '--without-modules' '--without-x' '--without-perl' '--without-magick-plus-plus' '--disable-docs' '--without-utilities' '--with-jpeg' '--with-png' '--with-webp' '--with-tiff' '--with-freetype' '--with-zlib' '--with-bzlib' '--with-lzma' '--with-xml' '--with-zstd' '--with-lcms' '--with-heic' '--without-gslib' '--without-rsvg' '--without-djvu' '--without-openexr' '--without-raw' '--without-fontconfig' '--without-jxl' '--without-uhdr' '--without-openjp2' '--without-jbig' '--without-lqr' '--without-fftw' '--without-fpx' '--without-wmf' '--without-raqm' '--without-pango' '--without-dps' '--without-flif' '--without-gvc' '--without-zip' '--without-jemalloc' '--without-tcmalloc' 'build_alias=i686-pc-linux' 'host_alias=arm-unknown-linux-gnueabi' 'CC=/spksrc/toolchain/syno-armv7-7.1/work/arm-unknown-linux-gnueabi/bin/arm-unknown-linux-gnueabi-gcc' 'CFLAGS=-O2 -I/spksrc/toolchain/syno-armv7-7.1/work/arm-unknown-linux-gnueabi/arm-unknown-linux-gnueabi/sysroot/usr/include -I/spksrc/spk/php85/work-armv7-7.1/install/var/packages/php85/target/include -D__ARM_PCS_VFP=1  -O2' 'LDFLAGS=-L/spksrc/toolchain/syno-armv7-7.1/work/arm-unknown-linux-gnueabi/arm-unknown-linux-gnueabi/sysroot/lib -L/spksrc/spk/php85/work-armv7-7.1/install/var/packages/php85/target/lib -Wl,--rpath-link,/spksrc/spk/php85/work-armv7-7.1/install/var/packages/php85/target/lib -Wl,--rpath,/var/packages/php85/target/lib -D__ARM_PCS_VFP=1 ' 'CPPFLAGS=-I/spksrc/toolchain/syno-armv7-7.1/work/arm-unknown-linux-gnueabi/arm-unknown-linux-gnueabi/sysroot/usr/include -I/spksrc/spk/php85/work-armv7-7.1/install/var/packages/php85/target/include -D__ARM_PCS_VFP=1  ' 'CXX=/spksrc/toolchain/syno-armv7-7.1/work/arm-unknown-linux-gnueabi/bin/arm-unknown-linux-gnueabi-g++' 'CXXFLAGS=-O2 -I/spksrc/toolchain/syno-armv7-7.1/work/arm-unknown-linux-gnueabi/arm-unknown-linux-gnueabi/sysroot/usr/include -I/spksrc/spk/php85/work-armv7-7.1/install/var/packages/php85/target/include -D__ARM_PCS_VFP=1  -O2' 'CPP=/spksrc/toolchain/syno-armv7-7.1/work/arm-unknown-linux-gnueabi/bin/arm-unknown-linux-gnueabi-cpp' 'PKG_CONFIG_LIBDIR=/spksrc/spk/php85/work-armv7-7.1/install//var/packages/php85/target/lib/pkgconfig'"/>
+  <configure name="COPYRIGHT" value="Copyright (C) 1999 ImageMagick Studio LLC"/>
+  <configure name="CPPFLAGS" value="-I/var/packages/php85/target/include/ImageMagick-7"/>
+  <configure name="CXXFLAGS" value="-O2 -I/spksrc/toolchain/syno-armv7-7.1/work/arm-unknown-linux-gnueabi/arm-unknown-linux-gnueabi/sysroot/usr/include -I/spksrc/spk/php85/work-armv7-7.1/install/var/packages/php85/target/include -D__ARM_PCS_VFP=1 -O2 -pthread"/>
+  <configure name="CXX" value="/spksrc/toolchain/syno-armv7-7.1/work/arm-unknown-linux-gnueabi/bin/arm-unknown-linux-gnueabi-g++"/>
+  <configure name="DEFS" value="-DHAVE_CONFIG_H"/>
+  <configure name="DELEGATES" value="bzlib freetype heic jng jpeg lcms lzma png tiff webp xml zlib zstd"/>
+  <configure name="DISTCHECK_CONFIG_FLAGS" value="'CC=/spksrc/toolchain/syno-armv7-7.1/work/arm-unknown-linux-gnueabi/bin/arm-unknown-linux-gnueabi-gcc' 'CFLAGS=-O2 -I/spksrc/toolchain/syno-armv7-7.1/work/arm-unknown-linux-gnueabi/arm-unknown-linux-gnueabi/sysroot/usr/include -I/spksrc/spk/php85/work-armv7-7.1/install/var/packages/php85/target/include -D__ARM_PCS_VFP=1  -O2' 'CPPFLAGS=-I/spksrc/toolchain/syno-armv7-7.1/work/arm-unknown-linux-gnueabi/arm-unknown-linux-gnueabi/sysroot/usr/include -I/spksrc/spk/php85/work-armv7-7.1/install/var/packages/php85/target/include -D__ARM_PCS_VFP=1  ' 'CXX=/spksrc/toolchain/syno-armv7-7.1/work/arm-unknown-linux-gnueabi/bin/arm-unknown-linux-gnueabi-g++' 'LDFLAGS=-L/spksrc/toolchain/syno-armv7-7.1/work/arm-unknown-linux-gnueabi/arm-unknown-linux-gnueabi/sysroot/lib -L/spksrc/spk/php85/work-armv7-7.1/install/var/packages/php85/target/lib -Wl,--rpath-link,/spksrc/spk/php85/work-armv7-7.1/install/var/packages/php85/target/lib -Wl,--rpath,/var/packages/php85/target/lib -D__ARM_PCS_VFP=1 '  --disable-deprecated  --with-jemalloc=no  --with-umem=no  --with-zip=no  --with-autotrace=no  --with-dps=no  --with-fftw=no  --with-flif=no  --with-fpx=no  --with-djvu=no  --with-fontconfig=no  --with-raqm=no  --with-gslib=no  --with-gvc=no  --with-openjp2=no  --with-lqr=no  --with-openexr=no  --with-pango=no  --with-libraw=no  --with-rsvg=no  --with-uhdr=no  --with-wmf=no  --with-perl=no "/>
+  <configure name="DOCUMENTATION_PATH" value="/var/packages/php85/target/share/doc/ImageMagick-7"/>
+  <configure name="EXEC-PREFIX" value="/var/packages/php85/target"/>
+  <configure name="EXECUTABLE_PATH" value="/var/packages/php85/target/bin"/>
+  <configure name="FEATURES" value="Channel-masks(32-bit) Cipher DPC"/>
+  <configure name="FILTER_PATH" value="/var/packages/php85/target/lib/ImageMagick-7.1.2/modules-Q8/filters"/>
+  <configure name="GIT_REVISION" value="c5d4ca8a0:20261014" />
+  <configure name="HOST" value="arm-unknown-linux-gnueabi"/>
+  <configure name="INCLUDE_PATH" value="/var/packages/php85/target/include/ImageMagick-7"/>
+  <configure name="LDFLAGS" value="-L/var/packages/php85/target/lib -L/spksrc/toolchain/syno-armv7-7.1/work/arm-unknown-linux-gnueabi/arm-unknown-linux-gnueabi/sysroot/lib -L/spksrc/spk/php85/work-armv7-7.1/install/var/packages/php85/target/lib -Wl,--rpath-link,/spksrc/spk/php85/work-armv7-7.1/install/var/packages/php85/target/lib -Wl,--rpath,/var/packages/php85/target/lib -D__ARM_PCS_VFP=1"/>
+  <configure name="LIBRARY_ABSOLUTE_PATH" value="/var/packages/php85/target/lib/ImageMagick-7.1.2"/>
+  <configure name="LIBS" value="  -L/spksrc/spk/php85/work-armv7-7.1/install/var/packages/php85/target/lib -llcms2   -L/spksrc/spk/php85/work-armv7-7.1/install/var/packages/php85/target/lib -ltiff  -L/spksrc/spk/php85/work-armv7-7.1/install/var/packages/php85/target/lib -lfreetype   -L/spksrc/spk/php85/work-armv7-7.1/install/var/packages/php85/target/lib -ljpeg     -L/spksrc/spk/php85/work-armv7-7.1/install/var/packages/php85/target/lib -lpng16        -L/spksrc/spk/php85/work-armv7-7.1/install/var/packages/php85/target/lib -lheif  -L/spksrc/spk/php85/work-armv7-7.1/install/var/packages/php85/target/lib -lwebpmux -lwebpdemux  -L/spksrc/spk/php85/work-armv7-7.1/install/var/packages/php85/target/lib -lwebp        -L/spksrc/spk/php85/work-armv7-7.1/install/var/packages/php85/target/lib -llzma  -lbz2      -L/spksrc/spk/php85/work-armv7-7.1/install/var/packages/php85/target/lib -lxml2   -L/spksrc/spk/php85/work-armv7-7.1/install/var/packages/php85/target/lib -lz      -lm    -lpthread    "/>
+  <configure name="LIB_VERSION_NUMBER" value="7,1,2,34"/>
+  <configure name="LIB_VERSION" value="0x712"/>
+  <configure name="NAME" value="ImageMagick"/>
+  <configure name="PCFLAGS" value="-DMAGICKCORE_HDRI_ENABLE=0 -DMAGICKCORE_QUANTUM_DEPTH=8 -DMAGICKCORE_CHANNEL_MASK_DEPTH=32"/>
+  <configure name="PREFIX" value="/var/packages/php85/target"/>
+  <configure name="QuantumDepth" value="8"/>
+  <configure name="RELEASE_DATE" value="2026-10-14"/>
+  <configure name="SECURITY_POLICY" value="open"/>
+  <configure name="SHAREARCH_PATH" value="/var/packages/php85/target/lib/ImageMagick-7.1.2/config-Q8"/>
+  <configure name="SHARE_PATH" value="/var/packages/php85/target/share/ImageMagick-7"/>
+  <configure name="TARGET_CPU" value="arm"/>
+  <configure name="TARGET_OS" value="linux-gnueabi"/>
+  <configure name="TARGET_VENDOR" value="unknown"/>
+  <configure name="VERSION" value="7.1.2"/>
+  <configure name="WEBSITE" value="https://imagemagick.org"/>
+</configuremap>

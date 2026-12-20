@@ -1,0 +1,12 @@
+<map id="DBPROC_ROWBUF" name="DBPROC_ROWBUF">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,374,148,402"/>
+<area shape="rect" id="Node000002" href="$a00646.html" title=" " alt="" coords="11,274,142,301"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="79,317,79,374,74,374,74,317"/>
+<area shape="rect" id="Node000003" href="$a01258.html" title="Hold information for any results." alt="" coords="102,106,219,134"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="96,143,80,159,69,188,66,220,70,249,75,273,70,274,64,250,61,220,64,187,76,156,93,140"/>
+<area shape="rect" id="Node000012" href="$a01310.html" title="Information for a server connection." alt="" coords="209,274,299,301"/>
+<area shape="poly" id="edge5_Node000012_Node000003" title=" " alt="" coords="154,149,146,199,149,225,159,248,181,267,209,278,207,283,178,272,155,251,144,226,141,199,148,148"/>
+<area shape="rect" id="Node000004" href="$a01250.html" title="Metadata about columns in regular and compute rows." alt="" coords="112,5,209,33"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="163,49,163,105,158,105,158,49"/>
+<area shape="poly" id="edge4_Node000003_Node000012" title=" " alt="" coords="264,258,271,235,276,209,275,183,265,159,245,141,218,130,221,125,247,137,269,156,280,182,281,209,277,236,269,260"/>
+</map>

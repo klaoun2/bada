@@ -1,0 +1,7 @@
+<map id="tds4_send_emulated_rpc" name="tds4_send_emulated_rpc">
+<area shape="rect" id="Node000001" title="Send RPC as string query." alt="" coords="310,5,493,33"/>
+<area shape="rect" id="Node000002" href="$a00590.html#ga5f071b94ad7889690762dc85646c74ab" title="Calls a RPC from server." alt="" coords="142,5,262,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="295,22,262,22,262,16,295,16"/>
+<area shape="rect" id="Node000003" href="$a00576.html#gafa4dfd181be21e49c397f7daaa9cf96c" title="Execute the procedure and free associated memory." alt="" coords="5,5,94,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="126,22,94,22,94,16,126,16"/>
+</map>

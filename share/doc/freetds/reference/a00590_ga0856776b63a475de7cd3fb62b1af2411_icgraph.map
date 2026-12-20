@@ -1,0 +1,15 @@
+<map id="tds_skip_quoted" name="tds_skip_quoted">
+<area shape="rect" id="Node000001" title="Skip quoting string (like &#39;sfsf&#39;, &quot;dflkdj&quot; or [dfkjd])." alt="" coords="691,81,819,109"/>
+<area shape="rect" id="Node000002" href="$a00590.html#ga8f3b00c34af2484eccb169e60a37dc36" title="Get position of next placeholder." alt="" coords="483,81,643,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="676,98,644,98,644,92,676,92"/>
+<area shape="rect" id="Node000003" href="$a00590.html#ga8853354723094c8efcd87fabf675c64f" title="Substitute ?" alt="" coords="275,5,420,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="506,78,389,36,390,31,508,73"/>
+<area shape="rect" id="Node000004" href="$a00590.html#ga95e0fccedc459a4404f496eec74a369a" title="Sends a language string to the database server for processing." alt="" coords="12,44,206,72"/>
+<area shape="poly" id="edge7_Node000002_Node000004" title=" " alt="" coords="468,90,206,68,207,63,468,85"/>
+<area shape="rect" id="Node000026" href="$a00590.html#gaaa7b4d37bf796019e72f25c6e7fe7bea" title="Count the number of placeholders (&#39;?" alt="" coords="261,107,435,134"/>
+<area shape="poly" id="edge4_Node000002_Node000026" title=" " alt="" coords="468,109,436,113,435,108,467,104"/>
+<area shape="rect" id="Node000027" href="$a00590.html#ga02c6ce3ff96369603a6ee4efee64caae" title="Emulate prepared execute traslating to a normal language." alt="" coords="5,120,213,148"/>
+<area shape="poly" id="edge6_Node000002_Node000027" title=" " alt="" coords="522,119,481,136,436,148,376,156,315,158,203,151,203,146,315,153,375,151,434,143,479,131,520,114"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="260,36,199,46,198,41,260,31"/>
+<area shape="poly" id="edge5_Node000026_Node000027" title=" " alt="" coords="245,129,213,131,213,125,245,124"/>
+</map>

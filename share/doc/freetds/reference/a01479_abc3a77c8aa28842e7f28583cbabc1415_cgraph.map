@@ -1,0 +1,12 @@
+<map id="tds_datain_stream_init" name="tds_datain_stream_init">
+<area shape="rect" id="Node000001" title="Initialize a data input stream." alt="" coords="5,5,176,33"/>
+<area shape="rect" id="Node000002" href="$a01479.html#a04b537d889f7d4c9b9701eb81baf7efd" title="Reads data from network for input stream." alt="" coords="224,5,402,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="176,16,208,16,208,22,176,22"/>
+<area shape="rect" id="Node000003" href="$a00591.html#gae777dd57e8d1bb40349d7d7d8434fddf" title="Get N bytes from the buffer and return them in the already allocated space &#160;&#160;given to us." alt="" coords="450,5,534,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="402,16,434,16,434,22,402,22"/>
+<area shape="rect" id="Node000004" href="$a00591.html#ga3e3f76009fce5ceedb2f42bb2c9aed2e" title="Close current socket." alt="" coords="758,5,889,33"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="534,16,742,16,742,22,534,22"/>
+<area shape="rect" id="Node000005" href="$a00591.html#ga410619783bdf2bb60b0f27a5578e0e07" title="Read in one &#39;packet&#39; from the server." alt="" coords="582,31,710,58"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="535,23,567,29,566,34,534,29"/>
+<area shape="poly" id="edge5_Node000005_Node000004" title=" " alt="" coords="710,33,742,28,743,33,710,38"/>
+</map>

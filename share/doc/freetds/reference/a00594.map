@@ -1,0 +1,12 @@
+<map id="LibTDS API" name="LibTDS API">
+<area shape="rect" id="Node000002" href="$a00585.html" title="Functions for handling authentication." alt="" coords="179,5,295,33"/>
+<area shape="rect" id="Node000003" href="$a00586.html" title="Handle reading of configuration." alt="" coords="182,57,292,85"/>
+<area shape="rect" id="Node000005" href="$a00588.html" title="Convert between different charsets." alt="" coords="164,109,310,137"/>
+<area shape="rect" id="Node000004" href="$a00587.html" title="Conversions between datatypes." alt="" coords="190,161,284,189"/>
+<area shape="rect" id="Node000010" href="$a00593.html" title="Handle dynamic string." alt="" coords="145,213,329,241"/>
+<area shape="rect" id="Node000001" title="Callable functions in libtds." alt="" coords="5,213,97,241"/>
+<area shape="rect" id="Node000006" href="$a00589.html" title="Allocate or free resources." alt="" coords="165,265,308,293"/>
+<area shape="rect" id="Node000008" href="$a00591.html" title="Functions for reading or writing from network." alt="" coords="167,317,307,345"/>
+<area shape="rect" id="Node000007" href="$a00590.html" title="Function to handle query." alt="" coords="207,369,267,397"/>
+<area shape="rect" id="Node000009" href="$a00592.html" title="Handle tokens in packets." alt="" coords="165,421,308,449"/>
+</map>

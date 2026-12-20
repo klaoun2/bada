@@ -1,0 +1,19 @@
+<map id="tds_quote" name="tds_quote">
+<area shape="rect" id="Node000001" title="Quote a string properly." alt="" coords="674,109,760,137"/>
+<area shape="rect" id="Node000002" href="$a00590.html#ga8d8f2f1c91635ee95f30722208ae3043" title="Quote an id." alt="" coords="508,57,613,85"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="659,107,604,88,605,83,660,102"/>
+<area shape="rect" id="Node000040" href="$a00590.html#ga691e8752f4f84ed51b7f4d1447cb3d25" title="Quote an id for a RPC call." alt="" coords="495,109,626,137"/>
+<area shape="poly" id="edge7_Node000001_Node000040" title=" " alt="" coords="658,126,626,126,626,120,658,120"/>
+<area shape="rect" id="Node000041" href="$a00590.html#ga4ae2c7b503de8492cb82230cd19f1853" title="Quote a string." alt="" coords="496,161,625,189"/>
+<area shape="poly" id="edge8_Node000001_Node000041" title=" " alt="" coords="660,145,605,163,604,158,659,140"/>
+<area shape="rect" id="Node000003" href="$a00575.html#ga66ea891910f0a357cc78107d6ab7d962" title="Change current database." alt="" coords="315,5,375,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="493,58,375,29,376,24,494,53"/>
+<area shape="rect" id="Node000004" href="$a00592.html#ga7482b5730d880fcedbe9fcd609a550ce" title="Reads table names for TDS 7.1+." alt="" coords="253,57,437,85"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="493,74,438,74,438,68,493,68"/>
+<area shape="rect" id="Node000038" href="$a00254.html#a3118c7232bc9c3e47f8ba872bb39e967" title="Help to build query to be sent to server." alt="" coords="243,109,447,137"/>
+<area shape="poly" id="edge5_Node000002_Node000038" title=" " alt="" coords="494,90,406,111,405,106,493,85"/>
+<area shape="rect" id="Node000005" href="$a00592.html#gaeec59bca9bd0c5388e245f0d19d9c81a" title="Process list of table from network." alt="" coords="18,57,182,85"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="237,74,182,74,182,68,237,68"/>
+<area shape="rect" id="Node000039" href="$a00254.html#ab4d7e5309152f54613d52c8469a07fd8" title="Prepare the query to be sent to server to request BCP information." alt="" coords="5,109,195,137"/>
+<area shape="poly" id="edge6_Node000038_Node000039" title=" " alt="" coords="227,126,195,126,195,120,227,120"/>
+</map>

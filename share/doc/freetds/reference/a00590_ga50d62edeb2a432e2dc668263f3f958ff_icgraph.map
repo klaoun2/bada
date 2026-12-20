@@ -1,0 +1,33 @@
+<map id="tds_get_column_declaration" name="tds_get_column_declaration">
+<area shape="rect" id="Node000001" title="Return declaration for column (like &quot;varchar(20)&quot;)." alt="" coords="929,109,1133,137"/>
+<area shape="rect" id="Node000002" href="$a00575.html#ga9804fc70ae6ed35c92cd75d410dad570" title="describe table column attributes with a single call (Freetds&#45;only API function modelled on dbcolinfo)" alt="" coords="721,5,836,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="992,104,940,75,880,48,835,34,837,29,882,43,942,71,994,99"/>
+<area shape="rect" id="Node000003" href="$a00590.html#ga2d0a06c1a30dd2470dc7a788de21b080" title="Send RPC as string query." alt="" coords="687,57,870,85"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="944,108,849,88,850,83,946,103"/>
+<area shape="rect" id="Node000006" href="$a00254.html#a3118c7232bc9c3e47f8ba872bb39e967" title="Help to build query to be sent to server." alt="" coords="676,109,881,137"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="913,126,881,126,881,120,913,120"/>
+<area shape="rect" id="Node000012" href="$a00590.html#ga6513afd79629f7a928e1d3da9f56dee1" title="Write string with parameters definition, useful for TDS7+." alt="" coords="695,161,862,206"/>
+<area shape="poly" id="edge8_Node000001_Node000012" title=" " alt="" coords="956,144,863,166,862,161,954,139"/>
+<area shape="rect" id="Node000031" href="$a00590.html#ga24345856c16b15aa3e84459c2f551320" title="Write string with parameters definition, useful for TDS7+." alt="" coords="695,230,862,275"/>
+<area shape="poly" id="edge12_Node000001_Node000031" title=" " alt="" coords="999,149,946,184,882,220,854,232,852,227,879,215,943,180,996,144"/>
+<area shape="rect" id="Node000004" href="$a00590.html#ga5f071b94ad7889690762dc85646c74ab" title="Calls a RPC from server." alt="" coords="472,57,592,85"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="671,74,592,74,592,68,671,68"/>
+<area shape="rect" id="Node000005" href="$a00576.html#gafa4dfd181be21e49c397f7daaa9cf96c" title="Execute the procedure and free associated memory." alt="" coords="260,57,348,85"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="456,74,349,74,349,68,456,68"/>
+<area shape="rect" id="Node000007" href="$a00254.html#ab4d7e5309152f54613d52c8469a07fd8" title="Prepare the query to be sent to server to request BCP information." alt="" coords="437,109,626,137"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="660,126,627,126,627,120,660,120"/>
+<area shape="rect" id="Node000008" href="$a00254.html#a5eec23828b0610c58de248c4edb53879" title="Start bulk copy to server." alt="" coords="222,109,387,137"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="421,126,387,126,387,120,421,120"/>
+<area shape="rect" id="Node000013" href="$a00590.html#ga95e0fccedc459a4404f496eec74a369a" title="Sends a language string to the database server for processing." alt="" coords="435,169,628,197"/>
+<area shape="poly" id="edge9_Node000012_Node000013" title=" " alt="" coords="680,186,629,186,629,180,680,180"/>
+<area shape="rect" id="Node000014" href="$a00590.html#ga5a29ae7f99d089dc3cea85ec6ee5f3ab" title="Sends a language string to the database server for processing." alt="" coords="236,169,373,197"/>
+<area shape="poly" id="edge10_Node000013_Node000014" title=" " alt="" coords="419,186,373,186,373,180,419,180"/>
+<area shape="rect" id="Node000023" href="$a00590.html#gae603aed795a4c5bb26ab159a11256996" title="Submit a prepared query with parameters." alt="" coords="5,195,174,222"/>
+<area shape="poly" id="edge11_Node000014_Node000023" title=" " alt="" coords="221,196,175,201,174,196,220,190"/>
+<area shape="poly" id="edge16_Node000031_Node000013" title=" " alt="" coords="681,228,583,200,585,195,682,223"/>
+<area shape="poly" id="edge14_Node000031_Node000023" title=" " alt="" coords="679,249,174,216,174,211,680,244"/>
+<area shape="rect" id="Node000032" href="$a00590.html#ga08877c101704bebe4fa57e0849dc272d" title="Creates a temporary stored procedure in the server and execute it." alt="" coords="444,271,620,298"/>
+<area shape="poly" id="edge13_Node000031_Node000032" title=" " alt="" coords="680,268,621,276,620,270,680,263"/>
+<area shape="rect" id="Node000033" href="$a00590.html#ga74eb08c3a1c85be8ac9db428842c8b9d" title="Creates a temporary stored procedure in the server." alt="" coords="456,323,607,350"/>
+<area shape="poly" id="edge15_Node000031_Node000033" title=" " alt="" coords="708,283,629,312,589,325,587,319,627,307,706,278"/>
+</map>

@@ -1,0 +1,35 @@
+<map id="tds_process_info" name="tds_process_info">
+<area shape="rect" id="Node000001" title="tds_process_info() is called for INFO, ERR, or EED tokens and is responsible for calling the CLI&#39;s me..." alt="" coords="855,208,985,236"/>
+<area shape="rect" id="Node000002" href="$a00592.html#ga39453d084f3f780ac4602d4abf2839f7" title="tds_process_default_tokens() is a catch all function that is called to process tokens not known to ot..." alt="" coords="655,200,807,244"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="839,233,807,233,807,228,839,228"/>
+<area shape="rect" id="Node000004" href="$a00592.html#gabfc9de1d1fe718818caf63a4be4035a6" title="process all streams." alt="" coords="440,264,588,292"/>
+<area shape="poly" id="edge18_Node000001_Node000004" title=" " alt="" coords="866,244,807,259,692,274,588,280,588,274,692,269,806,254,865,238"/>
+<area shape="poly" id="edge2_Node000002_Node000001" title=" " alt="" coords="822,210,854,211,854,216,822,216"/>
+<area shape="rect" id="Node000003" href="$a00592.html#ga93945b42d45ee28ae1296b35a1c1e9bb" title="tds_process_login_tokens() is called after sending the login packet to the server." alt="" coords="420,208,607,236"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="640,224,608,224,608,219,640,219"/>
+<area shape="poly" id="edge4_Node000002_Node000004" title=" " alt="" coords="641,248,571,266,570,261,640,242"/>
+<area shape="rect" id="Node000005" href="$a00578.html#gae67546338cb9542a4902aa914f57f314" title=" " alt="" coords="239,5,356,33"/>
+<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="428,258,418,249,400,223,392,197,391,172,393,147,395,122,394,97,387,73,370,48,355,36,358,31,374,44,392,70,399,96,400,122,398,147,396,172,398,196,405,221,422,245,431,254"/>
+<area shape="rect" id="Node000007" href="$a00575.html#ga559e24ba70d0d96c3469eb6ab8f74e05" title="Cancel the query currently being retrieved, discarding all pending rows." alt="" coords="249,57,346,85"/>
+<area shape="poly" id="edge6_Node000004_Node000007" title=" " alt="" coords="429,258,418,249,404,230,396,211,393,173,390,136,384,118,370,100,345,84,348,79,374,96,388,115,396,135,398,173,401,209,408,227,422,245,433,254"/>
+<area shape="rect" id="Node000009" href="$a00576.html#gaff09873008411a0573f6d1a9e6c7cf4b" title="Get count of output parameters filled by a stored procedure." alt="" coords="252,109,343,137"/>
+<area shape="poly" id="edge7_Node000004_Node000009" title=" " alt="" coords="432,259,418,249,400,224,393,199,387,175,370,152,342,136,345,131,374,148,392,173,398,198,405,222,422,245,435,254"/>
+<area shape="rect" id="Node000013" href="$a00575.html#gadd5685565c8c6c86079e17b8a73b324c" title="Fetch part of a text or image value from the server." alt="" coords="251,161,344,189"/>
+<area shape="poly" id="edge8_Node000004_Node000013" title=" " alt="" coords="441,261,419,249,404,238,394,226,385,215,371,204,343,191,345,186,373,200,388,211,398,223,407,234,421,245,443,256"/>
+<area shape="rect" id="Node000014" href="$a00575.html#gae1f50a6a2c31fda57cb481922b06841e" title="Wait for results of a query from the server." alt="" coords="261,213,334,241"/>
+<area shape="poly" id="edge9_Node000004_Node000014" title=" " alt="" coords="436,263,333,238,335,233,438,257"/>
+<area shape="rect" id="Node000016" href="$a00575.html#ga548153eb2eae76c48aa9d4b72258dc1c" title="Send text or image data to the server." alt="" coords="42,239,138,266"/>
+<area shape="poly" id="edge12_Node000004_Node000016" title=" " alt="" coords="424,275,138,258,139,253,424,270"/>
+<area shape="rect" id="Node000017" href="$a00575.html#gac980139b9cea03cf93e373d425991481" title="Transmit the command buffer to the server." alt="" coords="254,315,341,342"/>
+<area shape="poly" id="edge11_Node000004_Node000017" title=" " alt="" coords="437,298,342,321,341,316,436,293"/>
+<area shape="rect" id="Node000018" href="$a00254.html#ac6610c72bd31bad5378f760fa9b12d66" title="Initialize BCP information." alt="" coords="248,367,347,394"/>
+<area shape="poly" id="edge13_Node000004_Node000018" title=" " alt="" coords="477,302,373,356,343,369,341,364,371,351,474,297"/>
+<area shape="rect" id="Node000020" href="$a00592.html#gaf233e79967f82f4e0dd4d11524917a34" title=" " alt="" coords="224,419,371,446"/>
+<area shape="poly" id="edge14_Node000004_Node000020" title=" " alt="" coords="492,305,441,357,408,384,373,408,348,420,346,416,371,404,405,380,437,353,488,302"/>
+<area shape="rect" id="Node000022" href="$a00592.html#gaeeb1562044786ea17bea361ed83e6946" title="Process results for simple query as &quot;SET TEXTSIZE&quot; or &quot;USE dbname&quot; If the statement returns results,..." alt="" coords="223,470,372,515"/>
+<area shape="poly" id="edge15_Node000004_Node000022" title=" " alt="" coords="499,307,448,381,413,423,374,460,356,472,353,467,370,456,410,419,444,378,494,304"/>
+<area shape="rect" id="Node000032" href="$a00590.html#gaf0da49585d39e99780a004ee2ca23479" title="Send option commands to server." alt="" coords="5,508,175,536"/>
+<area shape="poly" id="edge17_Node000004_Node000032" title=" " alt="" coords="509,308,494,358,467,421,449,452,428,482,403,508,373,529,344,543,313,552,249,556,188,550,136,539,137,534,188,545,249,551,312,546,342,538,371,525,399,504,424,478,445,449,463,418,489,357,504,306"/>
+<area shape="poly" id="edge10_Node000014_Node000016" title=" " alt="" coords="246,236,139,249,138,244,245,231"/>
+<area shape="poly" id="edge16_Node000022_Node000032" title=" " alt="" coords="208,508,176,512,175,507,207,503"/>
+</map>

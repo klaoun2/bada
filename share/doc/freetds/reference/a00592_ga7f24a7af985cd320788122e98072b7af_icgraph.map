@@ -1,0 +1,15 @@
+<map id="tds_token_name" name="tds_token_name">
+<area shape="rect" id="Node000001" title="Returns string representation for a given token type." alt="" coords="636,107,765,134"/>
+<area shape="rect" id="Node000002" href="$a00592.html#ga39453d084f3f780ac4602d4abf2839f7" title="tds_process_default_tokens() is a catch all function that is called to process tokens not known to ot..." alt="" coords="437,38,588,83"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="640,104,584,86,586,81,641,99"/>
+<area shape="rect" id="Node000004" href="$a00592.html#gabfc9de1d1fe718818caf63a4be4035a6" title="process all streams." alt="" coords="5,56,154,84"/>
+<area shape="poly" id="edge8_Node000001_Node000004" title=" " alt="" coords="629,141,542,157,434,169,376,170,317,168,258,161,201,148,170,136,140,120,95,86,99,82,143,115,172,131,202,143,259,156,317,163,376,165,434,163,541,152,628,136"/>
+<area shape="rect" id="Node000034" href="$a00592.html#ga93945b42d45ee28ae1296b35a1c1e9bb" title="tds_process_login_tokens() is called after sending the login packet to the server." alt="" coords="202,107,389,134"/>
+<area shape="poly" id="edge7_Node000001_Node000034" title=" " alt="" coords="620,123,390,123,390,118,620,118"/>
+<area shape="rect" id="Node000003" href="$a00592.html#ga65a2316369529731732f200c190d05d6" title="tds_process_info() is called for INFO, ERR, or EED tokens and is responsible for calling the CLI&#39;s me..." alt="" coords="230,5,360,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="422,55,334,36,335,31,423,50"/>
+<area shape="poly" id="edge6_Node000002_Node000004" title=" " alt="" coords="422,65,154,71,154,66,421,60"/>
+<area shape="poly" id="edge5_Node000002_Node000034" title=" " alt="" coords="423,88,349,109,347,104,421,83"/>
+<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="376,23,437,35,436,40,375,28"/>
+<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="219,40,142,58,141,53,218,35"/>
+</map>

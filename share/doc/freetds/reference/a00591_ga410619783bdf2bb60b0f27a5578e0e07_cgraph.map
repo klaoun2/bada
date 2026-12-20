@@ -1,0 +1,5 @@
+<map id="tds_read_packet" name="tds_read_packet">
+<area shape="rect" id="Node000001" title="Read in one &#39;packet&#39; from the server." alt="" coords="5,5,133,33"/>
+<area shape="rect" id="Node000002" href="$a00591.html#ga3e3f76009fce5ceedb2f42bb2c9aed2e" title="Close current socket." alt="" coords="181,5,312,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="133,16,165,16,165,22,133,22"/>
+</map>

@@ -1,0 +1,11 @@
+<map id="dbprcollen" name="dbprcollen">
+<area shape="rect" id="Node000001" title="Get size of a result column needed to print column." alt="" coords="5,32,95,60"/>
+<area shape="rect" id="Node000002" href="$a00581.html#ga45d1c0fba44eafde5e156a70af5d6126" title="Sanity checks for column&#45;oriented functions." alt="" coords="143,32,217,60"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="95,43,127,43,127,48,95,48"/>
+<area shape="rect" id="Node000003" href="$a00581.html#ga302a4ce6559b81808e3be51615cd1b67" title="Call client&#45;installed error handler." alt="" coords="265,32,341,60"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="217,43,249,43,249,48,217,48"/>
+<area shape="rect" id="Node000004" href="$a00593.html#gac536f0e4d77d3cff5702719362ec1766" title="Returns a C version (NUL terminated string) of dstr." alt="" coords="404,5,508,33"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="341,37,388,28,389,34,342,42"/>
+<area shape="rect" id="Node000005" href="$a00593.html#ga197c6af67f2e7469d06c2aa055917b1e" title="test if string is empty" alt="" coords="389,57,523,85"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="342,49,374,55,373,60,341,55"/>
+</map>

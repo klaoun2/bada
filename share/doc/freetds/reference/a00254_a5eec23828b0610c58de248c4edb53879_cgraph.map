@@ -1,0 +1,36 @@
+<map id="tds_bcp_start_copy_in" name="tds_bcp_start_copy_in">
+<area shape="rect" id="Node000001" title="Start bulk copy to server." alt="" coords="5,214,171,242"/>
+<area shape="rect" id="Node000002" href="$a00254.html#a8208eef2a3974ae1f0cf3c8c8ab011ce" title="Start sending BCP data to server." alt="" coords="259,120,368,148"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="123,211,262,152,265,157,125,216"/>
+<area shape="rect" id="Node000123" href="$a00254.html#ab4d7e5309152f54613d52c8469a07fd8" title="Prepare the query to be sent to server to request BCP information." alt="" coords="219,239,408,267"/>
+<area shape="poly" id="edge12_Node000001_Node000123" title=" " alt="" coords="171,234,203,238,203,243,171,240"/>
+<area shape="rect" id="Node000003" href="$a00254.html#a4daaa551e54dbd978650e2eef89e09ff" title="Send BCP metadata to server." alt="" coords="456,156,662,184"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="368,140,446,151,445,156,368,145"/>
+<area shape="rect" id="Node000010" href="$a00592.html#gaeeb1562044786ea17bea361ed83e6946" title="Process results for simple query as &quot;SET TEXTSIZE&quot; or &quot;USE dbname&quot; If the statement returns results,..." alt="" coords="484,5,634,50"/>
+<area shape="poly" id="edge6_Node000002_Node000010" title=" " alt="" coords="346,118,490,54,493,59,349,122"/>
+<area shape="rect" id="Node000103" href="$a00590.html#ga5a29ae7f99d089dc3cea85ec6ee5f3ab" title="Sends a language string to the database server for processing." alt="" coords="490,84,628,112"/>
+<area shape="poly" id="edge8_Node000002_Node000103" title=" " alt="" coords="368,124,475,108,476,113,368,129"/>
+<area shape="rect" id="Node000004" href="$a00590.html#gad5b76c688898b86984d09628f030d01c" title="Convert a string in an allocated buffer." alt="" coords="963,86,1104,114"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="657,153,947,110,948,115,657,158"/>
+<area shape="rect" id="Node000008" href="$a00593.html#gac536f0e4d77d3cff5702719362ec1766" title="Returns a C version (NUL terminated string) of dstr." alt="" coords="760,214,865,242"/>
+<area shape="poly" id="edge4_Node000003_Node000008" title=" " alt="" coords="624,182,745,210,744,215,623,187"/>
+<area shape="rect" id="Node000009" href="$a00593.html#ga396f139e4f886ac1b224a735138e73dd" title="Returns the length of the string in bytes." alt="" coords="762,162,863,190"/>
+<area shape="poly" id="edge5_Node000003_Node000009" title=" " alt="" coords="663,170,747,172,747,177,663,175"/>
+<area shape="rect" id="Node000011" href="$a00592.html#gabfc9de1d1fe718818caf63a4be4035a6" title="process all streams." alt="" coords="738,8,887,36"/>
+<area shape="poly" id="edge7_Node000010_Node000011" title=" " alt="" coords="634,23,723,22,723,27,634,29"/>
+<area shape="rect" id="Node000104" href="$a00590.html#ga95e0fccedc459a4404f496eec74a369a" title="Sends a language string to the database server for processing." alt="" coords="716,60,909,88"/>
+<area shape="poly" id="edge9_Node000103_Node000104" title=" " alt="" coords="628,89,700,82,701,88,629,94"/>
+<area shape="poly" id="edge10_Node000104_Node000004" title=" " alt="" coords="910,83,948,87,947,93,909,88"/>
+<area shape="rect" id="Node000042" href="$a00593.html#ga197c6af67f2e7469d06c2aa055917b1e" title="test if string is empty" alt="" coords="967,240,1100,268"/>
+<area shape="poly" id="edge11_Node000104_Node000042" title=" " alt="" coords="836,87,916,148,1007,228,1004,232,913,152,832,91"/>
+<area shape="poly" id="edge18_Node000123_Node000008" title=" " alt="" coords="409,246,745,228,745,234,409,251"/>
+<area shape="poly" id="edge19_Node000123_Node000042" title=" " alt="" coords="342,265,438,308,506,333,582,356,663,372,748,380,833,375,874,367,914,355,943,340,969,320,1010,279,1014,282,972,324,945,344,916,359,875,372,833,380,748,385,663,378,580,361,504,338,436,313,340,270"/>
+<area shape="rect" id="Node000124" href="$a00254.html#a3118c7232bc9c3e47f8ba872bb39e967" title="Help to build query to be sent to server." alt="" coords="457,264,661,292"/>
+<area shape="poly" id="edge13_Node000123_Node000124" title=" " alt="" coords="409,260,442,264,441,269,408,265"/>
+<area shape="poly" id="edge14_Node000124_Node000008" title=" " alt="" coords="631,261,744,238,746,244,633,266"/>
+<area shape="poly" id="edge15_Node000124_Node000009" title=" " alt="" coords="583,262,640,231,709,200,746,188,748,193,711,205,642,236,586,266"/>
+<area shape="rect" id="Node000120" href="$a00590.html#ga50d62edeb2a432e2dc668263f3f958ff" title="Return declaration for column (like &quot;varchar(20)&quot;)." alt="" coords="710,318,915,346"/>
+<area shape="poly" id="edge16_Node000124_Node000120" title=" " alt="" coords="629,290,729,312,728,317,628,295"/>
+<area shape="rect" id="Node000098" href="$a00590.html#ga8d8f2f1c91635ee95f30722208ae3043" title="Quote an id." alt="" coords="760,266,865,294"/>
+<area shape="poly" id="edge17_Node000124_Node000098" title=" " alt="" coords="662,276,745,277,745,282,662,282"/>
+</map>

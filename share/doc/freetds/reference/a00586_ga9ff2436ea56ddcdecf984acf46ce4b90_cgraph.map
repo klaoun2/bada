@@ -1,0 +1,42 @@
+<map id="tds_read_config_info" name="tds_read_config_info">
+<area shape="rect" id="Node000001" title="tds_read_config_info() will fill the tds connection structure based on configuration information gath..." alt="" coords="5,336,162,364"/>
+<area shape="rect" id="Node000002" href="$a00586.html#ga0f9a22fb6744c5224a97ec3f83af4e15" title="Check the server name to find port info first Warning: connection&#45;&gt; &amp; login&#45;&gt; are all modified when n..." alt="" coords="210,209,417,237"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="98,333,146,294,208,253,238,240,240,245,211,258,149,298,102,337"/>
+<area shape="rect" id="Node000005" href="$a00593.html#gac536f0e4d77d3cff5702719362ec1766" title="Returns a C version (NUL terminated string) of dstr." alt="" coords="518,260,622,288"/>
+<area shape="poly" id="edge6_Node000001_Node000005" title=" " alt="" coords="112,333,157,313,209,297,287,283,366,274,502,270,502,275,366,280,288,288,210,302,158,318,114,338"/>
+<area shape="rect" id="Node000006" href="$a00593.html#ga4e6d9fa6f9b9551a5a3390e10a5322e6" title="Duplicate a string from another dynamic string." alt="" coords="518,463,622,490"/>
+<area shape="poly" id="edge7_Node000001_Node000006" title=" " alt="" coords="162,347,220,351,285,360,353,375,418,398,433,408,443,418,453,428,466,438,504,455,502,460,464,443,449,432,439,421,430,412,416,403,352,380,284,365,219,357,162,353"/>
+<area shape="rect" id="Node000007" href="$a00586.html#gacee4f06ba749b10ee9f2e5bb1c4a8910" title="Fix configuration after reading it." alt="" coords="261,412,366,440"/>
+<area shape="poly" id="edge9_Node000001_Node000007" title=" " alt="" coords="126,362,211,391,251,404,249,409,209,396,124,367"/>
+<area shape="rect" id="Node000008" href="$a00589.html#ga4f7b22f681e7160ac03dfe8d2ae8bd39" title="Initialize login structure with locale information and other stuff for connection." alt="" coords="259,83,368,110"/>
+<area shape="poly" id="edge10_Node000001_Node000008" title=" " alt="" coords="94,334,142,273,208,196,284,119,288,123,212,200,146,276,98,337"/>
+<area shape="rect" id="Node000012" href="$a00586.html#ga4799b423b5d982dbc8f31b7738255eef" title="Read configuration info for given server return 0 on error." alt="" coords="243,464,384,492"/>
+<area shape="poly" id="edge15_Node000001_Node000012" title=" " alt="" coords="100,362,147,405,178,429,211,449,230,457,227,462,208,454,175,433,143,409,97,366"/>
+<area shape="rect" id="Node000013" href="$a00586.html#ga66de78d379cad2ee3d6c26948ad6445f" title="Try to find the IP number and port for a (possibly) logical server name." alt="" coords="239,311,388,338"/>
+<area shape="poly" id="edge16_Node000001_Node000013" title=" " alt="" coords="161,339,223,332,223,337,162,344"/>
+<area shape="rect" id="Node000017" href="$a00275.html#a2f00fc0907d3bb04ce0eeb9738e08d0c" title="Close the TDS dump log file." alt="" coords="254,516,373,544"/>
+<area shape="poly" id="edge23_Node000001_Node000017" title=" " alt="" coords="95,363,138,430,171,468,211,501,240,514,237,519,208,505,168,472,134,433,90,366"/>
+<area shape="rect" id="Node000003" href="$a00593.html#gad96366d9fa93bfc283cef1299fbe97ab" title="copy a string from another" alt="" coords="749,259,861,286"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="417,225,541,232,675,246,735,255,734,261,674,251,540,238,417,230"/>
+<area shape="rect" id="Node000004" href="$a00593.html#ga656718f240d7403f986ae887d84a6ca1" title="Set string to a given buffer of characters." alt="" coords="936,259,1055,286"/>
+<area shape="poly" id="edge4_Node000002_Node000004" title=" " alt="" coords="417,218,465,218,678,218,770,226,888,245,924,252,923,257,887,250,770,231,677,223,465,223,417,224"/>
+<area shape="poly" id="edge5_Node000002_Node000005" title=" " alt="" coords="388,235,503,258,502,263,386,240"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="861,270,921,270,921,275,861,275"/>
+<area shape="poly" id="edge8_Node000006_Node000004" title=" " alt="" coords="622,483,680,489,749,488,820,477,854,465,886,449,923,417,950,377,970,336,984,300,989,302,975,338,955,380,926,421,889,453,857,470,822,482,749,494,680,494,622,489"/>
+<area shape="poly" id="edge13_Node000008_Node000003" title=" " alt="" coords="360,108,501,156,675,218,756,250,754,255,673,223,499,161,358,113"/>
+<area shape="rect" id="Node000009" href="$a00588.html#ga22c61ca41f64c7fe368659ed1eebdb56" title="Determine canonical iconv character set name." alt="" coords="465,5,674,33"/>
+<area shape="poly" id="edge11_Node000008_Node000009" title=" " alt="" coords="354,80,464,43,494,35,495,40,466,48,355,85"/>
+<area shape="rect" id="Node000011" href="$a00593.html#ga197c6af67f2e7469d06c2aa055917b1e" title="test if string is empty" alt="" coords="503,57,636,85"/>
+<area shape="poly" id="edge14_Node000008_Node000011" title=" " alt="" coords="368,89,487,77,488,82,368,94"/>
+<area shape="rect" id="Node000010" href="$a00588.html#gac01180352db7052e786463e3b07a8a9e" title="Determine canonical iconv character set." alt="" coords="722,5,888,33"/>
+<area shape="poly" id="edge12_Node000009_Node000010" title=" " alt="" coords="675,16,707,16,707,22,675,22"/>
+<area shape="poly" id="edge21_Node000013_Node000003" title=" " alt="" coords="388,320,522,312,674,297,734,286,735,291,675,302,522,317,388,325"/>
+<area shape="rect" id="Node000014" href="$a00586.html#ga56bdc4a30ba2d473f78954a42b00f2f7" title="Open and read the file &#39;file&#39; searching for a logical server by the name of &#39;host&#39;." alt="" coords="491,361,648,389"/>
+<area shape="poly" id="edge17_Node000013_Node000014" title=" " alt="" coords="388,336,482,355,481,360,386,342"/>
+<area shape="rect" id="Node000016" href="$a00586.html#ga45281d1cb2ac649db65d80bb3ff06b66" title="Given a portname lookup the port." alt="" coords="742,412,868,440"/>
+<area shape="poly" id="edge22_Node000013_Node000016" title=" " alt="" coords="377,336,418,354,433,366,443,378,452,389,466,398,532,419,601,430,668,433,727,431,727,437,668,438,601,435,531,424,464,403,448,393,438,381,429,370,416,359,375,341"/>
+<area shape="poly" id="edge19_Node000014_Node000003" title=" " alt="" coords="624,358,673,341,722,317,766,292,769,297,725,322,675,346,626,363"/>
+<area shape="rect" id="Node000015" href="$a00586.html#ga05c73c963f4d8904869c739c556c58a2" title="Set TDS version from given string." alt="" coords="738,360,872,388"/>
+<area shape="poly" id="edge18_Node000014_Node000015" title=" " alt="" coords="648,372,723,372,723,377,648,377"/>
+<area shape="poly" id="edge20_Node000014_Node000016" title=" " alt="" coords="638,387,728,407,726,412,636,392"/>
+</map>

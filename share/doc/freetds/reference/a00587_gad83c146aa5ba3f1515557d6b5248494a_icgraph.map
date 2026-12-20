@@ -1,0 +1,44 @@
+<map id="tds_convert" name="tds_convert">
+<area shape="rect" id="Node000001" title="tds_convert convert a type to another." alt="" coords="840,211,937,238"/>
+<area shape="rect" id="Node000002" href="$a01464.html#a4e7740b6f755d7d3f2502a47b7d71a85" title="Convert column for input to a table." alt="" coords="636,57,763,85"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="865,200,831,162,790,124,761,104,731,88,733,83,763,99,793,120,835,158,869,197"/>
+<area shape="rect" id="Node000008" href="$a01464.html#a230fa5b56ae4e3509a69bd266495732b" title="Convert column for output (usually to a file) Conversion is slightly different from input as:" alt="" coords="632,133,767,161"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="837,207,734,164,736,159,839,202"/>
+<area shape="rect" id="Node000010" href="$a00575.html#ga8b00d5cdcaa20cba13fa2e03d52a443e" title="Convert one datatype to another." alt="" coords="645,211,754,238"/>
+<area shape="poly" id="edge10_Node000001_Node000010" title=" " alt="" coords="824,227,754,227,754,222,824,222"/>
+<area shape="rect" id="Node000015" href="$a00590.html#ga0e2e7230c425e925402d7856ff5b4b18" title="Send a parameter to server." alt="" coords="607,275,792,302"/>
+<area shape="poly" id="edge15_Node000001_Node000015" title=" " alt="" coords="832,246,743,277,742,272,830,241"/>
+<area shape="rect" id="Node000022" href="$a00590.html#gaf0da49585d39e99780a004ee2ca23479" title="Send option commands to server." alt="" coords="615,327,784,354"/>
+<area shape="poly" id="edge21_Node000001_Node000022" title=" " alt="" coords="868,252,835,285,793,316,765,329,763,324,790,312,831,281,864,248"/>
+<area shape="rect" id="Node000003" href="$a00578.html#ga852ce2e787d27f9f497c5333201dae4b" title="For a bcp in from program variables, get the data from the host variable." alt="" coords="385,5,526,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="621,57,523,36,525,31,622,52"/>
+<area shape="rect" id="Node000005" href="$a00578.html#gaf5e43c6f2b4b1da8e998ebaf0287906f" title=" " alt="" coords="384,57,527,85"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="621,74,528,74,528,68,621,68"/>
+<area shape="rect" id="Node000004" href="$a00577.html#gaf1130ac97f6af55e86ec70b0aa4f5b40" title="Write data in host variables to the table." alt="" coords="167,5,273,33"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="369,22,274,22,274,16,369,16"/>
+<area shape="rect" id="Node000006" href="$a00578.html#ga7370f1223f13510d6b33e98f2de09fb5" title=" " alt="" coords="166,57,274,85"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="369,74,274,74,274,68,369,68"/>
+<area shape="rect" id="Node000007" href="$a00577.html#ga7a184158b27a50f713e9cfae3b746209" title="Write a datafile to a table." alt="" coords="5,83,88,110"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="151,84,88,93,87,88,150,79"/>
+<area shape="rect" id="Node000009" href="$a00578.html#gae67546338cb9542a4902aa914f57f314" title=" " alt="" coords="397,109,514,137"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="616,142,514,132,515,126,617,136"/>
+<area shape="poly" id="edge9_Node000009_Node000007" title=" " alt="" coords="382,121,88,102,88,96,382,116"/>
+<area shape="rect" id="Node000011" href="$a00575.html#ga32eb72f6fb3edb130e59fb3dd0766e7e" title="cf." alt="" coords="412,211,499,238"/>
+<area shape="poly" id="edge11_Node000010_Node000011" title=" " alt="" coords="630,227,499,227,499,222,630,222"/>
+<area shape="rect" id="Node000012" href="$a00575.html#gaa30be3414a97aac6139af2e928db91ca" title="Print a result set to stdout." alt="" coords="183,159,257,186"/>
+<area shape="poly" id="edge12_Node000011_Node000012" title=" " alt="" coords="397,214,257,183,258,178,398,209"/>
+<area shape="rect" id="Node000013" href="$a00575.html#gaf641c8e3d34607ca8b7ac2afed3e6d67" title="Print a regular result row to a buffer." alt="" coords="175,211,264,238"/>
+<area shape="poly" id="edge13_Node000011_Node000013" title=" " alt="" coords="397,227,265,227,265,222,397,222"/>
+<area shape="rect" id="Node000014" href="$a00575.html#ga548153eb2eae76c48aa9d4b72258dc1c" title="Send text or image data to the server." alt="" coords="172,263,268,290"/>
+<area shape="poly" id="edge14_Node000011_Node000014" title=" " alt="" coords="398,240,269,269,268,263,397,235"/>
+<area shape="rect" id="Node000016" href="$a00590.html#ga2d0a06c1a30dd2470dc7a788de21b080" title="Send RPC as string query." alt="" coords="364,288,547,316"/>
+<area shape="poly" id="edge16_Node000015_Node000016" title=" " alt="" coords="592,297,548,299,548,294,592,292"/>
+<area shape="rect" id="Node000019" href="$a00590.html#ga02c6ce3ff96369603a6ee4efee64caae" title="Emulate prepared execute traslating to a normal language." alt="" coords="352,367,559,394"/>
+<area shape="poly" id="edge18_Node000015_Node000019" title=" " alt="" coords="632,310,608,318,488,369,486,364,606,313,630,305"/>
+<area shape="rect" id="Node000017" href="$a00590.html#ga5f071b94ad7889690762dc85646c74ab" title="Calls a RPC from server." alt="" coords="160,315,280,342"/>
+<area shape="poly" id="edge17_Node000016_Node000017" title=" " alt="" coords="349,317,281,324,280,319,348,311"/>
+<area shape="rect" id="Node000020" href="$a00590.html#gae603aed795a4c5bb26ab159a11256996" title="Submit a prepared query with parameters." alt="" coords="136,367,304,394"/>
+<area shape="poly" id="edge19_Node000019_Node000020" title=" " alt="" coords="336,383,304,383,304,378,336,378"/>
+<area shape="rect" id="Node000021" href="$a00590.html#ga3e7b4793c6f799fbc6c174f673bb5b32" title="Sends a previously prepared dynamic statement to the server." alt="" coords="144,419,296,446"/>
+<area shape="poly" id="edge20_Node000019_Node000021" title=" " alt="" coords="375,401,287,421,286,415,374,396"/>
+</map>
